@@ -13,9 +13,11 @@
     "localStorage",
     "WebGL"
   ],
-  "storageKeys": [],
-  "sizeBytes": 460601,
-  "sha256": "a29d639f058ad4f35a03b87bfa7235c90e89f8509d649eb45ba22c03cf91761f",
+  "storageKeys": [
+    "vertij.tier0"
+  ],
+  "sizeBytes": 461739,
+  "sha256": "08d34a45391f106bf8f92ff7a174eaea878d5a212ad133fce425fa60a1843fdc",
   "csp": {
     "present": true,
     "directives": {
