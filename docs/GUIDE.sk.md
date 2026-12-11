@@ -43,7 +43,7 @@ Každá miestnosť má tri čísla. Ciferný súčet každého z nich je súradn
 
 **Hra**: Kampaň (11 kapitol; zvyšok menu je pri bežiacej kapitole zamknutý), Režisér, Režim (normálny, relax, výzva, expert), Rýchlosť, Ďalšia zóna, Ovládanie, Bez závratov, Úvod, Kaleidoskop a Bonusová symetria, Cestovný poriadok kocky (pasce sa presúvajú každých 8 sekúnd), Vety na koľajniciach, Všetko na dobu, Duet s duchom, Kocka dňa, Jazda sluchom, Ukážková jazda, Sála.
 
-**Ecoul Stringurilor**: druhá kampaň so 79 trasami: jedna pre každú dimenziu, od 0D po Konečnú singularitu. Stupne 1D–52D nesú aj po jednej kapitole románu „Ecoul Stringurilor“. Tlačidlo na karte Hra ju spustí, obnoví alebo zastaví. Pred každou úrovňou vidíš dimenziu, zhrnutie kapitoly a cieľ. Postup zostáva v zariadení, a keď kampaň zastavíš, vráti sa tvoja predchádzajúca trať.
+**Ecoul Stringurilor**: druhá kampaň so 79 trasami: jedna pre každú dimenziu, od 0D po Konečnú singularitu. Stupne 1D–52D nesú aj po jednej kapitole románu „Ecoul Stringurilor“. Tlačidlo na karte Hra ju spustí, obnoví alebo zastaví. Pred každou úrovňou vidíš dimenziu, zhrnutie kapitoly a cieľ. Postup zostáva v zariadení, a keď kampaň zastavíš, vráti sa tvoja predchádzajúca trať. Svet sa stavia stupeň po stupni: pri 0D vidíš len kryštály, pri 1D sa objaví koľajnica ako kľukatá čiara, pri 2D mriežka, pri 3D mriežka kociek a od 4D fraktálové svety. Od 1D stojí pri koľajnici bytosť kapitoly: čiara, potom plochá postava, potom fraktál, ktorý rastie s dimenziou.
 
 **Tvorba**: Editor trate, Svety a kódy (zdieľanie sveta, vytvorenie zo slova alebo fotografie, skríženie dvoch svetov, prenos uloženia), Lekcia zóny, Fotorežim, Atlas jazdy, Príbeh cesty, Mapa kocky, Partitúra ozvien, Kniha na koľajniciach.
 

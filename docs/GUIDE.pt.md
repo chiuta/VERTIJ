@@ -44,7 +44,7 @@ Cada sala tem três números. A soma dos algarismos de cada um é uma coordenada
 ### Separador Jogo
 
 - **Campanha**: 11 capítulos que desbloqueiam as mecânicas uma a uma. Enquanto um capítulo decorre, o resto do menu fica bloqueado.
-- **Ecoul Stringurilor**: uma segunda campanha com 79 traçados: um para cada dimensão, de 0D até à Singularidade Final. As etapas 1D–52D trazem também um capítulo do romance «Ecoul Stringurilor». O botão no separador Jogo inicia-a, continua-a ou para-a. Antes de cada nível vês a dimensão, o resumo do capítulo e o objetivo. O progresso fica no dispositivo e, quando paras a campanha, o teu traçado anterior regressa.
+- **Ecoul Stringurilor**: uma segunda campanha com 79 traçados: um para cada dimensão, de 0D até à Singularidade Final. As etapas 1D–52D trazem também um capítulo do romance «Ecoul Stringurilor». O botão no separador Jogo inicia-a, continua-a ou para-a. Antes de cada nível vês a dimensão, o resumo do capítulo e o objetivo. O progresso fica no dispositivo e, quando paras a campanha, o teu traçado anterior regressa. O mundo constrói-se degrau a degrau: em 0D vês apenas os cristais, em 1D o carril aparece como uma linha sinuosa, em 2D a grelha, em 3D a rede de cubos e, a partir de 4D, os mundos fractais. A partir de 1D, junto ao carril está a criatura do capítulo: uma linha, depois uma figura plana, depois um fractal que cresce com a dimensão.
 - **Realizador**: ajusta o ritmo da corrida à tua maneira de jogar.
 - **Modo**: normal, relaxado, desafio, especialista.
 - **Velocidade**, **Zona seguinte**, **Controlo** (toques, volante, inclinação), **Sem tonturas**, **Introdução**.

@@ -8,6 +8,8 @@ Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același
 
 - 79 de trasee, câte unul pentru fiecare dimensiune de la 0D la Singularitatea Finală (după centrulstring.com); stadiile 1D–52D poartă și capitolul corespunzător din romanul „Ecoul Stringurilor”.
 - Fiecare stadiu are traseul, lumea, nuanța, viteza și obiectivul lui; înaintea nivelului apare o fișă cu dimensiunea, rezumatul capitolului și obiectivul.
+- Lumea se construiește pe trepte: la 0D se văd doar cristalele; la 1D apare șina, ca o linie șerpuită; la 2D grila; la 3D rețeaua de cuburi și vagonetul; de la 4D lumile fractale. Pe 0D–2D nu sunt capcane.
+- De la 1D, lângă șină stă făptura capitolului: un fractal pliat ales după tema capitolului (timp, spațiu, umbră, fractură, foc, tăcere, paradox, furtună și celelalte), desenat ca linie la 1D, ca figură plată la 2D și ca un corp tot mai detaliat de la 3D în sus. Făpturile amenințătoare sunt întunecate, cu margine luminoasă. Sunt doar de privit, nu lovesc vagonetul.
 - Stadiul la care ai ajuns se păstrează; la oprire revin traseul și lumile de dinainte.
 - Butonul din secțiunea „Ecoul Stringurilor” a paginii de prezentare pornește direct campania (`vertij.html?ec=1`), după introducere la prima vizită.
 - Dimensiunile, rezumatele și textele campaniei sunt traduse în 27 de limbi.

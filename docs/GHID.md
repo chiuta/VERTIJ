@@ -44,7 +44,7 @@ Fiecare cameră are trei numere. Suma cifrelor fiecăruia e o coordonată între
 ### Fila Joc
 
 - **Campanie**: 11 capitole care deschid pe rând mecanicile. Cât ține un capitol, restul meniului e blocat.
-- **Ecoul Stringurilor**: o a doua campanie, cu 79 de trasee: câte unul pentru fiecare dimensiune, de la 0D până la Singularitatea Finală. Stadiile 1D–52D poartă și câte un capitol din romanul „Ecoul Stringurilor”. Butonul din fila Joc o pornește, o continuă sau o oprește. Înaintea fiecărui nivel vezi dimensiunea, rezumatul capitolului și obiectivul. Progresul rămâne pe aparat, iar când oprești campania, traseul tău de dinainte revine.
+- **Ecoul Stringurilor**: o a doua campanie, cu 79 de trasee: câte unul pentru fiecare dimensiune, de la 0D până la Singularitatea Finală. Stadiile 1D–52D poartă și câte un capitol din romanul „Ecoul Stringurilor”. Butonul din fila Joc o pornește, o continuă sau o oprește. Înaintea fiecărui nivel vezi dimensiunea, rezumatul capitolului și obiectivul. Progresul rămâne pe aparat, iar când oprești campania, traseul tău de dinainte revine. Lumea se construiește treaptă cu treaptă: la 0D vezi doar cristalele, la 1D apare șina ca o linie șerpuită, la 2D grila, la 3D rețeaua de cuburi, iar de la 4D lumile fractale. De la 1D, lângă șină stă și făptura capitolului: o linie, apoi o figură plată, apoi un fractal care crește odată cu dimensiunea.
 - **Regizor**: potrivește ritmul cursei după cum joci.
 - **Mod**: normal, relaxare, provocare, expert.
 - **Viteză**, **Zona următoare**, **Control** (atingeri, volan, înclinare), **Fără amețeală**, **Introducere**.

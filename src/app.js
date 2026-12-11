@@ -11,7 +11,7 @@ function prog(id,names,pre){var pr=gl.createProgram();gl.attachShader(pr,VS);gl.
   gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);
   if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){var lg=gl.getProgramInfoLog(pr)||'';console.error(id,lg);var E=el('err');if(!lastPS){E.style.display='grid';E.textContent='Shader '+id+': '+lg.slice(0,300);}return null;}
   var U={};names.forEach(function(n){U[n]=gl.getUniformLocation(pr,n);});return {p:pr,U:U};}
-var SN=['uRes','uJit','uTime','uFade','uYaw','uPitch','uZone','uPal','uFog','uSky','uP','uCamP','uCartP','uCR','uCU','uCF','uLC','uLF','uLU','uGhP','uGhR','uGhU','uGhF','uK','uKRot','uFov','uPhoto','uStereo','uRelax','uBeat','uQ','uCus','uGhost','uBrake','uBeads','uHA','uLZ','uCalm','uIt','uW','uDepth','uTrueW','uBar','uProbe','uHP','uHil','uHN','uDome','uShift','uTrail','uGT','uG','uFeat'],DEFS=['','#define LITE\n','#define LITE\n#define STEPS 56\n'],lite=0,PS=null;
+var SN=['uRes','uJit','uTime','uFade','uYaw','uPitch','uZone','uPal','uFog','uSky','uP','uCamP','uCartP','uCR','uCU','uCF','uLC','uLF','uLU','uGhP','uGhR','uGhU','uGhF','uK','uKRot','uFov','uPhoto','uStereo','uRelax','uBeat','uQ','uCus','uGhost','uBrake','uBeads','uHA','uLZ','uCalm','uIt','uW','uDepth','uTrueW','uBar','uProbe','uHP','uHil','uHN','uDome','uShift','uTrail','uGT','uG','uFeat','uEc','uEcA','uEcB','uEcC','uEcD','uEn'],DEFS=['','#define LITE\n','#define LITE\n#define STEPS 56\n'],lite=0,PS=null;
 var ZN=['apo','menger','mbox','sier','coral','cubes','bulb','julia','tess','horizon','garden'],PSZ={},zCur=9,lastPS=null,PE=gl.getExtension('KHR_parallel_shader_compile'),noUp=false,upW=0;
 function progA(pre){var pr=gl.createProgram(),f=gl.createShader(gl.FRAGMENT_SHADER);gl.shaderSource(f,pre+el('fs').textContent);gl.compileShader(f);gl.attachShader(pr,VS);gl.attachShader(pr,f);gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);return {p:pr,U:null,ok:null};}
 function pready(o){if(o.ok!==null)return o.ok;if(PE&&!gl.getProgramParameter(o.p,PE.COMPLETION_STATUS_KHR))return false;
@@ -219,6 +219,21 @@ var KW53=['echo','harmony','silence','unity','knot','fire','storm','origin','ech
 var ECO={4:8,9:3,10:7,15:1,16:9,20:6,12:2,17:4,25:5};
 var ECTE=["Time Unraveled","Swirling Space","Shadows of the Multiverse","Imagined Multiverses","The New Foundation","Generations in Resonance","Fracture of Eternity","Shadows of the Boundless","Vortex of the Infinite","The Knot of Gods","Rise of the Old Creators","Fall of the Knot","Fire of Regeneration","Apex of Silence","The Age of Fracture","Knot of Paradoxes","Journeys into Fractured Reality","Shadows of the Fractured Future","Chronicles of Inverted Resonance","The Hidden Fragmentation","Knot of Infinite Freedom","Peaks of Collective Consciousness","Pulse of Eternity","Harmony of the Cosmic Storm","Song of Singularities","Guardians of Dynamic Creation","Shadow of the Eternal Flux","Fire of the Immortals","Shadow of the Rekindled Spark","Born of Paradox","Fracture of Shared Reality","Confluence of Manifold Destinies","Storm of Synchronous Destinies","Shadow of Fractal Truth","Dawn of the Manifold Infinite","Essence of Fleeting Unity","The Reborn Dimension","Fire of Collective Ascension","Echo of Primordial Reality","The Expanded Eternal","Veil of Boundless Time","Tremor of Cosmic Essence","Absolute Synergy","Resonance of the Hidden Infinite","Path to the Nexus of Existence","Apotheosis of Universal Consciousness","Uncreated Origins","Symphony of Eternity","Mosaic of Multidimensional Existence","Circle of the Renewed Infinite","Infinite Rediscovery","Eternal Transcendence"];
 var ec=-1,ecZ=-1,ecSaved=null;
+/* Ce se vede pe trepte: 0D doar cristalele; 1D șina ca linie; 2D grila; 3D rețeaua de cuburi; de la 4D lumile fractale.
+   De la 1D, fiecare stadiu are și făptura lui: un fractal pliat ales după cuvântul-cheie al capitolului, desenat ca linie (1D), secțiune plată (2D) sau corp (3D+).
+   EK: unghi 1, unghi 2, scară, formă (0 sferă, 1 octaedru, 2 cub, 3 tor), mărime, animație, nuanță, întunecat, strălucire */
+var EK={time:[.6,.3,2,3,.75,1,.12,0,1],space:[.4,.9,2.2,2,.8,.4,.6,0,.9],multiverse:[0,0,2.1,0,.85,.3,.75,0,1],genesis:[.2,.5,1.8,0,.8,.5,.33,0,1],
+  fracture:[.9,.7,2.4,1,1.1,.2,0,1,1.2],fire:[.5,.2,1.9,1,1,2,.06,0,1.8],silence:[0,0,2,0,.85,0,.6,1,.8],paradox:[1.2,1.2,2,3,.7,1.5,.85,1,1.3],
+  harmony:[0,.785,2,3,.7,.3,.5,0,1],storm:[.7,.35,2.1,2,.8,3,.58,1,1.2],unity:[0,0,1.6,0,.9,.2,.15,0,1.6],origin:[.785,.785,2,1,1,.3,.1,0,1.1],
+  transcendence:[.3,1,1.7,1,1,.4,.13,0,1.6],shadow:[.6,.6,2.3,2,.8,.6,.78,1,1],knot:[.9,.4,2.2,3,.7,.8,.45,0,1],echo:[.3,.3,2,0,.85,.5,.55,0,1]};
+var enArr=new Float32Array(6);
+function ecUni(U){gl.uniform1f(U.uEc,ec>=0?Math.min(ec,9):-1);
+  if(ec<1){gl.uniform4f(U.uEcB,0,0,0,0);return;}
+  var k=ecKey(ec),e=EK[k]||EK.echo,it=k==='silence'?0:(ec===2?3:(ec===3?2:(ec===4?3:(ec<26?4:5)))),h=e[6]*TAU;
+  gl.uniform4f(U.uEcA,e[0]+.07*(ec%7),e[1]+.05*(ec%5),e[2],it);gl.uniform4f(U.uEcB,e[3],e[4],e[5],Math.min(ec,3));
+  gl.uniform3f(U.uEcC,.55+.45*Math.cos(h),.55+.45*Math.cos(h-2.094),.55+.45*Math.cos(h+2.094));gl.uniform2f(U.uEcD,e[7],e[8]);
+  var k0=Math.floor((z-25)/160);for(var i=0;i<2;i++){var zc=(k0+i+.5)*160,q=pathXY(zc);var sd=((k0+i)%2?1:-1)*(ec===1?3:(ec===2?6:6.8));enArr[i*3]=q[0]+sd;enArr[i*3+1]=q[1]+(ec===2?2.9:1.4);enArr[i*3+2]=zc;}
+  gl.uniform3fv(U.uEn,enArr);}
 function chOf(s){return s>=1&&s<=52?s-1:-1;}
 function ecTier(s){var d=s<=60?s:(s<=64?61:(s<=72?65:200));for(var k=0;k<ECT.length;k++)if(s<=60?d<=ECT[k][0]:(s<=64?k===7:(s<=72?k===8:k===9)))return ECT[k];return ECT[ECT.length-1];}
 function ecKey(s){var c=chOf(s);if(c>=0)return ECD[c][3];return s===0?'origin':(KW53[s-53]||'origin');}
@@ -232,8 +247,8 @@ function ecCurve(arr,r,nh,amp,hi){var ph=[],am=[],i,h;for(h=1;h<=nh;h++){ph.push
   for(i=0;i<EN;i++)arr[i]=arr[i]/mx*amp;}
 function ecRoute(s){var r=ecRng(s+7),k=ecKey(s),calmK=k==='silence'||k==='harmony'||k==='unity',wild=k==='paradox'||k==='storm'||k==='fracture'||k==='shadow';
   var nh=Math.max(1,Math.min(6,1+Math.floor(s/9))),amp=calmK?.45:(wild?.95:.7);
-  if(s<=1){for(var i=0;i<EN;i++){eX[i]=0;eY[i]=0;}}
-  else if(s===2){ecCurve(eX,r,2,.7,false);for(var j=0;j<EN;j++)eY[j]=0;}
+  if(s<1){for(var i=0;i<EN;i++){eX[i]=0;eY[i]=0;}}
+  else if(s<=2){ecCurve(eX,r,s+1,.7,false);for(var j=0;j<EN;j++)eY[j]=0;}
   else{ecCurve(eX,r,calmK?Math.min(nh,2):(wild?Math.max(nh,4):nh),amp,wild);ecCurve(eY,r,calmK?Math.min(nh,3):(wild?Math.max(nh,5):nh+1),amp,wild);}
   applyTrack(true);
   P=[Math.sin(s*1.7)*.8,Math.cos(s*2.3)*.8,Math.sin(s*.9+1)*.8].map(function(x){return Math.max(-1,Math.min(1,x));});syncP();}
@@ -243,11 +258,11 @@ function ecShow(s){var d=DIM[s],ti=ecTier(s),c=chOf(s);
   el('ecP').textContent=ecX(d[2],d[5])+(c>=0?' — '+ecX(ECD[c][1],ECD[c][2]):'');
   el('ecO').textContent=trS('Obiectiv: ')+ecObj(s);setPause(true);openSheet('ecS');}
 function ecSet(s){var sp=ecSpec(s),k=ecKey(s);if(ecSaved===null)ecSaved={x:Array.from(eX),y:Array.from(eY),cus:cus,tid:trackId,P:P.slice(),order:order.slice()};
-  ec=s;campSet(sp.tpl);campN=0;ecRoute(s);
-  var zk=ZK[k];if(zk===ecZ)zk=(zk+1)%11;if(sp.tpl===8)zk=8;ecZ=zk;var sl=slotOf(z),j=order.indexOf(zk);if(j>=0&&j!==sl){order[j]=order[sl];order[sl]=zk;}
+  ec=s;campSet(sp.tpl);campN=0;ecRoute(s);lastZone=-1;
+  var zk=ZK[k];if(zk===ecZ)zk=(zk+1)%11;if(sp.tpl===8)zk=8;else if(s<4)zk=9;ecZ=zk;var sl=slotOf(z),j=order.indexOf(zk);if(j>=0&&j!==sl){order[j]=order[sl];order[sl]=zk;}
   palAdd=(ecHue(s)-.5)*.3;mult=sp.sp;mi=0;el('bSpeed').textContent='Viteză '+String(mult).replace('.',',')+'×';
   save('vertij.ec',s);campShow();ecShow(s);}
-function ecRestore(){var sv=ecSaved;ecSaved=null;ec=-1;palAdd=0;if(sv){for(var i=0;i<EN;i++){eX[i]=sv.x[i];eY[i]=sv.y[i];}P=sv.P;syncP();order=sv.order;
+function ecRestore(){var sv=ecSaved;ecSaved=null;ec=-1;palAdd=0;lastZone=-1;if(sv){for(var i=0;i<EN;i++){eX[i]=sv.x[i];eY[i]=sv.y[i];}P=sv.P;syncP();order=sv.order;
     if(sv.cus){applyTrack(true);}else{cus=false;trackId=sv.tid||'orig';loadTrackRec();}drawRec();}}
 function ecStop(){campSet(-1);}
 function campShow(){var sv2=load('vertij.camp');if(camp>=0)el('sub').style.display='none';el('obj').textContent=camp<0?'':(ec>=0?ecX(DIM[ec][0],DIM[ec][3])+' · '+ecX(DIM[ec][1],DIM[ec][4])+' · '+ecObj(ec)+' · '+Math.min(campN,ecSpec(ec).n)+'/'+ecSpec(ec).n:'Capitolul '+(camp+1)+': '+CH[camp].t+' · '+CH[camp].o+' · '+Math.min(campN,CH[camp].n)+'/'+CH[camp].n);var se=load('vertij.ec');el('bEc').textContent=ec>=0?ecX('Ecoul Stringurilor: nivelul ')+(ec+1)+ecX(' (oprește)'):(typeof se==='number'&&se>0?ecX('Ecoul Stringurilor: continuă nivelul ')+(se+1):ecX('Ecoul Stringurilor: pornește'));
@@ -287,7 +302,7 @@ var PPL=[121,125,128,169,243,256,289,343,361,512,529,625,729,841,961],bySum={};
 function trapOK(){for(var i=0;i<3;i++){var b=bySum[coords[i]];if(b.p.length||b.q.length)return true;}return false;}
 var sched=false,theo=false,duet=false,ghostG=null,recG=[],gemsReady=false;
 function shiftNow(){return sched?Math.floor(time/8)%6:0;}
-function isTrap(gi){var g=gi+shiftNow();return (g*5+Math.floor(g/7)+2*Math.floor(g/3))%6===5&&trapOK();}
+function isTrap(gi){var g=gi+shiftNow();return (g*5+Math.floor(g/7)+2*Math.floor(g/3))%6===5&&trapOK()&&!(ec>=0&&ec<3);}
 function trapTy(gi){return Math.floor((gi+shiftNow())/7)%3;}
 var laneOv=new Int8Array(330).fill(2),hid=new Uint8Array(330),mis=new Array(330),mDone={},fibK=0;
 function gLane(gi){return laneOv[gi]!==2?laneOv[gi]:((gi*2+Math.floor(gi/3))%3)-1;}
@@ -917,7 +932,7 @@ function frame(now){
   if(hil)fade*=Math.min(sstep(0,12,hil.s),1-sstep(hil.len-20,hil.len,hil.s));
   else if(!loopOn(slot)&&!calm&&lite===0&&!noLoop())fade*=zz<1040?1-sstep(1012,1040,zz):sstep(1040,1068,zz);
   var lastSlot=slot===NZ-1||exiting,fovE=(calm?Math.max(fov,1.5):fov)*(lastSlot?1+2.5*sstep(ZL-70,ZL,zz):1);
-  if(zi!==lastZone&&!hil){lastZone=zi;el('zone').textContent=Zc.n;el('wBox').classList.toggle('on',zi===8);}
+  if(zi!==lastZone&&!hil){lastZone=zi;el('zone').textContent=ec>=0&&ec<4?ecX(DIM[ec][1],DIM[ec][4]):Zc.n;el('wBox').classList.toggle('on',zi===8);}
   if(zi===8&&document.activeElement!==el('wSl'))el('wSl').value=wAng;
   var ng=(Math.floor((z-20)/40)+1+NG)%NG,rk=ng+'|'+coords.join()+'|'+mode+'|'+lap;
   rk+='|'+shiftNow()+'|'+hall;
@@ -948,14 +963,14 @@ function frame(now){
     gl.uniform3f(U.uG,symN,.45+.2*(dm-1),Math.min(8,3+Math.floor(Math.log(1+gst.ch)/Math.LN2)));}
   gl.uniform3f(U.uPal,pl[0]+depth*.07+palAdd,pl[1]+depth*.07+palAdd,pl[2]+depth*.07+palAdd);
   if(gtDirty)gtUp();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,gtTex);gl.uniform1i(U.uGT,2);
-  gl.uniform2f(U.uFeat,noFork()?1:0,noGap()?1:0);
+  gl.uniform2f(U.uFeat,noFork()?1:0,noGap()?1:0);ecUni(U);
   gl.uniform1f(U.uDome,domeOn?1:0);gl.uniform1f(U.uShift,shiftNow());gl.uniform1f(U.uTrail,trailOn?3:0);gl.uniform3fv(U.uFog,Zc.fog);gl.uniform3fv(U.uSky,Zc.sky);gl.uniform3fv(U.uP,P);
   u3(U.uCamP,cam.eye);u3(U.uCartP,cam.cart);u3(U.uCR,cam.R);u3(U.uCU,cam.U);u3(U.uCF,cam.F);
   gl.uniform1f(U.uLZ,loopHere?z0:-1e6);u3(U.uLC,LC);u3(U.uLF,lf?lf.F:[0,0,1]);u3(U.uLU,lf?lf.U:[0,1,0]);
   if(gOn){u3(U.uGhP,add(gf.P,gf.U,.15));u3(U.uGhR,gf.R);u3(U.uGhU,gf.U);u3(U.uGhF,gf.F);}
   gl.uniform1f(U.uGhost,gOn);
   gl.uniform1f(U.uK,kv);gl.uniform1f(U.uKRot,time*.12+kUser);gl.uniform1f(U.uFov,fovE);
-  gl.uniform1f(U.uPhoto,orbit?1:0);gl.uniform1f(U.uStereo,stereo?1:0);gl.uniform1f(U.uRelax,mode===1||mode===3||!trapOK()?1:0);gl.uniform1f(U.uBeat,beat);
+  gl.uniform1f(U.uPhoto,orbit?1:0);gl.uniform1f(U.uStereo,stereo?1:0);gl.uniform1f(U.uRelax,mode===1||mode===3||!trapOK()||(ec>=0&&ec<3)?1:0);gl.uniform1f(U.uBeat,beat);
   gl.uniform1f(U.uQ,Q);gl.uniform1f(U.uCus,cus?1:0);gl.uniform1f(U.uBrake,brakeV);
   gl.uniform1f(U.uCalm,calm?1:0);gl.uniform1f(U.uIt,itMax);gl.uniform1f(U.uW,wAng);gl.uniform1f(U.uDepth,depth%7);gl.uniform1f(U.uProbe,0);
   gl.uniform1f(U.uTrueW,bonus&&kv?trueW:-1);gl.uniform1f(U.uBar,zi===8&&mode!==1?1:0);
