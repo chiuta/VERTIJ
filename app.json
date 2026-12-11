@@ -16,8 +16,8 @@
   "storageKeys": [
     "vertij.tier0"
   ],
-  "sizeBytes": 505585,
-  "sha256": "5c66bff8ae89d62535b8f9bc4fe1c346f468d99f6cc3fd9ee731020ad01ca32a",
+  "sizeBytes": 507725,
+  "sha256": "eb8f86d25bbe15046c6180f96f471f1140b725aa2acb580a702914769652ca64",
   "csp": {
     "present": true,
     "directives": {
