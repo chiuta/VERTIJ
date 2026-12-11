@@ -4,6 +4,8 @@
 
 Prima versiune publică.
 
+- fff-kit 1.8.2 pe aplicație și pe prezentare (dialogul „Transparență”, copie de siguranță, accesibilitate), `app.json`, politică de securitate fără cereri externe; fontul extern a fost scos.
+
 - Unsprezece lumi fractale pe un tur de 13,2 km, cu ordinea amestecată la fiecare tur.
 - Cursa: trei benzi, cristale, goluri cu salt sau planare, bucle elicoidale, camere Hilbert, bifurcații, întoarcere cu 5 secunde.
 - Caleidoscopul: bonus cu simetrie 3, 6, 8 sau 12.

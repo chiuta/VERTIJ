@@ -45,7 +45,7 @@ Tactil: atingi stânga sau dreapta ca să schimbi banda, tragi ca să privești 
 
 ## Documentație
 
-[Ghidul utilizatorului (RO)](docs/GHID.md) · [Ghid (EN)](docs/GUIDE.md) · [Notă tehnică (RO)](docs/TEHNIC.md) · [Istoric versiuni](CHANGELOG.md)
+[Ghidul utilizatorului (RO)](docs/GHID.md) · [Ghid (EN)](docs/GUIDE.md) · [Notă tehnică (RO)](docs/TEHNIC.md) · [Starea verificării](docs/VERIFICARE.md) · [Istoric versiuni](CHANGELOG.md)
 
 ## Construire
 
