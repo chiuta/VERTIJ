@@ -45,7 +45,7 @@ Tactu: tange sinistram vel dextram, ut semitam mutes; trahe, ut circumspicias. T
 
 ## Documenta
 
-[Ductus usoris (RO)](docs/GHID.md) · [Ductus usoris (EN)](docs/GUIDE.md) · [Nota technica (RO)](docs/TEHNIC.md) · [Historia versionum](CHANGELOG.md)
+[Ductus usoris (RO)](docs/GHID.md) · [Ductus usoris (EN)](docs/GUIDE.md) · [Nota technica (RO)](docs/TEHNIC.md) · [Status verificationis](docs/VERIFICARE.la.md) · [Historia versionum](CHANGELOG.md)
 
 ## Constructio
 

@@ -45,7 +45,7 @@ Tuŝekrano: tuŝu maldekstre aŭ dekstre por ŝanĝi strion, tiru por rigardi ĉ
 
 ## Dokumentaro
 
-[Gvidilo por uzantoj (RO)](docs/GHID.md) · [Gvidilo por uzantoj (EN)](docs/GUIDE.md) · [Teknika noto (RO)](docs/TEHNIC.md) · [Historio de ŝanĝoj](CHANGELOG.md)
+[Gvidilo por uzantoj (RO)](docs/GHID.md) · [Gvidilo por uzantoj (EN)](docs/GUIDE.md) · [Teknika noto (RO)](docs/TEHNIC.md) · [Stato de kontrolo](docs/VERIFICARE.eo.md) · [Historio de ŝanĝoj](CHANGELOG.md)
 
 ## Konstruado
 

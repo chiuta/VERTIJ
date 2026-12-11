@@ -45,7 +45,7 @@ Dotyk: dotknij lewej lub prawej strony, żeby zmienić pas, przeciągnij, żeby 
 
 ## Dokumentacja
 
-[Przewodnik użytkownika (RO)](docs/GHID.md) · [Przewodnik użytkownika (EN)](docs/GUIDE.md) · [Nota techniczna (RO)](docs/TEHNIC.md) · [Historia wersji](CHANGELOG.md)
+[Przewodnik użytkownika (RO)](docs/GHID.md) · [Przewodnik użytkownika (EN)](docs/GUIDE.md) · [Nota techniczna (RO)](docs/TEHNIC.md) · [Stan weryfikacji](docs/VERIFICARE.pl.md) · [Historia wersji](CHANGELOG.md)
 
 ## Budowanie
 

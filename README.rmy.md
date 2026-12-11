@@ -45,7 +45,7 @@ Tactilo: ating bango ja čačo te paruves e linija, tradin e angušt te dikhes r
 
 ## Dokumentacija
 
-[Ghidi e xasnaristako (RO)](docs/GHID.md) · [Ghidi e xasnaristako (EN)](docs/GUIDE.md) · [Nota tehnica (RO)](docs/TEHNIC.md) · [Istorik e versijengo](CHANGELOG.md)
+[Ghidi e xasnaristako (RO)](docs/GHID.md) · [Ghidi e xasnaristako (EN)](docs/GUIDE.md) · [Nota tehnica (RO)](docs/TEHNIC.md) · [Sar si dikhlo](docs/VERIFICARE.rmy.md) · [Istorik e versijengo](CHANGELOG.md)
 
 ## Build
 

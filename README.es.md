@@ -45,7 +45,7 @@ Táctil: toca a la izquierda o a la derecha para cambiar de carril, arrastra par
 
 ## Documentación
 
-[Guía (RO)](docs/GHID.md) · [Guía (EN)](docs/GUIDE.md) · [Nota técnica (RO)](docs/TEHNIC.md) · [Historial](CHANGELOG.md)
+[Guía (RO)](docs/GHID.md) · [Guía (EN)](docs/GUIDE.md) · [Nota técnica (RO)](docs/TEHNIC.md) · [Estado de la verificación](docs/VERIFICARE.es.md) · [Historial](CHANGELOG.md)
 
 ## Construcción
 

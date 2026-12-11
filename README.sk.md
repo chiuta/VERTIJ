@@ -45,7 +45,7 @@ Dotyk: klepnutím vľavo alebo vpravo zmeníš pruh, ťahaním sa poobzeráš. K
 
 ## Dokumentácia
 
-[Používateľská príručka (RO)](docs/GHID.md) · [Používateľská príručka (EN)](docs/GUIDE.md) · [Technická poznámka (RO)](docs/TEHNIC.md) · [Zoznam zmien](CHANGELOG.md)
+[Používateľská príručka (RO)](docs/GHID.md) · [Používateľská príručka (EN)](docs/GUIDE.md) · [Technická poznámka (RO)](docs/TEHNIC.md) · [Stav overenia](docs/VERIFICARE.sk.md) · [Zoznam zmien](CHANGELOG.md)
 
 ## Zostavenie
 

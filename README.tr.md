@@ -45,7 +45,7 @@ Dokunmatik: şeridi değiştirmek için sola veya sağa dokun, etrafa bakmak iç
 
 ## Belgeler
 
-[Kullanıcı kılavuzu (RO)](docs/GHID.md) · [Kullanıcı kılavuzu (EN)](docs/GUIDE.md) · [Teknik not (RO)](docs/TEHNIC.md) · [Sürüm geçmişi](CHANGELOG.md)
+[Kullanıcı kılavuzu (RO)](docs/GHID.md) · [Kullanıcı kılavuzu (EN)](docs/GUIDE.md) · [Teknik not (RO)](docs/TEHNIC.md) · [Doğrulama durumu](docs/VERIFICARE.tr.md) · [Sürüm geçmişi](CHANGELOG.md)
 
 ## Derleme
 

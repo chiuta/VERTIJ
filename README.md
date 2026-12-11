@@ -45,7 +45,7 @@ Touch: tap left or right to change lane, drag to look around. Keyboard: ← → 
 
 ## Documentation
 
-[User guide (RO)](docs/GHID.md) · [User guide (EN)](docs/GUIDE.md) · [Technical note (RO)](docs/TEHNIC.md) · [Verification status](docs/VERIFICARE.md) · [Changelog](CHANGELOG.md)
+[User guide (RO)](docs/GHID.md) · [User guide (EN)](docs/GUIDE.md) · [Technical note (RO)](docs/TEHNIC.md) · [Verification status](docs/VERIFICARE.en.md) · [Changelog](CHANGELOG.md)
 
 ## Build
 

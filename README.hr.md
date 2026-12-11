@@ -45,7 +45,7 @@ Dodir: dodirni lijevo ili desno da promijeniš traku, povuci da se obazreš. Tip
 
 ## Dokumentacija
 
-[Vodič za korisnike (RO)](docs/GHID.md) · [Vodič za korisnike (EN)](docs/GUIDE.md) · [Tehnička bilješka (RO)](docs/TEHNIC.md) · [Povijest promjena](CHANGELOG.md)
+[Vodič za korisnike (RO)](docs/GHID.md) · [Vodič za korisnike (EN)](docs/GUIDE.md) · [Tehnička bilješka (RO)](docs/TEHNIC.md) · [Stanje provjere](docs/VERIFICARE.hr.md) · [Povijest promjena](CHANGELOG.md)
 
 ## Izgradnja
 

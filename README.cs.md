@@ -45,7 +45,7 @@ Dotyk: klepnutím vlevo nebo vpravo změníš pruh, tažením se rozhlédneš. K
 
 ## Dokumentace
 
-[Uživatelská příručka (RO)](docs/GHID.md) · [Uživatelská příručka (EN)](docs/GUIDE.md) · [Technická poznámka (RO)](docs/TEHNIC.md) · [Seznam změn](CHANGELOG.md)
+[Uživatelská příručka (RO)](docs/GHID.md) · [Uživatelská příručka (EN)](docs/GUIDE.md) · [Technická poznámka (RO)](docs/TEHNIC.md) · [Stav ověření](docs/VERIFICARE.cs.md) · [Seznam změn](CHANGELOG.md)
 
 ## Sestavení
 

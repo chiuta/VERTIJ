@@ -1,0 +1,25 @@
+# Stav overenia
+
+Verzia 1.0.0, 11. decembra 2026.
+
+## Čo bolo overené
+
+| Položka | Ako | Výsledok |
+|---|---|---|
+| fff-kit 1.8.2 (core, store, dialog, view, a11y, label, bundle) v aplikácii a v prezentácii | `node fff-kit/build.mjs check` | v poriadku na oboch stránkach |
+| Bezpečnostná politika (CSP): žiadne externé požiadavky, skripty iba zo súboru | `check` a otvorenie v Chromiume | žiadne chyby v konzole |
+| Dialóg „Transparentnosť“ (verzia, sieť, uložené údaje) | otvorený v Chromiume, 360 px | otvorí sa, bez pretečenia |
+| Ponuka v 3 jazykoch (de, yi, hy), stlačené každé tlačidlo | Chromium so softvérovým WebGL | žiadne chyby, nezostal rumunský text |
+| Stránka prezentácie vo všetkých 27 jazykoch pri 360 px | Chromium | bez pretečenia; jidiš sprava doľava |
+| Relatívne odkazy v 27 README a v príručkách | skript | všetky fungujú |
+| Režim offline (PWA) | druhá návšteva, bez siete | funguje |
+
+## Čo nebolo overené
+
+- Nič na skutočnom telefóne, so skutočným GPU ani s vypočutým zvukom.
+- Živý stav hry (skóre, upozornenie na hranu kocky, nakreslený atlas, lekcie odohrané do konca).
+- Preklady do 25 jazykov okrem rumunčiny a angličtiny sú vytvorené s pomocou AI a rodení hovoriaci ich neskontrolovali; najnižšia istota: rómčina, krymská tatárčina, rusínčina.
+- Kópia na claude.ai (artefakt) zostáva len v rumunčine a angličtine, bez súpravy.
+- Spustenie v CI na GitHube.
+
+<!-- traducere: sk=automat -->

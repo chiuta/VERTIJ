@@ -45,7 +45,7 @@ Tactile : touchez à gauche ou à droite pour changer de voie, faites glisser po
 
 ## Documentation
 
-[Guide (RO)](docs/GHID.md) · [Guide (EN)](docs/GUIDE.md) · [Note technique (RO)](docs/TEHNIC.md) · [Historique](CHANGELOG.md)
+[Guide (RO)](docs/GHID.md) · [Guide (EN)](docs/GUIDE.md) · [Note technique (RO)](docs/TEHNIC.md) · [État de la vérification](docs/VERIFICARE.fr.md) · [Historique](CHANGELOG.md)
 
 ## Construction
 

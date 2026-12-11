@@ -45,7 +45,7 @@
 
 ## Τεκμηρίωση
 
-[Οδηγός χρήσης (RO)](docs/GHID.md) · [Οδηγός χρήσης (EN)](docs/GUIDE.md) · [Τεχνική σημείωση (RO)](docs/TEHNIC.md) · [Ιστορικό εκδόσεων](CHANGELOG.md)
+[Οδηγός χρήσης (RO)](docs/GHID.md) · [Οδηγός χρήσης (EN)](docs/GUIDE.md) · [Τεχνική σημείωση (RO)](docs/TEHNIC.md) · [Κατάσταση επαλήθευσης](docs/VERIFICARE.el.md) · [Ιστορικό εκδόσεων](CHANGELOG.md)
 
 ## Χτίσιμο
 

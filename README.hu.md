@@ -45,7 +45,7 @@ A VERTIJ egy böngészőben futó 3D-s menet sugárléptetéssel rajzolt fraktá
 
 ## Dokumentáció
 
-[Útmutató (RO)](docs/GHID.md) · [Útmutató (EN)](docs/GUIDE.md) · [Műszaki jegyzet (RO)](docs/TEHNIC.md) · [Verziótörténet](CHANGELOG.md)
+[Útmutató (RO)](docs/GHID.md) · [Útmutató (EN)](docs/GUIDE.md) · [Műszaki jegyzet (RO)](docs/TEHNIC.md) · [Ellenőrzési állapot](docs/VERIFICARE.hu.md) · [Verziótörténet](CHANGELOG.md)
 
 ## Összeállítás
 

@@ -45,7 +45,7 @@ Sensor: şeritni deñiştirmek içün sol yaki sağ tarafqa tiy, etrafıña baqm
 
 ## Vesiqalar
 
-[Qullanıcı qılavuzı (RO)](docs/GHID.md) · [Qullanıcı qılavuzı (EN)](docs/GUIDE.md) · [Teknik not (RO)](docs/TEHNIC.md) · [Versiyalar tarihı](CHANGELOG.md)
+[Qullanıcı qılavuzı (RO)](docs/GHID.md) · [Qullanıcı qılavuzı (EN)](docs/GUIDE.md) · [Teknik not (RO)](docs/TEHNIC.md) · [Tekşerüv aläti](docs/VERIFICARE.crh.md) · [Versiyalar tarihı](CHANGELOG.md)
 
 ## Qurmaq
 

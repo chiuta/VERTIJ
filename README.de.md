@@ -45,7 +45,7 @@ Touch: links oder rechts tippen wechselt die Spur, Ziehen dreht den Blick. Tasta
 
 ## Dokumentation
 
-[Handbuch (RO)](docs/GHID.md) · [Handbuch (EN)](docs/GUIDE.md) · [Technische Notiz (RO)](docs/TEHNIC.md) · [Versionsverlauf](CHANGELOG.md)
+[Handbuch (RO)](docs/GHID.md) · [Handbuch (EN)](docs/GUIDE.md) · [Technische Notiz (RO)](docs/TEHNIC.md) · [Prüfstatus](docs/VERIFICARE.de.md) · [Versionsverlauf](CHANGELOG.md)
 
 ## Bauen
 

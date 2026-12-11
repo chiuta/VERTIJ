@@ -45,7 +45,7 @@ Tátil: toca à esquerda ou à direita para mudar de faixa, arrasta para olhar e
 
 ## Documentação
 
-[Guia (RO)](docs/GHID.md) · [Guia (EN)](docs/GUIDE.md) · [Nota técnica (RO)](docs/TEHNIC.md) · [Histórico](CHANGELOG.md)
+[Guia (RO)](docs/GHID.md) · [Guia (EN)](docs/GUIDE.md) · [Nota técnica (RO)](docs/TEHNIC.md) · [Estado da verificação](docs/VERIFICARE.pt.md) · [Histórico](CHANGELOG.md)
 
 ## Construção
 

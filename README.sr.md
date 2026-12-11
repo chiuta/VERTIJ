@@ -45,7 +45,7 @@ VERTIJ је 3D вожња кроз фрактале исцртане праће�
 
 ## Документација
 
-[Водич за кориснике (RO)](docs/GHID.md) · [Водич за кориснике (EN)](docs/GUIDE.md) · [Техничка белешка (RO)](docs/TEHNIC.md) · [Историја измена](CHANGELOG.md)
+[Водич за кориснике (RO)](docs/GHID.md) · [Водич за кориснике (EN)](docs/GUIDE.md) · [Техничка белешка (RO)](docs/TEHNIC.md) · [Статус провере](docs/VERIFICARE.sr.md) · [Историја измена](CHANGELOG.md)
 
 ## Градња
 

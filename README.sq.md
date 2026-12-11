@@ -45,7 +45,7 @@ Prekje: prek majtas ose djathtas për të ndërruar korsinë, zvarrit për të p
 
 ## Dokumentacioni
 
-[Udhëzuesi i përdoruesit (RO)](docs/GHID.md) · [Udhëzuesi i përdoruesit (EN)](docs/GUIDE.md) · [Shënim teknik (RO)](docs/TEHNIC.md) · [Historiku i versioneve](CHANGELOG.md)
+[Udhëzuesi i përdoruesit (RO)](docs/GHID.md) · [Udhëzuesi i përdoruesit (EN)](docs/GUIDE.md) · [Shënim teknik (RO)](docs/TEHNIC.md) · [Gjendja e verifikimit](docs/VERIFICARE.sq.md) · [Historiku i versioneve](CHANGELOG.md)
 
 ## Ndërtimi
 

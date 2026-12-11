@@ -45,7 +45,7 @@ Touch: tocca a sinistra o a destra per cambiare corsia, trascina per guardarti i
 
 ## Documentazione
 
-[Guida (RO)](docs/GHID.md) · [Guida (EN)](docs/GUIDE.md) · [Nota tecnica (RO)](docs/TEHNIC.md) · [Cronologia](CHANGELOG.md)
+[Guida (RO)](docs/GHID.md) · [Guida (EN)](docs/GUIDE.md) · [Nota tecnica (RO)](docs/TEHNIC.md) · [Stato della verifica](docs/VERIFICARE.it.md) · [Cronologia](CHANGELOG.md)
 
 ## Compilazione
 

@@ -45,7 +45,7 @@ VERTIJ איז אַ 3D-פֿאָרט דורך פֿראַקטאַלן וואָס ו
 
 ## דאָקומענטאַציע
 
-[באַנוצער-פֿירער (RO)](docs/GHID.md) · [באַנוצער-פֿירער (EN)](docs/GUIDE.md) · [טעכנישע נאָטיץ (RO)](docs/TEHNIC.md) · [ווערסיע-היסטאָריע](CHANGELOG.md)
+[באַנוצער-פֿירער (RO)](docs/GHID.md) · [באַנוצער-פֿירער (EN)](docs/GUIDE.md) · [טעכנישע נאָטיץ (RO)](docs/TEHNIC.md) · [סטאטוס פון באַשטעטיקונג](docs/VERIFICARE.yi.md) · [ווערסיע-היסטאָריע](CHANGELOG.md)
 
 ## בויען
 
