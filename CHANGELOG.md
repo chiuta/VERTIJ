@@ -18,3 +18,5 @@ Prima versiune publică.
 - Pagină de prezentare în 8 limbi, README în 8 limbi, instalabilă ca aplicație web, licență Apache-2.0.
 
 Neverificat încă: telefoane reale, sunet, moduri cu mai multe dispozitive.
+
+- Ecoul Stringurilor: 79 de trasee, câte unul pentru fiecare dimensiune de la 0D la Singularitatea Finală (centrulstring.com); stadiile 1D–52D poartă și capitolul corespunzător din carte.
