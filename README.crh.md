@@ -26,6 +26,8 @@ VERTIJ — brauzerde çalışqan, şua yürgetüvli fraktallar arasında 3D yolc
 - **Atölye**: yol redaktoru, sözden, fotodan yaki şarqıdan dünyalar, bölüşmek içün dünya kodları.
 - **Ses**: 85 BPM ile sol minorda yaratılğan fon musiqisi yaki öz ses faylıñ.
 - **Rahatlıq**: kampaniya, rahat rejim, baş aylanmasız rejim, yalñız qulaqnen yarış, foto rejimi, yan-yana VR, 180° künbez.
+- **Ecoul Stringurilor**: 79 yollu ekinci kampaniya: 0D-den Nihayiy Singulyarlıqqa qadar er ölçem içün bir yol. 1D–52D basamaqları “Ecoul Stringurilor” romanınıñ birer bölügini de taşıy.
+- **Qapaq altında**: er dünyanıñ arqa planda kompilâtsiya etilgen öz şeyder programması bar: yarış yengil basamaqta deral başlay ve kadrlar tez qalğance sıfatnı kötere.
 
 | | | |
 |---|---|---|

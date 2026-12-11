@@ -43,6 +43,8 @@ Er odanıñ üç sanı bar. Er birinde raqamlar toplamı 10 ile 18 arasında bir
 
 **Oyun**: Kampaniya (11 bap; bap devam ete iken menüniñ qalğanı qılıtlı), Rejissör, Rejim (adiy, rahat, zorluq, usta), Tezlik, Soñraki saha, İdare, Baş aylanmasız, Kiriş, Kaleydoskop ve Bonus simmetriya, Kub cedveli (tuzaqlar er 8 saniyede yer deñiştire), Reyldeki teoremalar, Er şey ritimde, Hayalet ile duet, Künniñ kubı, Qulaqnen yarış, Körsetüv turu, Zal.
 
+**Ecoul Stringurilor**: 79 yollu ekinci kampaniya: 0D-den Nihayiy Singulyarlıqqa qadar er ölçem içün bir yol. 1D–52D basamaqları “Ecoul Stringurilor” romanınıñ birer bölügini de taşıy. Oyun saifesindeki dögme onı başlata, devam ettire ya da toqtata. Er seviyeden evel ölçemni, bölükniñ qısqa mündericesini ve maqsatnı köresiñ. İlerileme cihazda qala, kampaniyanı toqtatqanda ise evelki yoluñ qaytıp kele.
+
 **Yaratuv**: Yol redaktoru, Dünyalar ve kodlar (dünyanı bölüş, sözden yaki fotodan dünya yap, eki dünyanı çaprazla, saqlavnı köçür), Saha dersi, Foto rejimi, Yarış atlası, Yolnıñ ikâyesi, Kub haritası, Aks-seda partiturası, Reyldeki kitap.
 
 **Ayarlar**: Sıfat (avto, eko, ultra, sinema), Yan-yana VR, 180° künbez, Tam ekran, İdareni gizle, Til (27, tizimden), Ses ve musiqi, Fayldan musiqiñ, Tur izleri, Ayarlav jurnalı.

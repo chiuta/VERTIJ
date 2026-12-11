@@ -43,6 +43,8 @@ Vi bezonas ĝisdatan retumilon kun WebGL. Sur malfortaj aparatoj la bildo mem pa
 
 **Ludo**: Kampanjo (11 ĉapitroj; la resto de la menuo estas ŝlosita dum ĉapitro daŭras), Reĝisoro, Reĝimo (normala, malstreĉo, defio, fakulo), Rapideco, Sekva zono, Regilo, Sen kapturno, Enkonduko, Kaleidoskopo kaj Bonusa simetrio, Horaro de la kubo (la kaptiloj moviĝas ĉiun 8 sekundojn), Teoremoj sur relo, Ĉio laŭ la ritmo, Duopo kun la fantomo, Kubo de la tago, Veturo laŭ aŭdo, Montra turo, Salono.
 
+**Ecoul Stringurilor**: dua kampanjo kun 79 vojoj: po unu por ĉiu dimensio, de 0D ĝis la Fina Singulareco. La stadioj 1D–52D portas ankaŭ po unu ĉapitron de la romano „Ecoul Stringurilor“. La butono en la langeto Ludo ĝin komencas, daŭrigas aŭ haltigas. Antaŭ ĉiu nivelo vi vidas la dimension, la resumon de la ĉapitro kaj la celon. La progreso restas en la aparato, kaj kiam vi haltigas la kampanjon, via antaŭa vojo revenas.
+
 **Kreo**: Vojredaktilo, Mondoj kaj kodoj (kunhavigi mondon, krei unu el vorto aŭ foto, kruci du mondojn, transporti vian konservon), Leciono de la zono, Foto-reĝimo, Atlaso de la veturo, Rakonto de la vojo, Mapo de la kubo, Partituro de la eĥoj, Libro sur relo.
 
 **Agordoj**: Kvalito (aŭtomata, ekonomia, ultra, kino), VR flanko-ĉe-flanke, Kupolo 180°, Plena ekrano, Kaŝi la regilojn, Lingvo (27, el listo), Sono kaj muziko, Via muziko el dosiero, Spuroj de la rondoj, Agorda protokolo.

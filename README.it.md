@@ -26,6 +26,8 @@ VERTIJ è una corsa 3D attraverso frattali disegnati con il ray marching, che gi
 - **Il laboratorio**: editor del tracciato, mondi ricavati da una parola, una foto o una canzone, codici dei mondi da condividere.
 - **Il suono**: colonna sonora generata in sol minore a 85 BPM, oppure il tuo file audio.
 - **Comfort**: campagna, modalità rilassata, modalità senza vertigini, corsa a orecchio, modalità foto, VR affiancata, cupola a 180°.
+- **Ecoul Stringurilor**: una seconda campagna con 79 tracciati: uno per ogni dimensione, da 0D fino alla Singolarità Finale. Gli stadi 1D–52D portano ciascuno un capitolo del romanzo «Ecoul Stringurilor».
+- **Sotto il cofano**: ogni mondo ha il proprio programma di shader, compilato in background: la corsa parte subito su un livello leggero e sale di qualità solo finché i fotogrammi restano veloci.
 
 | | | |
 |---|---|---|

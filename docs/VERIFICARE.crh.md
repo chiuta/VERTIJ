@@ -10,6 +10,7 @@ Sürüm 1.0.0, 2026 senesi decabr 11.
 | Emniyet siyaseti (CSP): hariciy talap yoq, skriptler yalnız faylden | `check` ve Chromium'da açuv | konsolda hata yoq |
 | "Şeffaflıq" diyalog penceresi (sürüm, ağ, saqlanğan malümat) | Chromium'da açıldı, 360 px | açıla, taşma yoq |
 | 3 tilde menü (de, yi, hy), er bir tüymege basıldı | yazılım WebGL ile Chromium | hata yoq, romen metini qalmadı |
+| Ecoul Stringurilor kampaniyası: başlatuv, seviye kartı, toqtatuv ve devam ettirüv | yazılım WebGL ile Chromium (ro, en, de, sr, yi) | hata yoq, romen metini qalmadı |
 | 27 tilniñ episinde taqdimat sayfası, 360 px | Chromium | taşma yoq; yidiş sağdan solğa |
 | 27 README'deki ve rehberlerdeki nisbiy bağlantılar | skript | episi açıla |
 | Oflayn rejim (PWA) | ekinci ziyaret, ağ yoq | çalışa |

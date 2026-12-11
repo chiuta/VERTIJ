@@ -26,6 +26,8 @@ VERTIJ je 3D jízda raymarchovanými fraktály, která běží v prohlížeči: 
 - **Dílna**: editor trati, světy ze slova, fotografie nebo písně, kódy světů ke sdílení.
 - **Zvuk**: generovaný soundtrack v g moll při 85 BPM, nebo tvůj vlastní zvukový soubor.
 - **Pohodlí**: kampaň, relaxační režim, režim bez závratí, jízda jen poslechem, foto režim, VR vedle sebe, kopule 180°.
+- **Ecoul Stringurilor**: druhá kampaň se 79 trasami: jedna pro každou dimenzi, od 0D po Konečnou singularitu. Stupně 1D–52D nesou také po jedné kapitole románu „Ecoul Stringurilor“.
+- **Pod kapotou**: každý svět má vlastní shaderový program, který se kompiluje na pozadí: jízda začne hned na lehkém stupni a kvalitu zvyšuje jen do té doby, dokud snímky zůstávají rychlé.
 
 | | | |
 |---|---|---|

@@ -26,6 +26,8 @@ VERTIJ to trójwymiarowy przejazd przez fraktale rysowane metodą raymarchingu, 
 - **Pracownia**: edytor trasy, światy ze słowa, zdjęcia lub piosenki, kody światów do udostępniania.
 - **Dźwięk**: generowana ścieżka dźwiękowa w g-moll, 85 BPM, albo twój własny plik audio.
 - **Komfort**: kampania, tryb relaksu, tryb bez zawrotów głowy, przejazd tylko na słuch, tryb foto, VR obok siebie, kopuła 180°.
+- **Ecoul Stringurilor**: druga kampania z 79 trasami: po jednej na każdy wymiar, od 0D do Ostatecznej Osobliwości. Etapy 1D–52D niosą też po rozdziale powieści „Ecoul Stringurilor”.
+- **Pod maską**: każdy świat ma własny program shadera, kompilowany w tle: przejazd zaczyna się od razu na lekkim stopniu i podnosi jakość tylko wtedy, gdy klatki pozostają szybkie.
 
 | | | |
 |---|---|---|

@@ -43,6 +43,8 @@ Minden szobának három száma van. Mindegyik számjegyösszege egy 10 és 18 k�
 
 **Játék**: Kampány (11 fejezet; amíg egy fejezet fut, a menü többi része zárolva van), Rendező, Mód (normál, relax, kihívás, szakértő), Sebesség, Következő zóna, Vezérlés, Szédülés nélkül, Bevezető, Kaleidoszkóp és Bónusz szimmetria, A kocka menetrendje (a csapdák 8 másodpercenként áthelyeződnek), Tételek a sínen, Minden ütemre, Duett a szellemmel, A nap kockája, Hallás utáni menet, Bemutatótúra, Terem.
 
+**Ecoul Stringurilor**: egy második kampány 79 pályával: minden dimenzióhoz egy, a 0D-től a Végső Szingularitásig. Az 1D–52D szakaszok az „Ecoul Stringurilor” című regény egy-egy fejezetét is hordozzák. A Játék lapon lévő gomb elindítja, folytatja vagy leállítja. Minden szint előtt látod a dimenziót, a fejezet összefoglalóját és a célt. A haladás az eszközön marad, és ha leállítod a kampányt, visszatér a korábbi pályád.
+
 **Alkotás**: Pályaszerkesztő, Világok és kódok (világ megosztása, világ készítése egy szóból vagy egy fényképből, két világ keresztezése, a mentésed áthelyezése), A zóna leckéje, Fotómód, Menetatlasz, Az út története, Kockatérkép, Visszhangpartitúra, Könyv a sínen.
 
 **Beállítások**: Minőség (auto, eco, ultra, „mozi”), VR egymás mellett, 180°-os kupola, Teljes képernyő, Vezérlők elrejtése, Nyelv (27, listából), Hang és zene, Saját zenéd fájlból, Környomok, Hangolási napló.

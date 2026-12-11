@@ -26,6 +26,8 @@ VERTIJ est iter 3D per fractalia raymarched, quod in navigatro currit: 13,2 km p
 - **Officina**: redactor viae, mundi ex verbo, photographia vel cantu, codices mundorum ad communicandum.
 - **Sonus**: sonorum tractus generatus in sol minore ad 85 BPM, vel fasciculus tuus sonorus.
 - **Commoditas**: expeditio, modus remissus, modus sine vertigine, cursus solis auribus, modus photographicus, VR iuxta, cupola 180°.
+- **Ecoul Stringurilor**: altera expeditio cum 79 viis: una pro quaque dimensione, a 0D usque ad Singularitatem Ultimam. Gradus 1D–52D singula quoque capitula fabulae „Ecoul Stringurilor“ ferunt.
+- **Sub tegmine**: quisque mundus suum programma shader habet, in recessu compilatum: cursus statim in gradu levi incipit et qualitatem tantum auget dum imagines celeres manent.
 
 | | | |
 |---|---|---|

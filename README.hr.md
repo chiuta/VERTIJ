@@ -26,6 +26,8 @@ VERTIJ je 3D vožnja kroz fraktale iscrtane praćenjem zraka (raymarching), koja
 - **Radionica**: uređivač trase, svjetovi od riječi, fotografije ili pjesme, kodovi svjetova za dijeljenje.
 - **Zvuk**: generirana zvučna podloga u g-molu na 85 BPM, ili tvoja audiodatoteka.
 - **Udobnost**: kampanja, način opuštanja, način bez vrtoglavice, vožnja po sluhu, foto-način, VR jedno pored drugog, kupola 180°.
+- **Ecoul Stringurilor**: druga kampanja sa 79 trasa: po jedna za svaku dimenziju, od 0D do Konačne singularnosti. Stadiji 1D–52D nose i po jedno poglavlje romana „Ecoul Stringurilor“.
+- **Ispod haube**: svaki svijet ima vlastiti shaderski program koji se prevodi u pozadini: vožnja počinje odmah na laganom stupnju i podiže kvalitetu samo dok sličice ostaju brze.
 
 | | | |
 |---|---|---|

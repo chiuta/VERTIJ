@@ -44,6 +44,7 @@ Ogni stanza ha tre numeri. La somma delle cifre di ciascuno è una coordinata tr
 ### La scheda Gioco
 
 - **Campagna**: 11 capitoli che sbloccano le meccaniche una dopo l’altra. Finché un capitolo è in corso, il resto del menu è bloccato.
+- **Ecoul Stringurilor**: una seconda campagna con 79 tracciati: uno per ogni dimensione, da 0D fino alla Singolarità Finale. Gli stadi 1D–52D portano ciascuno un capitolo del romanzo «Ecoul Stringurilor». Il pulsante nella scheda Gioco la avvia, la riprende o la ferma. Prima di ogni livello vedi la dimensione, il riassunto del capitolo e l’obiettivo. I progressi restano sul dispositivo e, quando fermi la campagna, torna il tuo tracciato di prima.
 - **Regista**: adatta il ritmo della corsa al tuo modo di giocare.
 - **Modalità**: normale, relax, sfida, esperto.
 - **Velocità**, **Zona successiva**, **Controllo** (tocco, volante, inclinazione), **Senza vertigini**, **Introduzione**.

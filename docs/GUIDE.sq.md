@@ -43,6 +43,8 @@ Të duhet një shfletues i ri me WebGL. Në pajisje të dobëta figura zbret vet
 
 **Loja**: Fushata (11 kapituj; pjesa tjetër e menysë është e kyçur sa zgjat një kapitull), Regjisori, Mënyra (normale, çlodhje, sfidë, ekspert), Shpejtësia, Zona tjetër, Komanda, Pa marramendje, Hyrje, Kaleidoskopi dhe Simetria bonus, Orari i kubit (kurthet lëvizin çdo 8 sekonda), Teorema mbi shina, Gjithçka në ritëm, Duet me fantazmën, Kubi i ditës, Udhëtim me vesh, Turi demonstrues, Salla.
 
+**Ecoul Stringurilor**: një fushatë e dytë me 79 shtigje: nga një për çdo dimension, nga 0D deri te Singulariteti Përfundimtar. Stadet 1D–52D mbajnë edhe nga një kapitull të romanit “Ecoul Stringurilor”. Butoni në skedën Loja e nis, e vazhdon ose e ndal. Para çdo niveli sheh dimensionin, përmbledhjen e kapitullit dhe objektivin. Përparimi mbetet në pajisje dhe, kur e ndal fushatën, kthehet shtegu yt i mëparshëm.
+
 **Krijimi**: Redaktori i shtegut, Botët dhe kodet (ndaj një botë, ndërtoje nga një fjalë ose një foto, kryqëzo dy botë, kalo ruajtjen tënde), Mësimi i zonës, Modaliteti foto, Atlasi i udhëtimit, Historia e rrugës, Harta e kubit, Partitura e jehonave, Libri mbi shina.
 
 **Cilësimet**: Cilësia (auto, eko, ultra, kinema), Pamje VR krah për krah, Kupolë 180°, Ekran i plotë, Fshih komandat, Gjuha (27, nga një listë), Zëri dhe muzika, Muzika jote nga skedari, Gjurmët e xhirove, Ditari i akordimit.

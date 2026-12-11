@@ -10,6 +10,7 @@ Versio 1.0.0, la 11-a de decembro 2026.
 | Sekureca politiko (CSP): neniu ekstera peto, skriptoj nur el la dosiero | `check` kaj malfermo en Chromium | neniu eraro en la konzolo |
 | Dialogo "Travidebleco" (versio, reto, konservitaj datenoj) | malfermita en Chromium, 360 px | malfermiĝas, sen troo |
 | Menuo en 3 lingvoj (de, yi, hy), ĉiu butono premita | Chromium kun programara WebGL | neniu eraro, neniu romana teksto restis |
+| La kampanjo Ecoul Stringurilor: komenco, nivelfolio, haltigo kaj daŭrigo | Chromium kun programara WebGL (ro, en, de, sr, yi) | neniu eraro, neniu romana teksto restis |
 | Prezenta paĝo en ĉiuj 27 lingvoj ĉe 360 px | Chromium | sen troo; jida de dekstre maldekstren |
 | Relativaj ligiloj en la 27 README kaj en la gvidiloj | skripto | ĉiuj solviĝas |
 | Reĝimo sen reto (PWA) | dua vizito, sen reto | funkcias |

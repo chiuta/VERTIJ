@@ -4,7 +4,7 @@
   "name": "VERTIJ montagne-russe fractal",
   "version": "1.0.0",
   "updated": "2026-12-11",
-  "description": "",
+  "description": "Montagne-russe 3D prin unsprezece lumi fractale, cu campania Ecoul Stringurilor în 79 de trasee.",
   "egress": [],
   "permissions": [
     "speechSynthesis",
@@ -16,8 +16,8 @@
   "storageKeys": [
     "vertij.tier0"
   ],
-  "sizeBytes": 507725,
-  "sha256": "eb8f86d25bbe15046c6180f96f471f1140b725aa2acb580a702914769652ca64",
+  "sizeBytes": 507913,
+  "sha256": "898c584534e6ed9cb8cd57be0b555e0db146493837bff9e53755e424625907f8",
   "csp": {
     "present": true,
     "directives": {

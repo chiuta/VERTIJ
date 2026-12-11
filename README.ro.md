@@ -26,6 +26,8 @@ VERTIJ este o cursă 3D prin fractali desenați cu raza, care merge în browser:
 - **Atelierul**: editor de traseu, lumi dintr-un cuvânt, o fotografie sau un cântec, coduri de lume de dat mai departe.
 - **Sunetul**: coloană sonoră generată, în sol minor la 85 BPM, sau fișierul tău audio.
 - **Confort**: campanie, mod de relaxare, mod fără amețeală, cursă pe auz, mod foto, VR alăturat, cupolă 180°.
+- **Ecoul Stringurilor**: o a doua campanie, cu 79 de trasee: câte unul pentru fiecare dimensiune, de la 0D până la Singularitatea Finală. Stadiile 1D–52D poartă și câte un capitol din romanul „Ecoul Stringurilor”.
+- **Sub capotă**: fiecare lume are propriul program de shader, compilat în fundal: cursa pornește imediat pe o treaptă ușoară și urcă în calitate doar cât timp cadrele rămân rapide.
 
 | | | |
 |---|---|---|

@@ -44,6 +44,7 @@ Sako kamera ankalel trin nomera. E suma e cifrengi e sakone nomeroski si jekh ko
 ### O fila Khelipen
 
 - **Campanija**: 11 kapitole so putren e mekanike jekh pala aver. Dok ǧal jekh kapitol, o aver meni si phandlo.
+- **Ecoul Stringurilor**: jekh dujto campanija, 79 dromença: jekh vaś svako dimensija, katar 0D ʒi k-e Agoruni Singularitata. E stadie 1D–52D ingeren vi jekh kapitolo andar o romano „Ecoul Stringurilor”. O butono and-i fila Khelipen astarel la, ingerel la maj dur vaj aćhavel la. Angla svako nivelo dikhes i dimensija, o xarnipen e kapitolosqo thaj o res. O progreso aćhel p-o aparàto, thaj kana aćhaves i campanija, tiro purano drom irinel pes.
 - **Regizoro**: potrivinel o ritmo e cursako sar khelea.
 - **Mod**: normalo, relaksari, provokacija, Expert.
 - **Viteza**, **Aver zona**, **Komanda** (ating, volan, inklinacija), **Bi ameteala**, **Introdukcija**.

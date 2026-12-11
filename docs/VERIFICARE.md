@@ -10,6 +10,7 @@ Versiunea 1.0.0, 11 decembrie 2026.
 | Politica de securitate (CSP): nicio cerere externă, scripturi doar din fișier | `check` și deschidere în Chromium | fără erori în consolă |
 | Dialogul „Transparență” (versiune, rețea, date stocate) | deschis în Chromium, 360 px | se deschide, fără depășiri |
 | Meniul, în 3 limbi (de, yi, hy), toate butoanele apăsate | Chromium cu WebGL software | fără erori, fără text rămas în română |
+| Campania Ecoul Stringurilor: pornire, fișa nivelului, oprire și reluare | Chromium cu WebGL software (ro, en, de, sr, yi) | fără erori, fără text rămas în română |
 | Pagina de prezentare în toate cele 27 de limbi, la 360 px | Chromium | fără depășiri; idiș de la dreapta la stânga |
 | Legăturile relative din cele 27 de README-uri și din ghiduri | script | toate duc undeva |
 | Modul fără conexiune (PWA) | a doua vizită, fără rețea | merge |

@@ -44,6 +44,7 @@ Svaka soba ima tri broja. Zbroj znamenki svakoga je koordinata između 10 i 18. 
 ### Kartica Igra
 
 - **Kampanja**: 11 poglavlja koja redom otvaraju mehanike. Dok traje poglavlje, ostatak izbornika je zaključan.
+- **Ecoul Stringurilor**: druga kampanja sa 79 trasa: po jedna za svaku dimenziju, od 0D do Konačne singularnosti. Stadiji 1D–52D nose i po jedno poglavlje romana „Ecoul Stringurilor“. Gumb na kartici Igra pokreće je, nastavlja ili zaustavlja. Prije svake razine vidiš dimenziju, sažetak poglavlja i cilj. Napredak ostaje na uređaju, a kada zaustaviš kampanju, vraća se tvoja prijašnja trasa.
 - **Redatelj**: prilagođava ritam vožnje tvojoj igri.
 - **Način**: normalan, opuštanje, izazov, stručnjak.
 - **Brzina**, **Sljedeća zona**, **Upravljanje** (dodiri, volan, nagib), **Bez vrtoglavice**, **Uvod**.

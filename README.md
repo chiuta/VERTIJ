@@ -26,6 +26,8 @@ VERTIJ is a 3D ride through raymarched fractals that runs in the browser: 13.2 k
 - **The workshop**: a track editor, worlds from a word, a photo or a song, world codes to share.
 - **Sound**: a generated soundtrack in G minor at 85 BPM, or your own audio file.
 - **Comfort**: campaign, relaxed mode, no-dizziness mode, audio-only ride, photo mode, VR side-by-side, 180° dome.
+- **Ecoul Stringurilor**: a second campaign with 79 routes: one for every dimension, from 0D to the Final Singularity. Stages 1D–52D each carry a chapter of the novel “Ecoul Stringurilor”.
+- **Under the hood**: each world has its own shader program, compiled in the background: the ride starts at once on a light tier and steps up in quality only while frames stay fast.
 
 | | | |
 |---|---|---|

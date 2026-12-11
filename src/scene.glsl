@@ -94,8 +94,12 @@ float map(vec3 p){
   if(abs(uP.y)>.005){w+=uP.y*1.5*sin(w.yzx*.25);lf/=1.+.4*abs(uP.y);}
   if(uDepth>.5){float sc=pow(.7,uDepth);w.xz=rot(uDepth*.7)*w.xz;w=w*sc+uDepth*vec3(3.1,1.7,0.);lf/=sc;}
   float s=uP.x+uBeat*.25;float d;
+#ifdef ZONE
+  d=ZMAP(w,s);
+#else
   if(uZone==0)d=apo(w,s);else if(uZone==1)d=menger(w,s);else if(uZone==2)d=mbox(w,s);else if(uZone==3)d=sier(w,s);
   else if(uZone==4)d=coral(w,s);else if(uZone==5)d=cubes(w,s);else if(uZone==6)d=bulb(w,s);else if(uZone==7)d=julia(w,s);else if(uZone==8)d=tess(w,s);else if(uZone==9)d=horizon(w,s);else d=garden(w,s);
+#endif
   d*=lf;
 #ifndef LITE
   if(uHil>.5){float pd=1e9;vec3 a=uHP[0];

@@ -43,6 +43,8 @@ Každá místnost má tři čísla. Ciferný součet každého z nich je souřad
 
 **Hra**: Kampaň (11 kapitol; zbytek menu je při běžící kapitole zamčený), Režisér, Režim (normální, relaxace, výzva, expert), Rychlost, Další zóna, Ovládání, Bez závratí, Úvod, Kaleidoskop a Bonusová symetrie, Jízdní řád krychle (pasti se přesouvají každých 8 sekund), Věty na kolejích, Všechno na doby, Duet s duchem, Krychle dne, Jízda poslechem, Ukázková jízda, Sál.
 
+**Ecoul Stringurilor**: druhá kampaň se 79 trasami: jedna pro každou dimenzi, od 0D po Konečnou singularitu. Stupně 1D–52D nesou také po jedné kapitole románu „Ecoul Stringurilor“. Tlačítko na kartě Hra ji spustí, obnoví nebo zastaví. Před každou úrovní vidíš dimenzi, shrnutí kapitoly a cíl. Postup zůstává v zařízení, a když kampaň zastavíš, vrátí se tvoje předchozí trať.
+
 **Tvorba**: Editor trati, Světy a kódy (sdílení světa, vytvoření ze slova nebo fotografie, zkřížení dvou světů, přenos uložení), Lekce zóny, Foto režim, Atlas jízdy, Příběh cesty, Mapa krychle, Partitura ech, Kniha na kolejích.
 
 **Nastavení**: Kvalita (auto, eko, ultra, kino), VR vedle sebe, Kopule 180°, Celá obrazovka, Skrýt ovládání, Jazyk (27, ze seznamu), Zvuk a hudba, Tvoje hudba ze souboru, Stopy kol, Protokol ladění.

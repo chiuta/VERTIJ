@@ -10,6 +10,7 @@ Versione 1.0.0, 11 dicembre 2026.
 | Criterio di sicurezza (CSP): nessuna richiesta esterna, script solo dal file | `check` e apertura in Chromium | nessun errore in console |
 | Finestra «Trasparenza» (versione, rete, dati memorizzati) | aperta in Chromium, 360 px | si apre, senza overflow |
 | Menu in 3 lingue (de, yi, hy), ogni pulsante premuto | Chromium con WebGL software | nessun errore, nessun testo rumeno rimasto |
+| La campagna Ecoul Stringurilor: avvio, scheda del livello, arresto e ripresa | Chromium con WebGL software (ro, en, de, sr, yi) | nessun errore, nessun testo rumeno rimasto |
 | Pagina di presentazione in tutte le 27 lingue a 360 px | Chromium | nessun overflow; yiddish da destra a sinistra |
 | Link relativi nei 27 README e nelle guide | script | tutti funzionano |
 | Modalità offline (PWA) | seconda visita, senza rete | funziona |

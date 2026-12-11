@@ -10,6 +10,7 @@ Wersja 1.0.0, 11 grudnia 2026.
 | Polityka bezpieczeństwa (CSP): brak żądań zewnętrznych, skrypty tylko z pliku | `check` i otwarcie w Chromium | brak błędów w konsoli |
 | Okno „Przejrzystość" (wersja, sieć, zapisane dane) | otwarte w Chromium, 360 px | otwiera się, bez przepełnienia |
 | Menu w 3 językach (de, yi, hy), naciśnięto każdy przycisk | Chromium z programowym WebGL | bez błędów, nie został żaden rumuński tekst |
+| Kampania Ecoul Stringurilor: start, karta poziomu, zatrzymanie i wznowienie | Chromium z programowym WebGL (ro, en, de, sr, yi) | bez błędów, nie został żaden rumuński tekst |
 | Strona prezentacji we wszystkich 27 językach przy 360 px | Chromium | bez przepełnienia; jidysz od prawej do lewej |
 | Linki względne w 27 plikach README i w przewodnikach | skrypt | wszystkie się rozwiązują |
 | Tryb offline (PWA) | druga wizyta, bez sieci | działa |

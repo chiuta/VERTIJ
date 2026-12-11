@@ -26,6 +26,8 @@ VERTIJ si jekh phirdipen 3D prin fraktalja raymarched so ǧal ando browseri: 13,
 - **O atelieri**: editori e dromesko, lumja andar jekh lav, jekh fotografija ja jekh gili, kodurja e lumjenge te del len maj dur.
 - **O glaso**: jekh muzika kerdi ando than, ande sol minor ko 85 BPM, ja ti fajlo e glasosko.
 - **O komfort**: campanija, mod relaksari, mod bi ameteala, cursa numa pe kan, mod foto, VR rig pe rig, kupola 180°.
+- **Ecoul Stringurilor**: jekh dujto campanija, 79 dromença: jekh vaś svako dimensija, katar 0D ʒi k-e Agoruni Singularitata. E stadie 1D–52D ingeren vi jekh kapitolo andar o romano „Ecoul Stringurilor”.
+- **Tel o kapota**: svako lumja si la laqo shader-programo, kompilime and-o paluno plano: o prastipen astarel sigo p-jekh loko nivelo thaj vazdel i kalitèta numaj ʒi kaj e kadre aćhen sigutne.
 
 | | | |
 |---|---|---|

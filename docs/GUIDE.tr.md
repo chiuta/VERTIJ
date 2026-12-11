@@ -43,6 +43,8 @@ Her odanın üç sayısı vardır. Her birinin rakamları toplamı 10 ile 18 ara
 
 **Oyun**: Kampanya (11 bölüm; bir bölüm sürerken menünün geri kalanı kilitli), Yönetmen, Mod (normal, rahat, meydan okuma, uzman), Hız, Sonraki bölge, Kontrol, Baş dönmesi yok, Giriş, Kaleydoskop ve Bonus simetri, Küp çizelgesi (tuzaklar her 8 saniyede bir yer değiştirir), Raydaki teoremler, Her şey ritimde, Hayaletle düet, Günün küpü, Kulakla yarış, Tanıtım turu, Salon.
 
+**Ecoul Stringurilor**: 79 parkurlu ikinci bir kampanya: 0D’den Son Tekillik’e kadar her boyut için bir parkur. 1D–52D aşamaları ayrıca “Ecoul Stringurilor” romanından birer bölüm taşır. Oyun sekmesindeki düğme onu başlatır, sürdürür veya durdurur. Her seviyeden önce boyutu, bölümün özetini ve hedefi görürsün. İlerleme cihazda kalır; kampanyayı durdurduğunda önceki parkurun geri gelir.
+
 **Yaratım**: Parkur düzenleyici, Dünyalar ve kodlar (bir dünyayı paylaş, kelimeden veya fotoğraftan dünya kur, iki dünyayı çaprazla, kaydını taşı), Bölge dersi, Fotoğraf modu, Yarış atlası, Yolun hikâyesi, Küp haritası, Yankı partisyonu, Raydaki kitap.
 
 **Ayarlar**: Kalite (otomatik, eko, ultra, sinema), Yan yana VR, 180° kubbe, Tam ekran, Kontrolleri gizle, Dil (27, listeden), Ses ve müzik, Dosyadan müziğin, Tur izleri, Ayar günlüğü.

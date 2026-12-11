@@ -7,14 +7,15 @@ Versiune: 1.0.0 · Ultima actualizare: 11 decembrie 2026
 | Fișier | Rol |
 |---|---|
 | `vertij.html` | Aplicația, un singur fișier. Se construiește din `src/`. |
-| `index.html` | Pagina de prezentare, în 8 limbi. |
-| `src/page.html` | Scheletul HTML și CSS, plus shaderele de acumulare, estompare și compunere. |
+| `lang/*.js` | Pachetele de limbă ale aplicației (25 de limbi; româna și engleza sunt în fișier) și textele paginii de prezentare (`site-*.js`). |
+| `index.html` | Pagina de prezentare, în 27 de limbi (8 în pagină, 19 în `lang/site-*.js`). |
+| `src/page.html` | Scheletul HTML și CSS, shaderele de acumulare, estompare și compunere, plus blocul fff-kit (transparență, accesibilitate, copie de siguranță). |
 | `src/scene.glsl` | Shaderul scenei: fractalii, șina, materialele, lumina. |
-| `src/app.js` | Toată logica: joc, sunet, meniu, editor, coduri. |
-| `src/build.py` | Înlocuiește `{{SCENE}}` și `{{JS}}` din `page.html` și scrie `vertij.html`. |
+| `src/app.js` | Toată logica: joc, sunet, meniu, editor, coduri, campania Ecoul Stringurilor. |
+| `src/build.py` | Înlocuiește `{{SCENE}}` și `{{JS}}` din `page.html`, scrie `vertij.html` și reface sigiliile: hash-ul CSP al scriptului principal, mărimea, `sha256`, `data-fff-hash` și `app.json`. |
 | `sw.js`, `manifest.webmanifest` | Folosire fără rețea și instalare ca aplicație web. |
 
-Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împachetare.
+Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împachetare. Rezultatul e identic, octet cu octet, cu fișierul publicat. Kitul fff-kit din `page.html` se actualizează cu unealta lui, care nu se află în acest depozit. Dacă schimbi scriptul din `index.html`, hash-ul lui din politica de securitate a paginii trebuie recalculat de mână.
 
 ## Imaginea
 
@@ -23,9 +24,13 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - Un tur are 13 200 m: 11 zone de câte 1 200 m, cu o poartă la fiecare 40 m (330 de porți).
 - Trecerile: scenă → acumulare între cadre → două treceri de estompare pentru strălucire → compunere (netezire a muchiilor, estompare de mișcare, aberație cromatică, adâncime de câmp în modul foto).
 - Trepte de calitate: auto (rezoluție dinamică), eco, ultra, cinema (umbre, reflexii și refracții parcurse cu raza, lumină volumetrică).
-- Trei variante de shader. Dacă un cadru durează peste 45 ms timp de 3 secunde, aplicația trece pe eco, apoi pe varianta simplă. Varianta simplă nu are camerele Hilbert și urmele turelor.
+- Fiecare lume are propriul program de shader (`#define ZONE`), în trei variante de complexitate. Programul se compilează fără să blocheze pagina (`KHR_parallel_shader_compile`, unde există), iar cel al lumii următoare se pregătește la 3 secunde după intrarea într-o lume.
+- Pornirea: primele cadre se desenează la rezoluție mică; la prima vizită cursa începe pe varianta cea mai simplă și urcă o treaptă când cadrele sunt rapide; dacă în următoarele 120 de cadre unul trece de 48 ms, revine și nu mai încearcă. Reușita se ține minte în `vertij.tier0`.
+- Pe „auto”, imaginea are un buget de 650 000 de pixeli, iar rezoluția scade repede când un cadru trece de 90 ms.
+- Dacă un cadru durează peste 45 ms timp de 3 secunde, aplicația trece pe eco, apoi pe varianta simplă. Varianta simplă nu are camerele Hilbert și urmele turelor.
+- La pierderea contextului WebGL pagina se reîncarcă la rezoluție mică. Erorile de shader apar pe ecran, nu doar în consolă.
 - O textură de date de 1024×4 ține starea cristalelor, stelele constelației și urmele turelor.
-- O trecere de sondare redă 4 pixeli cu distanța până la fractal în jurul vagonetului; din ea vine contactul în timpul planării.
+- O trecere de sondare redă 4 pixeli cu distanța până la fractal în jurul vagonetului; din ea vine contactul în timpul planării. Citirea ei se face înaintea desenării scenei, ca procesorul să nu aștepte tot cadrul.
 
 ## Regulile cubului
 
@@ -34,13 +39,20 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - Sumele de cifre divizibile cu 3 nu pot da numere prime, așa că acele camere sunt sigure.
 - O bifurcație schimbă o coordonată cu 1. La marginea 10 sau 18 e ieșirea din cub.
 
+## Ecoul Stringurilor
+
+- 79 de stadii: 0D–60D una câte una, apoi 18 trepte care cuprind intervale, de la 61–70D până la „Dincolo de Absolut-∞”, Singularitatea Finală. Numele și descrierile dimensiunilor vin de pe centrulstring.com; stadiile 1D–52D poartă și titlul și rezumatul capitolului corespunzător din roman.
+- Fiecare stadiu își calculează traseul dintr-o sămânță fixă (numărul stadiului), deci e același pentru toată lumea: 0D și 1D sunt drepte, 2D cotește doar în plan, iar de la 3D în sus numărul de armonice crește. Cuvântul-cheie al stadiului alege lumea, nuanța și amplitudinea: mică pentru liniște, armonie și unitate, mare pentru paradox, furtună, fractură și umbră.
+- Obiectivul e unul dintre cele 11 ale campaniei de bază, cu ținta mărită pe treptele de sus; viteza crește de la 0,9× la 1,6×.
+- Stadiul curent se păstrează în `vertij.ec`. Traseul, lumile și reglajele de dinainte se țin deoparte și revin la oprire; traseul campaniei nu îl suprascrie pe cel salvat de utilizator.
+
 ## Sunetul
 
 Web Audio, fără fișiere: pad, bas, arpegiu și tobe în sol minor la 85 BPM, pe progresia Gm–Eb–Bb–F. Un fișier audio al utilizatorului poate înlocui muzica; un analizor îi extrage pulsul. Vocea folosește `speechSynthesis`.
 
 ## Date și confidențialitate
 
-- Nicio cerere către vreun server al aplicației. Singura resursă externă e fontul Unbounded de la Google Fonts; fără rețea se folosește fontul sistemului.
+- Nicio cerere către vreun server, nici măcar pentru fonturi: politica de securitate a paginii (CSP) permite doar fișierele din același loc. Pachetele de limbă se încarcă din `lang/`.
 - Recordurile, urmele, fantomele și reglajele stau în `localStorage`, pe aparat.
 - Codurile de lume și de salvare sunt JSON în base64, pe care utilizatorul le copiază singur.
 - Fotografia și fișierul audio alese de utilizator sunt citite local și nu pleacă nicăieri.

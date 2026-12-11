@@ -26,6 +26,8 @@ VERTIJ es un viaje 3D por fractales dibujados con trazado de rayos que funciona 
 - **El taller**: editor de trazado, mundos a partir de una palabra, una foto o una canción, códigos de mundo para compartir.
 - **El sonido**: banda sonora generada en sol menor a 85 BPM, o tu archivo de audio.
 - **Comodidad**: campaña, modo relajado, modo sin mareo, viaje de oído, modo foto, VR lado a lado, cúpula de 180°.
+- **Ecoul Stringurilor**: una segunda campaña con 79 trazados: uno por cada dimensión, desde 0D hasta la Singularidad Final. Las etapas 1D–52D llevan además un capítulo de la novela «Ecoul Stringurilor».
+- **Bajo el capó**: cada mundo tiene su propio programa de shader, compilado en segundo plano: el viaje empieza al instante en un nivel ligero y sube de calidad solo mientras los fotogramas siguen siendo rápidos.
 
 | | | |
 |---|---|---|

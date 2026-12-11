@@ -26,6 +26,8 @@ VERTIJ estas 3D-veturo tra fraktaloj de radiomarŝado, kiu funkcias en la retumi
 - **La laborejo**: vojredaktilo, mondoj el vorto, foto aŭ kanto, mondaj kodoj por kunhavigo.
 - **Sono**: generita sonbendo en sol minoro je 85 BPM, aŭ via propra sondosiero.
 - **Komforto**: kampanjo, malstreĉa reĝimo, reĝimo sen kapturno, veturo nur laŭ aŭdo, foto-reĝimo, VR flanko-ĉe-flanke, kupolo 180°.
+- **Ecoul Stringurilor**: dua kampanjo kun 79 vojoj: po unu por ĉiu dimensio, de 0D ĝis la Fina Singulareco. La stadioj 1D–52D portas ankaŭ po unu ĉapitron de la romano „Ecoul Stringurilor“.
+- **Sub la kapoto**: ĉiu mondo havas sian propran ŝaderan programon, kompilatan en la fono: la veturo komenciĝas tuj je malpeza ŝtupo kaj altigas la kvaliton nur dum la kadroj restas rapidaj.
 
 | | | |
 |---|---|---|

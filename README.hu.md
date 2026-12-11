@@ -26,6 +26,8 @@ A VERTIJ egy böngészőben futó 3D-s menet sugárléptetéssel rajzolt fraktá
 - **A műhely**: pályaszerkesztő, világok egy szóból, fényképből vagy dalból, megosztható világkódok.
 - **A hang**: generált zene g-mollban, 85 BPM-mel, vagy a saját hangfájlod.
 - **Kényelem**: kampány, pihentető mód, szédülésmentes mód, hallás utáni menet, fotómód, egymás melletti VR-nézet, 180°-os kupola.
+- **Ecoul Stringurilor**: egy második kampány 79 pályával: minden dimenzióhoz egy, a 0D-től a Végső Szingularitásig. Az 1D–52D szakaszok az „Ecoul Stringurilor” című regény egy-egy fejezetét is hordozzák.
+- **A motorháztető alatt**: minden világnak saját shaderprogramja van, amely a háttérben fordul le: a menet azonnal elindul egy könnyű fokozaton, és csak addig lép feljebb minőségben, amíg a képkockák gyorsak maradnak.
 
 | | | |
 |---|---|---|

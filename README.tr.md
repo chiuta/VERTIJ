@@ -26,6 +26,8 @@ VERTIJ, tarayıcıda çalışan, ışın yürütmeli fraktallar arasında 3D bir
 - **Atölye**: parkur düzenleyici, bir kelimeden, fotoğraftan veya şarkıdan dünyalar, paylaşılacak dünya kodları.
 - **Ses**: 85 BPM'de sol minörde üretilmiş bir fon müziği ya da kendi ses dosyan.
 - **Rahatlık**: kampanya, rahat mod, baş dönmesi olmayan mod, yalnızca kulakla yarış, fotoğraf modu, yan yana VR, 180° kubbe.
+- **Ecoul Stringurilor**: 79 parkurlu ikinci bir kampanya: 0D’den Son Tekillik’e kadar her boyut için bir parkur. 1D–52D aşamaları ayrıca “Ecoul Stringurilor” romanından birer bölüm taşır.
+- **Kaputun altında**: her dünyanın arka planda derlenen kendi shader programı vardır: sürüş hafif bir kademede hemen başlar ve kareler hızlı kaldığı sürece kaliteyi yükseltir.
 
 | | | |
 |---|---|---|

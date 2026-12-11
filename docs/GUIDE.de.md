@@ -43,6 +43,8 @@ Jeder Raum hat drei Zahlen. Die Quersumme jeder Zahl ist eine Koordinate zwische
 
 **Spiel**: Kampagne (11 Kapitel; der Rest des Menüs ist gesperrt, solange ein Kapitel läuft), Regisseur, Modus (normal, entspannt, Herausforderung, Experte), Tempo, Nächste Zone, Steuerung, Ohne Schwindel, Intro, Kaleidoskop und Bonus-Symmetrie, Würfel-Fahrplan (Fallen wechseln alle 8 Sekunden), Theoreme auf der Schiene, Alles im Takt, Duett mit dem Geist, Würfel des Tages, Fahrt nach Gehör, Demotour, Saal.
 
+**Ecoul Stringurilor**: eine zweite Kampagne mit 79 Strecken: eine für jede Dimension, von 0D bis zur letzten Singularität. Die Stufen 1D–52D tragen außerdem je ein Kapitel des Romans „Ecoul Stringurilor“. Die Schaltfläche im Reiter Spiel startet sie, setzt sie fort oder stoppt sie. Vor jedem Level siehst du die Dimension, die Zusammenfassung des Kapitels und das Ziel. Der Fortschritt bleibt auf dem Gerät, und wenn du die Kampagne stoppst, kehrt deine vorherige Strecke zurück.
+
 **Kreation**: Streckeneditor, Welten und Codes (eine Welt teilen, eine aus einem Wort oder einem Foto erschaffen, zwei Welten kreuzen, deinen Speicherstand übertragen), Zonenlektion, Fotomodus, Fahrtatlas, Geschichte des Weges, Würfelkarte, Echo-Partitur, Buch auf der Schiene.
 
 **Einstellungen**: Qualität (auto, eco, ultra, Cinema), VR nebeneinander, 180°-Kuppel, Vollbild, Steuerung ausblenden, Sprache (27, aus einer Liste), Ton und Musik, Deine Musik aus einer Datei, Rundenspuren, Abstimmungsprotokoll.

@@ -10,6 +10,7 @@ Version 1.0.0, 11 décembre 2026.
 | Politique de sécurité (CSP) : aucune requête externe, scripts uniquement depuis le fichier | `check` et ouverture dans Chromium | aucune erreur dans la console |
 | Boîte de dialogue « Transparence » (version, réseau, données stockées) | ouverte dans Chromium, 360 px | s'ouvre, sans débordement |
 | Menu en 3 langues (de, yi, hy), chaque bouton actionné | Chromium avec WebGL logiciel | aucune erreur, plus aucun texte roumain |
+| La campagne Ecoul Stringurilor : démarrage, fiche du niveau, arrêt et reprise | Chromium avec WebGL logiciel (ro, en, de, sr, yi) | aucune erreur, plus aucun texte roumain |
 | Page de présentation dans les 27 langues à 360 px | Chromium | sans débordement ; yiddish de droite à gauche |
 | Liens relatifs dans les 27 README et les guides | script | tous fonctionnent |
 | Mode hors ligne (PWA) | seconde visite, sans réseau | fonctionne |

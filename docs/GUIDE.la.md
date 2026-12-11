@@ -44,6 +44,7 @@ Quaeque cella tres numeros habet. Summa digitorum cuiusque est coordinata inter 
 ### Pagina Ludus
 
 - **Expeditio**: 11 capita quae mechanica per ordinem aperiunt. Dum caput currit, reliquus index clausus est.
+- **Ecoul Stringurilor**: altera expeditio cum 79 viis: una pro quaque dimensione, a 0D usque ad Singularitatem Ultimam. Gradus 1D–52D singula quoque capitula fabulae „Ecoul Stringurilor“ ferunt. Bulla in scheda Ludus eam incipit, continuat aut sistit. Ante quemque gradum dimensionem, summarium capituli et propositum vides. Progressus in instrumento manet, et cum expeditionem sistis, via tua prior redit.
 - **Rector**: cursus rhythmum ad tuum ludum aptat.
 - **Modus**: normalis, remissus, certamen, peritus.
 - **Celeritas**, **Zona proxima**, **Gubernatio** (tactus, rota, inclinatio), **Sine vertigine**, **Introitus**.

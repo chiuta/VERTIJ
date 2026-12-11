@@ -43,6 +43,8 @@ Every room has three numbers. The digit sum of each is a coordinate between 10 a
 
 **Game**: Campaign (11 chapters; the rest of the menu is locked while a chapter runs), Director, Mode (normal, relaxed, challenge, expert), Speed, Next zone, Control, No dizziness, Intro, Kaleidoscope and Bonus symmetry, Cube schedule (traps move every 8 seconds), Theorems on the rail, Everything on the beat, Duet with the ghost, Daily cube, Audio-only ride, Demo tour, Hall.
 
+**Ecoul Stringurilor**: a second campaign with 79 routes: one for every dimension, from 0D to the Final Singularity. Stages 1D–52D each carry a chapter of the novel “Ecoul Stringurilor”. The button in the Game tab starts, resumes or stops it. Before each level you see the dimension, the chapter summary and the objective. Progress stays on your device, and when you stop the campaign your previous track comes back.
+
 **Create**: Track editor, Worlds and codes (share a world, build one from a word or a photo, cross two worlds, move your save), Zone lesson, Photo mode, Ride atlas, Story of the road, Cube map, Echo score, Book on the rail.
 
 **Settings**: Quality (auto, eco, ultra, cinema), VR side-by-side, 180° dome, Full screen, Hide controls, Language (27, from a list), Sound and music, Your music from a file, Lap trails, Tuning log.

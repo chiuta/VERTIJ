@@ -43,6 +43,8 @@ Każdy pokój ma trzy numery. Suma cyfr każdego z nich to współrzędna od 10 
 
 **Gra**: Kampania (11 rozdziałów; reszta menu jest zablokowana, gdy trwa rozdział), Reżyser, Tryb (normalny, relaks, wyzwanie, ekspert), Prędkość, Następna strefa, Sterowanie, Bez zawrotów głowy, Wstęp, Kalejdoskop i Symetria bonusowa, Rozkład sześcianu (pułapki przesuwają się co 8 sekund), Twierdzenia na szynach, Wszystko w rytmie, Duet z duchem, Sześcian dnia, Przejazd na słuch, Przejazd pokazowy, Sala.
 
+**Ecoul Stringurilor**: druga kampania z 79 trasami: po jednej na każdy wymiar, od 0D do Ostatecznej Osobliwości. Etapy 1D–52D niosą też po rozdziale powieści „Ecoul Stringurilor”. Przycisk na karcie Gra uruchamia ją, wznawia lub zatrzymuje. Przed każdym poziomem widzisz wymiar, streszczenie rozdziału i cel. Postęp zostaje na urządzeniu, a gdy zatrzymasz kampanię, wraca twoja poprzednia trasa.
+
 **Tworzenie**: Edytor trasy, Światy i kody (udostępnij świat, zbuduj go ze słowa lub zdjęcia, skrzyżuj dwa światy, przenieś swój zapis), Lekcja strefy, Tryb foto, Atlas przejazdu, Opowieść o drodze, Mapa sześcianu, Partytura ech, Książka na szynach.
 
 **Ustawienia**: Jakość (auto, eko, ultra, kino), Widok VR obok siebie, Kopuła 180°, Pełny ekran, Ukryj sterowanie, Język (27, z listy), Dźwięk i muzyka, Twoja muzyka z pliku, Ślady okrążeń, Dziennik strojenia.

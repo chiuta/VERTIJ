@@ -44,6 +44,7 @@ Cada habitación tiene tres números. La suma de las cifras de cada uno es una c
 ### Pestaña Juego
 
 - **Campaña**: 11 capítulos que desbloquean las mecánicas una a una. Mientras dura un capítulo, el resto del menú está bloqueado.
+- **Ecoul Stringurilor**: una segunda campaña con 79 trazados: uno por cada dimensión, desde 0D hasta la Singularidad Final. Las etapas 1D–52D llevan además un capítulo de la novela «Ecoul Stringurilor». El botón de la pestaña Juego la inicia, la continúa o la detiene. Antes de cada nivel ves la dimensión, el resumen del capítulo y el objetivo. El progreso se queda en el dispositivo y, cuando detienes la campaña, vuelve tu trazado anterior.
 - **Director**: ajusta el ritmo de la carrera según cómo juegas.
 - **Modo**: normal, relajado, desafío, experto.
 - **Velocidad**, **Zona siguiente**, **Control** (toques, volante, inclinación), **Sin mareos**, **Introducción**.

@@ -10,6 +10,7 @@ Versia 1.0.0, 11 dekembri 2026.
 | Siguripnasqi politika (CSP): chi si avrutne mangipa, skriptura numai andar o file | `check` thaj putrdipen ando Chromium | chi si zaljarimata ando konsolo |
 | Dialogo „Spasimos” (versia, rrjeta, rakhle datumura) | putrdo ando Chromium, 360 px | putrel pe, chi si ari-te-bishter |
 | Meniu ande 3 chhiba (de, yi, hy), sakho buton dabado | Chromium le softuerosko WebGL | chi si zaljarimata, chi armasto ruminikano lav |
+| I campanija Ecoul Stringurilor: astaripen, lil e nivelosqo, aćhavipen thaj palem astaripen | Chromium le softuerosko WebGL (ro, en, de, sr, yi) | chi si zaljarimata, chi armasto ruminikano lav |
 | Phagiri le sikavipnasqi ando sa 27 chhiba, 360 px | Chromium | chi si ari-te-bishter; o yiddish katar o chacho ko çhuro |
 | Relativne linkura ando 27 README thaj ando vodiciya | skripto | sa kerena buti |
 | Offline modo (PWA) | dujto dikhipen, bi rrjetako | kerel buti |

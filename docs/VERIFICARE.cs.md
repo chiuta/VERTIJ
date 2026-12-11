@@ -10,6 +10,7 @@ Verze 1.0.0, 11. prosince 2026.
 | Bezpečnostní politika (CSP): žádné externí požadavky, skripty jen ze souboru | `check` a otevření v Chromiu | žádné chyby v konzoli |
 | Dialog „Transparentnost" (verze, síť, uložená data) | otevřen v Chromiu, 360 px | otevře se, bez přetečení |
 | Nabídka ve 3 jazycích (de, yi, hy), stisknuto každé tlačítko | Chromium se softwarovým WebGL | žádné chyby, žádný rumunský text nezůstal |
+| Kampaň Ecoul Stringurilor: spuštění, karta úrovně, zastavení a pokračování | Chromium se softwarovým WebGL (ro, en, de, sr, yi) | žádné chyby, žádný rumunský text nezůstal |
 | Prezentační stránka ve všech 27 jazycích při 360 px | Chromium | bez přetečení; jidiš zprava doleva |
 | Relativní odkazy ve 27 souborech README a v příručkách | skript | všechny se vyřeší |
 | Režim offline (PWA) | druhá návštěva, bez sítě | funguje |

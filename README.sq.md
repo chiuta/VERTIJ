@@ -26,6 +26,8 @@ VERTIJ është një udhëtim 3D nëpër fraktale të vizatuara me raymarching, q
 - **Punishtja**: redaktor shtegu, botë nga një fjalë, një foto ose një këngë, kode botësh për t'i ndarë.
 - **Zëri**: një ritëm zanor i gjeneruar në sol minor me 85 BPM, ose skedari yt audio.
 - **Rehati**: fushatë, mënyrë çlodhjeje, mënyrë pa marramendje, udhëtim vetëm me vesh, modaliteti foto, VR krah për krah, kupolë 180°.
+- **Ecoul Stringurilor**: një fushatë e dytë me 79 shtigje: nga një për çdo dimension, nga 0D deri te Singulariteti Përfundimtar. Stadet 1D–52D mbajnë edhe nga një kapitull të romanit “Ecoul Stringurilor”.
+- **Nën kapuç**: çdo botë ka programin e vet të shader-it, të kompiluar në sfond: udhëtimi nis menjëherë në një shkallë të lehtë dhe e ngre cilësinë vetëm për sa kohë kuadrot mbeten të shpejta.
 
 | | | |
 |---|---|---|

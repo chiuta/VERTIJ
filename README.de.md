@@ -26,6 +26,8 @@ VERTIJ ist eine 3D-Fahrt durch per Raymarching gezeichnete Fraktale, die im Brow
 - **Die Werkstatt**: Streckeneditor, Welten aus einem Wort, einem Foto oder einem Lied, Weltcodes zum Weitergeben.
 - **Der Klang**: erzeugter Soundtrack in g-Moll bei 85 BPM oder die eigene Audiodatei.
 - **Komfort**: Kampagne, Entspannungsmodus, Modus ohne Schwindel, Fahrt nach Gehör, Fotomodus, VR nebeneinander, 180°-Kuppel.
+- **Ecoul Stringurilor**: eine zweite Kampagne mit 79 Strecken: eine für jede Dimension, von 0D bis zur letzten Singularität. Die Stufen 1D–52D tragen außerdem je ein Kapitel des Romans „Ecoul Stringurilor“.
+- **Unter der Haube**: jede Welt hat ihr eigenes Shader-Programm, das im Hintergrund kompiliert wird: Die Fahrt beginnt sofort auf einer leichten Stufe und steigt nur in der Qualität, solange die Bilder schnell bleiben.
 
 | | | |
 |---|---|---|

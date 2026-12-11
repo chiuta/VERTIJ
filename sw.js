@@ -1,5 +1,5 @@
 // VERTIJ: păstrează pagina și jocul pentru folosire fără rețea. Rețeaua întâi, copia locală când rețeaua lipsește.
-var C='vertij-1.0.0',F=['./','index.html','vertij.html','manifest.webmanifest','assets/icon.svg','assets/apollonian.jpg','assets/joc.jpg','assets/hipercub.jpg'];
+var C='vertij-1.0.0',F=['./','index.html','vertij.html','manifest.webmanifest','assets/icon.svg','assets/apollonian.jpg','assets/joc.jpg','assets/hipercub.jpg','assets/ecou.jpg'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(F);}).then(function(){return self.skipWaiting();}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n!==C;}).map(function(n){return caches.delete(n);}));}).then(function(){return self.clients.claim();}));});
 self.addEventListener('fetch',function(e){if(e.request.method!=='GET')return;
