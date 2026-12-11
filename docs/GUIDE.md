@@ -1,0 +1,63 @@
+# VERTIJ: user guide
+
+Version: 1.0.0 · Last updated: 11 December 2026 · [Română](GHID.md)
+
+## Before you start
+
+The picture moves fast, rolls and pulses. If you are sensitive to flashing lights or motion sickness, press **No dizziness** in the intro or do not use the app. Stop if you feel unwell.
+
+You need a recent browser with WebGL. On weak devices the picture drops to a lower quality by itself and tells you so. Switch the interface to English from Menu → Settings → Language.
+
+## The screen
+
+- **Top left**: world name, the room's three numbers, scale, cube coordinates and, when active, the mission or chapter goal.
+- **Top right**: speed, score, crystal chain, lives, record and G-force.
+- **Bottom**: Brake, Jump, Turbo, Back 5 s, Pause, Menu and the 4D slider.
+
+## Controls
+
+| Action | Touch | Keyboard |
+|---|---|---|
+| Change lane | tap left or right | ← → |
+| Look around | drag | |
+| Speed | Brake, Turbo | ↓ ↑ |
+| Jump | Jump | Enter |
+| Pause | Pause | Space |
+| Rotate the fourth dimension | 4D slider | Q, E |
+| Climb or dive while gliding | | ↑ ↓ |
+
+## How to play
+
+1. **Crystals** sit on three lanes and come in three colours. Three of one colour in a row start the **kaleidoscope bonus** for 12 seconds.
+2. During the bonus the world folds into 3, 6, 8 or 12 mirrors (your choice in the menu; more mirrors, higher multiplier). Only one wedge is real; the others show shifted lanes.
+3. **Gaps** in the rail are short (jump) or long (glide).
+4. **Forks** move you one step along one axis of the cube.
+5. **Loops** and **Hilbert chambers** come near the end of each world.
+6. At the end of a lap the worlds are reshuffled and the scale drops.
+
+## The cube
+
+Every room has three numbers. The digit sum of each is a coordinate between 10 and 18. If one of the numbers is **prime**, the room holds a trap: a cube, a laser or walls. Rooms whose sums are all divisible by 3 are safe. Reach 10 or 18 on any coordinate and you have found the exit: the lap ends early, with a prize.
+
+## The menu
+
+**Game**: Campaign (11 chapters; the rest of the menu is locked while a chapter runs), Director, Mode (normal, relaxed, challenge, expert), Speed, Next zone, Control, No dizziness, Intro, Kaleidoscope and Bonus symmetry, Cube schedule (traps move every 8 seconds), Theorems on the rail, Everything on the beat, Duet with the ghost, Daily cube, Audio-only ride, Demo tour, Hall.
+
+**Create**: Track editor, Worlds and codes (share a world, build one from a word or a photo, cross two worlds, move your save), Zone lesson, Photo mode, Ride atlas, Story of the road, Cube map, Echo score, Book on the rail.
+
+**Settings**: Quality (auto, eco, ultra, cinema), VR side-by-side, 180° dome, Full screen, Hide controls, Language, Sound and music, Your music from a file, Lap trails, Tuning log.
+
+## Your data
+
+Records, trails and settings stay on the device, in browser storage. The app sends nothing anywhere. To move them, use the save code in Worlds and codes.
+
+## Limits
+
+- Version 1.0 has only been checked in a browser with software rendering. Phones, sound and the Hall modes have not been tried yet.
+- The Hall modes only work when the page runs as a Claude artifact.
+- The simplest picture variant has no Hilbert chambers and no lap trails.
+- Long texts (lessons, story, help) are in Romanian only.
+
+## Problems and ideas
+
+<https://github.com/chiuta/VERTIJ/issues> or alexio@trom.tf. Pasting the **Tuning log** helps a lot.

@@ -1,0 +1,60 @@
+# VERTIJ
+
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+
+**A roller coaster through eleven fractal worlds, in a single HTML file.**
+
+Version: 1.0.0 · Last updated: 11 December 2026 · Status: experimental
+
+![VERTIJ](assets/apollonian.jpg)
+
+## What it is
+
+VERTIJ is a 3D ride through raymarched fractals that runs in the browser: 13.2 km per lap, eleven worlds, three lanes, crystals, traps, loops and a cube of 729 numbered rooms. It needs no install, no account and no server, and it shows no ads.
+
+## Try it
+
+- Online: open the presentation page and press **Start the ride**. → <https://chiuta.github.io/VERTIJ/>
+- Offline: download `vertij.html` and open it in a recent browser. Everything is in that one file.
+
+## What is inside
+
+- **Eleven worlds**: Eternal Horizon, Apollonian Cathedral, Menger City, Mandelbox Fleet, Sierpinski Temples, Your Garden, Gyroid Reef, Cube Maze, Mandelbulb Garden, Quaternion Julia, 4D Hypercube.
+- **The ride**: lanes, jumps over gaps, gliding, helical loops, Hilbert chambers, forks, a 5-second rewind.
+- **The kaleidoscope**: three crystals in a row fold the world into 3, 6, 8 or 12 mirrors.
+- **The cube**: room numbers whose digit sums are coordinates; primes mean traps; the edge is the exit.
+- **The workshop**: a track editor, worlds from a word, a photo or a song, world codes to share.
+- **Sound**: a generated soundtrack in G minor at 85 BPM, or your own audio file.
+- **Comfort**: campaign, relaxed mode, no-dizziness mode, audio-only ride, photo mode, VR side-by-side, 180° dome.
+
+| | | |
+|---|---|---|
+| ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+
+## Controls
+
+Touch: tap left or right to change lane, drag to look around. Keyboard: ← → lane, ↑ ↓ speed, Enter jump, Space pause, Q and E rotate the fourth dimension.
+
+## Known limits
+
+- Checked only in a browser with software rendering. Real phones, sound and multi-device modes have not been tried yet.
+- The interface is in Romanian and English (2 of 8). Long help texts are in Romanian only.
+- The hall vote, pilot and navigator, and the orchestra work only when the page runs as a Claude artifact; in the standalone file they stay off.
+- The picture moves fast and pulses. People sensitive to flashing lights or motion sickness should use “No dizziness” mode or avoid the app.
+
+## Documentation
+
+[User guide (RO)](docs/GHID.md) · [User guide (EN)](docs/GUIDE.md) · [Technical note (RO)](docs/TEHNIC.md) · [Changelog](CHANGELOG.md)
+
+## Build
+
+`cd src && python3 build.py` joins `page.html`, `scene.glsl` and `app.js` into one file.
+
+## Licence
+
+Apache-2.0. © 2026 Alexandru-Ionuț Chiuță (Alexio). A personal project, not an official service. [LICENSE](LICENSE) · [NOTICE](NOTICE)
+
+## Support
+
+[Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings) · [chiuta.ro](https://chiuta.ro)

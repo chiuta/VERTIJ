@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERTIJ · montagne-russe prin unsprezece lumi fractale</title>
+<meta name="description" content="VERTIJ: o cursă de montagne-russe prin unsprezece lumi fractale, direct în browser. Un singur fișier, fără instalare, fără conturi, fără reclame.">
+<meta property="og:title" content="VERTIJ · montagne-russe fractal">
+<meta property="og:description" content="Unsprezece lumi fractale, 13 km pe tur, un singur fișier HTML.">
+<meta property="og:image" content="assets/apollonian.jpg">
+<meta name="theme-color" content="#07050d">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f3efe6;--dim:#bdb6cb;--bg:#07050d;--card:#120d1f;--edge:rgba(255,255,255,.14);--hot:#ffb347;--cy:#5fe3ff;--mg:#ff5fd2;
+  --display:"Unbounded",ui-rounded,system-ui,sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fs:1;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:calc(16px*var(--fs))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;overflow-x:hidden}
+body.hc{--dim:#fff;--edge:#fff;--card:#000;--bg:#000}
+body.still *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+a{color:var(--cy)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+#gl,.hero .still-bg{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,5,13,.35) 0%,rgba(7,5,13,0) 30%,rgba(7,5,13,.75) 72%,var(--bg) 100%)}
+.hero .wrap{width:100%;padding-bottom:56px;padding-top:120px}
+.kicker{font:700 .78rem var(--display);letter-spacing:.28em;text-transform:uppercase;color:var(--hot)}
+h1{font-weight:900;font-size:clamp(3.4rem,17vw,11rem);letter-spacing:-.02em;margin:.1em 0 .12em -.04em;
+  background:linear-gradient(100deg,#fff 0%,var(--hot) 38%,var(--mg) 68%,var(--cy) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 30px rgba(0,0,0,.6))}
+body.hc h1{background:none;color:#fff}
+.tag{font:700 clamp(1.05rem,3.4vw,1.7rem) var(--display);max-width:22ch}
+.lead{max-width:56ch;color:var(--ink);font-size:1.06rem;margin:18px 0 26px;text-shadow:0 1px 8px #000}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:700 .95rem var(--display);text-decoration:none;border:1px solid var(--edge);color:var(--ink);background:rgba(14,10,24,.6);backdrop-filter:blur(8px)}
+.btn.go{background:linear-gradient(100deg,var(--hot),var(--mg));color:#150a12;border:0;box-shadow:0 8px 40px rgba(255,95,210,.35)}
+.btn:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.ver{margin-top:22px;font-size:.82rem;color:var(--dim)}
+.topbar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;gap:10px}
+.topbar b{font:900 1rem var(--display);letter-spacing:.08em}
+select,.ib{min-height:44px;border-radius:999px;border:1px solid var(--edge);background:rgba(14,10,24,.7);color:var(--ink);font:600 .9rem var(--body);padding:0 14px}
+/* sections */
+section{padding:72px 0}
+h2{font-weight:700;font-size:clamp(1.7rem,5.4vw,3rem);margin-bottom:14px}
+.sub{color:var(--dim);max-width:62ch;margin:0 0 30px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:-10px}
+.stat{border:1px solid var(--edge);border-radius:18px;padding:18px;background:var(--card)}
+.stat b{display:block;font:900 clamp(1.8rem,6vw,2.8rem) var(--display);color:var(--hot);font-variant-numeric:tabular-nums}
+.stat span{color:var(--dim);font-size:.9rem}
+.worlds{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.world{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/10;border:1px solid var(--edge);background:var(--card);margin:0}
+.world img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.world:hover img{transform:scale(1.08)}
+.world figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font:700 .95rem var(--display);background:linear-gradient(transparent,rgba(7,5,13,.92))}
+.world i{font:400 .72rem var(--body);color:var(--hot);display:block;font-style:normal;letter-spacing:.1em}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.feat{border:1px solid var(--edge);border-radius:18px;padding:22px;background:linear-gradient(160deg,var(--card),rgba(18,13,31,.3))}
+.feat h3{font-size:1.1rem;margin-bottom:8px;color:var(--cy)}
+.feat:nth-child(3n+2) h3{color:var(--mg)}.feat:nth-child(3n) h3{color:var(--hot)}
+.feat p{margin:0;color:var(--dim)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.split img{width:100%;border-radius:18px;border:1px solid var(--edge);display:block}
+dl{margin:0}dt{font:700 .9rem var(--display);color:var(--hot);margin-top:14px}dd{margin:4px 0 0;color:var(--dim)}
+.note{border-left:4px solid var(--hot);padding:16px 20px;background:var(--card);border-radius:0 14px 14px 0;color:var(--ink);max-width:70ch}
+.docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+footer{border-top:1px solid var(--edge);padding:34px 0 90px;color:var(--dim);font-size:.9rem}
+footer a{margin-right:14px;display:inline-block;padding:6px 0}
+/* unelte fixe */
+.tools{position:fixed;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:20}
+.share{position:fixed;left:10px;top:50%;transform:translateY(-50%);z-index:20}
+.rb{width:44px;height:44px;border-radius:50%;border:1px solid var(--edge);background:rgba(14,10,24,.82);color:var(--ink);font:700 .9rem var(--body);cursor:pointer}
+#panel{position:fixed;right:62px;top:50%;transform:translateY(-50%);background:#120d1f;border:1px solid var(--edge);border-radius:16px;padding:12px;display:none;flex-direction:column;gap:8px;z-index:21;min-width:200px}
+#panel.open{display:flex}#panel button{min-height:44px;border-radius:10px;border:1px solid var(--edge);background:transparent;color:var(--ink);font:600 .9rem var(--body);cursor:pointer;text-align:left;padding:0 12px}
+#panel button[aria-pressed=true]{background:var(--hot);color:#150a12}
+#up{opacity:0;pointer-events:none;transition:opacity .3s}#up.on{opacity:1;pointer-events:auto}
+#bmc{position:fixed;right:14px;bottom:14px;z-index:19;display:none}
+@media (max-width:760px){.worlds{grid-template-columns:1fr 1fr;gap:10px}.world figcaption{font-size:.72rem;padding:24px 10px 8px}.tools,.share{top:auto;bottom:12px;transform:none}#panel{right:10px;top:auto;bottom:116px;transform:none}#bmc{bottom:120px}.split{grid-template-columns:1fr}.hero .wrap{padding-bottom:40px}section{padding:52px 0}.wrap{padding:0 18px}.tools{right:6px}.share{left:6px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="still-bg" src="assets/apollonian.jpg" alt="" aria-hidden="true">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="topbar"><b>VERTIJ</b>
+    <select id="lang" aria-label="Limbă · Language">
+      <option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="it">Italiano</option>
+      <option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="hu">Magyar</option>
+    </select></div>
+  <div class="wrap">
+    <div class="kicker" data-t="kick"></div>
+    <h1>VERTIJ</h1>
+    <p class="tag" data-t="tag"></p>
+    <p class="lead" data-t="lead"></p>
+    <div class="cta">
+      <a class="btn go" href="vertij.html" data-t="play"></a>
+      <a class="btn" href="#docs" data-t="docs"></a>
+      <a class="btn" href="https://github.com/chiuta/VERTIJ" data-t="src"></a>
+    </div>
+    <p class="ver"><span data-t="ver"></span> 1.0.0 · <span data-t="upd"></span> 11.12.2026 · Apache-2.0</p>
+  </div>
+</header>
+
+<main>
+<section><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>11</b><span data-t="s1"></span></div>
+    <div class="stat"><b>13,2</b><span data-t="s2"></span></div>
+    <div class="stat"><b>729</b><span data-t="s3"></span></div>
+    <div class="stat"><b>0</b><span data-t="s4"></span></div>
+    <div class="stat"><b>150</b><span data-t="s5"></span></div>
+  </div>
+</div></section>
+
+<section id="lumi"><div class="wrap">
+  <h2 data-t="hW"></h2><p class="sub" data-t="pW"></p>
+  <div class="worlds" id="worlds"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-t="hF"></h2>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2 data-t="hC"></h2>
+    <dl><dt data-t="c1t"></dt><dd data-t="c1"></dd><dt data-t="c2t"></dt><dd data-t="c2"></dd><dt data-t="c3t"></dt><dd data-t="c3"></dd></dl>
+  </div>
+  <img src="assets/joc.jpg" width="640" height="400" loading="lazy" data-alt="altJ" alt="">
+</div></section>
+
+<section><div class="wrap split">
+  <img src="assets/hipercub.jpg" width="640" height="400" loading="lazy" alt="" aria-hidden="true">
+  <div><h2 data-t="hT"></h2><p class="sub" data-t="pT"></p></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-t="hS"></h2>
+  <p class="note" data-t="pS"></p>
+</div></section>
+
+<section id="docs"><div class="wrap">
+  <h2 data-t="docs"></h2><p class="sub" data-t="pD"></p>
+  <div class="docs">
+    <a class="btn" href="https://github.com/chiuta/VERTIJ#readme">README</a>
+    <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/GHID.md" data-t="d1"></a>
+    <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/GUIDE.md">User guide (EN)</a>
+    <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/TEHNIC.md" data-t="d2"></a>
+    <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/CHANGELOG.md" data-t="d3"></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 Alexandru-Ionuț Chiuță (Alexio) · <span data-t="lic"></span> · <span data-t="foot"></span></p>
+  <p><a href="https://chiuta.ro">chiuta.ro</a><a href="https://github.com/chiuta/VERTIJ">GitHub</a><a href="LICENSE">Apache-2.0</a><a href="https://buymeacoffee.com/echo.of.the.strings">Buy Me a Coffee</a></p>
+</div></footer>
+
+<div class="share"><button class="rb" id="bShare" aria-label="Share">↗</button></div>
+<div class="tools">
+  <button class="rb" id="bAa" aria-expanded="false" aria-controls="panel" aria-label="Accesibilitate">Aa</button>
+  <button class="rb" id="up" aria-label="Sus">↑</button>
+</div>
+<div id="panel" role="group" aria-label="Accesibilitate">
+  <button id="aBig" aria-pressed="false" data-t="a1"></button>
+  <button id="aHc" aria-pressed="false" data-t="a2"></button>
+  <button id="aStill" aria-pressed="false" data-t="a3"></button>
+</div>
+<a class="btn" id="bmc" href="https://buymeacoffee.com/echo.of.the.strings" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+
+<script>
+var IMG=['orizont','apollonian','menger','mandelbox','sierpinski','gradina','coral','camere','mandelbulb','julia','hipercub'];
+var T={
+ro:{kick:'Simulare 3D · joc · atelier',tag:'Montagne-russe prin unsprezece lumi fractale',
+ lead:'O cursă de 13 kilometri pe tur printr-un spațiu desenat în întregime de matematică, direct în browser. Un singur fișier, fără instalare, fără conturi, fără reclame.',
+ play:'Pornește cursa',docs:'Documentație',src:'Cod sursă',ver:'Versiune:',upd:'Ultima actualizare:',
+ s1:'lumi fractale',s2:'km pe tur',s3:'camere în cub',s4:'biblioteci externe',s5:'KB, un singur fișier',
+ hW:'Unsprezece lumi',pW:'La fiecare tur ordinea lumilor se amestecă, iar scara coboară: același drum, tot mai adânc în fractal.',
+ w:['Orizontul etern','Catedrala Apollonian','Orașul Menger','Flota Mandelbox','Templele Sierpinski','Grădina ta','Reciful giroid','Labirintul de cuburi','Grădina Mandelbulb','Julia cuaternionic','Hipercubul 4D'],
+ hF:'Ce faci aici',f:[['Cursa','Trei benzi, cristale, salturi peste goluri, planare între șine, bucle elicoidale și camere Hilbert.'],['Caleidoscopul','Trei cristale la rând pliază lumea în 3, 6, 8 sau 12 oglinzi. O singură felie e cea adevărată.'],['Cubul','729 de camere numerotate. Numerele prime anunță capcane, bifurcațiile te mută pe o axă, iar marginea e ieșirea.'],['Atelierul','Desenezi traseul din armonice, îl scoți dintr-un cuvânt, o fotografie sau un cântec și îl dai mai departe ca un cod.'],['Sunetul','Coloană sonoră generată pe loc, în sol minor la 85 de bătăi pe minut, sau muzica ta, cu viteza prinsă pe ritm.'],['Ritmul tău','Campanie în 11 capitole, mod de relaxare, mod fără amețeală, cursă numai pe auz și mod foto.']],
+ hC:'Comenzi',c1t:'Ecran tactil',c1:'Atingi stânga sau dreapta ca să schimbi banda. Tragi ca să privești în jur. Butoanele de jos: Frână, Salt, Turbo, Înapoi 5 s.',c2t:'Tastatură',c2:'← → bandă · ↑ ↓ viteză · Enter salt · Spațiu pauză · Q și E rotesc a patra dimensiune.',c3t:'Meniu',c3:'Trei file: Joc, Creație, Reglaje. Tot ce nu ține de cursă stă acolo.',altJ:'Ecranul de joc: numele lumii, numerele camerei, viteza, punctajul și butoanele de jos.',
+ hT:'Sub capotă',pT:'Totul e un singur shader WebGL care merge cu raza prin funcții de distanță. Nicio textură, niciun model 3D, nicio bibliotecă. Când aparatul nu ține pasul, imaginea trece singură pe variante mai simple.',
+ hS:'Stadiu: experimental',pS:'Versiunea 1.0 a fost verificată doar într-un browser fără placă grafică reală. Pe telefoane, sunetul și modurile cu mai multe dispozitive n-au fost încă probate. Imaginea se mișcă repede și pulsează: dacă ești sensibil la lumini intermitente sau la rău de mișcare, pornește modul „Fără amețeală” sau nu folosi aplicația.',
+ pD:'Ghidul explică fiecare buton din meniu; nota tehnică descrie shaderul, datele și felul în care se construiește fișierul.',d1:'Ghidul utilizatorului (RO)',d2:'Notă tehnică',d3:'Istoric versiuni',
+ lic:'Licență Apache-2.0',foot:'Proiect personal, nu un serviciu oficial.',a1:'Text mai mare',a2:'Contrast puternic',a3:'Oprește animația'},
+en:{kick:'3D simulation · game · workshop',tag:'A roller coaster through eleven fractal worlds',
+ lead:'A 13-kilometre lap through a space drawn entirely by mathematics, right in your browser. One file, no install, no accounts, no ads.',
+ play:'Start the ride',docs:'Documentation',src:'Source code',ver:'Version:',upd:'Last updated:',
+ s1:'fractal worlds',s2:'km per lap',s3:'rooms in the cube',s4:'external libraries',s5:'KB, a single file',
+ hW:'Eleven worlds',pW:'Every lap reshuffles the worlds and drops the scale: the same road, deeper into the fractal.',
+ w:['Eternal Horizon','Apollonian Cathedral','Menger City','Mandelbox Fleet','Sierpinski Temples','Your Garden','Gyroid Reef','Cube Maze','Mandelbulb Garden','Quaternion Julia','4D Hypercube'],
+ hF:'What you do here',f:[['The ride','Three lanes, crystals, jumps over gaps, gliding between rails, helical loops and Hilbert chambers.'],['The kaleidoscope','Three crystals in a row fold the world into 3, 6, 8 or 12 mirrors. Only one wedge is real.'],['The cube','729 numbered rooms. Primes announce traps, forks move you along an axis, and the edge is the way out.'],['The workshop','Draw the track from harmonics, derive it from a word, a photo or a song, and pass it on as a code.'],['The sound','A soundtrack generated live, in G minor at 85 beats per minute, or your own music with speed locked to the beat.'],['Your pace','An 11-chapter campaign, a relaxed mode, a no-dizziness mode, an audio-only ride and a photo mode.']],
+ hC:'Controls',c1t:'Touch screen',c1:'Tap left or right to change lane. Drag to look around. Bottom buttons: Brake, Jump, Turbo, Back 5 s.',c2t:'Keyboard',c2:'← → lane · ↑ ↓ speed · Enter jump · Space pause · Q and E rotate the fourth dimension.',c3t:'Menu',c3:'Three tabs: Game, Create, Settings. Everything that is not the ride lives there.',altJ:'The game screen: world name, room numbers, speed, score and the bottom buttons.',
+ hT:'Under the hood',pT:'Everything is one WebGL shader marching rays through distance functions. No textures, no 3D models, no libraries. When the device cannot keep up, the picture drops to simpler variants by itself.',
+ hS:'Status: experimental',pS:'Version 1.0 has only been checked in a browser without a real graphics card. Phones, sound and the multi-device modes have not been tried yet. The picture moves fast and pulses: if you are sensitive to flashing lights or motion sickness, turn on “No dizziness” mode or do not use the app.',
+ pD:'The guide explains every menu button; the technical note covers the shader, the data and how the file is built.',d1:'User guide (RO)',d2:'Technical note',d3:'Changelog',
+ lic:'Apache-2.0 licence',foot:'A personal project, not an official service.',a1:'Larger text',a2:'High contrast',a3:'Stop animation'},
+fr:{kick:'Simulation 3D · jeu · atelier',tag:'Des montagnes russes à travers onze mondes fractals',
+ lead:'Un tour de 13 kilomètres dans un espace entièrement dessiné par les mathématiques, directement dans le navigateur. Un seul fichier, sans installation, sans compte, sans publicité.',
+ play:'Lancer la course',docs:'Documentation',src:'Code source',ver:'Version :',upd:'Dernière mise à jour :',
+ s1:'mondes fractals',s2:'km par tour',s3:'salles dans le cube',s4:'bibliothèques externes',s5:'Ko, un seul fichier',
+ hW:'Onze mondes',pW:'À chaque tour, l’ordre des mondes change et l’échelle descend : la même route, plus profondément dans la fractale.',
+ w:['L’Horizon éternel','La Cathédrale d’Apollonius','La Ville de Menger','La Flotte Mandelbox','Les Temples de Sierpinski','Ton Jardin','Le Récif gyroïde','Le Labyrinthe de cubes','Le Jardin Mandelbulb','Julia quaternionique','L’Hypercube 4D'],
+ hF:'Ce que l’on y fait',f:[['La course','Trois voies, des cristaux, des sauts par-dessus les vides, du vol plané entre les rails, des boucles hélicoïdales et des chambres de Hilbert.'],['Le kaléidoscope','Trois cristaux d’affilée plient le monde en 3, 6, 8 ou 12 miroirs. Une seule tranche est la vraie.'],['Le cube','729 salles numérotées. Les nombres premiers annoncent les pièges, les bifurcations déplacent sur un axe, et le bord est la sortie.'],['L’atelier','Dessine le tracé avec des harmoniques, tire-le d’un mot, d’une photo ou d’une chanson, puis partage-le sous forme de code.'],['Le son','Une bande-son générée en direct, en sol mineur à 85 battements par minute, ou ta musique, avec la vitesse calée sur le rythme.'],['Ton rythme','Une campagne en 11 chapitres, un mode détente, un mode sans vertige, une course à l’oreille et un mode photo.']],
+ hC:'Commandes',c1t:'Écran tactile',c1:'Touche à gauche ou à droite pour changer de voie. Fais glisser pour regarder autour. Boutons du bas : Frein, Saut, Turbo, Retour 5 s.',c2t:'Clavier',c2:'← → voie · ↑ ↓ vitesse · Entrée saut · Espace pause · Q et E font tourner la quatrième dimension.',c3t:'Menu',c3:'Trois onglets : Jeu, Création, Réglages. Tout ce qui n’est pas la course s’y trouve.',altJ:'L’écran de jeu : nom du monde, numéros de la salle, vitesse, score et boutons du bas.',
+ hT:'Sous le capot',pT:'Tout tient dans un seul shader WebGL qui fait avancer des rayons dans des fonctions de distance. Aucune texture, aucun modèle 3D, aucune bibliothèque. Quand l’appareil ne suit pas, l’image passe d’elle-même à des variantes plus simples.',
+ hS:'État : expérimental',pS:'La version 1.0 n’a été vérifiée que dans un navigateur sans vraie carte graphique. Les téléphones, le son et les modes à plusieurs appareils n’ont pas encore été essayés. L’image bouge vite et pulse : si tu es sensible aux lumières clignotantes ou au mal des transports, active le mode « Sans vertige » ou n’utilise pas l’application.',
+ pD:'Le guide explique chaque bouton du menu ; la note technique décrit le shader, les données et la construction du fichier.',d1:'Guide d’utilisation (RO)',d2:'Note technique',d3:'Historique des versions',
+ lic:'Licence Apache-2.0',foot:'Projet personnel, pas un service officiel.',a1:'Texte plus grand',a2:'Contraste élevé',a3:'Arrêter l’animation'},
+it:{kick:'Simulazione 3D · gioco · laboratorio',tag:'Montagne russe attraverso undici mondi frattali',
+ lead:'Un giro di 13 chilometri in uno spazio disegnato interamente dalla matematica, direttamente nel browser. Un solo file, senza installazione, senza account, senza pubblicità.',
+ play:'Avvia la corsa',docs:'Documentazione',src:'Codice sorgente',ver:'Versione:',upd:'Ultimo aggiornamento:',
+ s1:'mondi frattali',s2:'km per giro',s3:'stanze nel cubo',s4:'librerie esterne',s5:'KB, un solo file',
+ hW:'Undici mondi',pW:'A ogni giro l’ordine dei mondi si rimescola e la scala scende: la stessa strada, sempre più dentro il frattale.',
+ w:['L’Orizzonte eterno','La Cattedrale di Apollonio','La Città di Menger','La Flotta Mandelbox','I Templi di Sierpinski','Il tuo Giardino','La Barriera giroide','Il Labirinto di cubi','Il Giardino Mandelbulb','Julia quaternionico','L’Ipercubo 4D'],
+ hF:'Che cosa si fa qui',f:[['La corsa','Tre corsie, cristalli, salti sopra i vuoti, planate tra i binari, giri elicoidali e camere di Hilbert.'],['Il caleidoscopio','Tre cristalli di fila piegano il mondo in 3, 6, 8 o 12 specchi. Una sola fetta è quella vera.'],['Il cubo','729 stanze numerate. I numeri primi annunciano le trappole, i bivi ti spostano su un asse e il bordo è l’uscita.'],['Il laboratorio','Disegni il tracciato con le armoniche, lo ricavi da una parola, una foto o una canzone e lo passi ad altri come codice.'],['Il suono','Colonna sonora generata sul momento, in sol minore a 85 battiti al minuto, oppure la tua musica, con la velocità agganciata al ritmo.'],['Il tuo ritmo','Campagna in 11 capitoli, modalità rilassata, modalità senza vertigini, corsa solo a orecchio e modalità foto.']],
+ hC:'Comandi',c1t:'Schermo tattile',c1:'Tocca a sinistra o a destra per cambiare corsia. Trascina per guardarti intorno. Pulsanti in basso: Freno, Salto, Turbo, Indietro 5 s.',c2t:'Tastiera',c2:'← → corsia · ↑ ↓ velocità · Invio salto · Spazio pausa · Q ed E ruotano la quarta dimensione.',c3t:'Menu',c3:'Tre schede: Gioco, Creazione, Regolazioni. Tutto ciò che non è la corsa sta lì.',altJ:'La schermata di gioco: nome del mondo, numeri della stanza, velocità, punteggio e pulsanti in basso.',
+ hT:'Sotto il cofano',pT:'Tutto è un unico shader WebGL che fa avanzare i raggi dentro funzioni di distanza. Nessuna texture, nessun modello 3D, nessuna libreria. Quando il dispositivo non regge, l’immagine passa da sola a varianti più semplici.',
+ hS:'Stato: sperimentale',pS:'La versione 1.0 è stata verificata soltanto in un browser senza una vera scheda grafica. Telefoni, suono e modalità con più dispositivi non sono ancora stati provati. L’immagine si muove in fretta e pulsa: se sei sensibile alle luci intermittenti o alla chinetosi, attiva la modalità «Senza vertigini» oppure non usare l’applicazione.',
+ pD:'La guida spiega ogni pulsante del menu; la nota tecnica descrive lo shader, i dati e come si costruisce il file.',d1:'Guida per l’utente (RO)',d2:'Nota tecnica',d3:'Cronologia delle versioni',
+ lic:'Licenza Apache-2.0',foot:'Progetto personale, non un servizio ufficiale.',a1:'Testo più grande',a2:'Contrasto elevato',a3:'Ferma l’animazione'},
+es:{kick:'Simulación 3D · juego · taller',tag:'Una montaña rusa por once mundos fractales',
+ lead:'Una vuelta de 13 kilómetros por un espacio dibujado por completo con matemáticas, directamente en el navegador. Un solo archivo, sin instalación, sin cuentas, sin anuncios.',
+ play:'Empezar el viaje',docs:'Documentación',src:'Código fuente',ver:'Versión:',upd:'Última actualización:',
+ s1:'mundos fractales',s2:'km por vuelta',s3:'salas en el cubo',s4:'bibliotecas externas',s5:'KB, un solo archivo',
+ hW:'Once mundos',pW:'En cada vuelta el orden de los mundos cambia y la escala desciende: el mismo camino, cada vez más dentro del fractal.',
+ w:['El Horizonte eterno','La Catedral de Apolonio','La Ciudad de Menger','La Flota Mandelbox','Los Templos de Sierpinski','Tu Jardín','El Arrecife giroide','El Laberinto de cubos','El Jardín Mandelbulb','Julia cuaterniónico','El Hipercubo 4D'],
+ hF:'Qué se hace aquí',f:[['El viaje','Tres carriles, cristales, saltos sobre huecos, planeo entre raíles, bucles helicoidales y cámaras de Hilbert.'],['El caleidoscopio','Tres cristales seguidos pliegan el mundo en 3, 6, 8 o 12 espejos. Solo una porción es la verdadera.'],['El cubo','729 salas numeradas. Los números primos anuncian trampas, las bifurcaciones te mueven por un eje y el borde es la salida.'],['El taller','Dibujas el trazado con armónicos, lo sacas de una palabra, una foto o una canción y lo compartes como un código.'],['El sonido','Banda sonora generada al momento, en sol menor a 85 pulsos por minuto, o tu propia música, con la velocidad sujeta al ritmo.'],['Tu ritmo','Campaña en 11 capítulos, modo relajado, modo sin mareo, viaje solo de oído y modo foto.']],
+ hC:'Controles',c1t:'Pantalla táctil',c1:'Toca a la izquierda o a la derecha para cambiar de carril. Arrastra para mirar alrededor. Botones de abajo: Freno, Salto, Turbo, Atrás 5 s.',c2t:'Teclado',c2:'← → carril · ↑ ↓ velocidad · Intro salto · Espacio pausa · Q y E giran la cuarta dimensión.',c3t:'Menú',c3:'Tres pestañas: Juego, Creación, Ajustes. Todo lo que no es el viaje está ahí.',altJ:'La pantalla de juego: nombre del mundo, números de la sala, velocidad, puntuación y botones de abajo.',
+ hT:'Bajo el capó',pT:'Todo es un único shader WebGL que hace avanzar rayos por funciones de distancia. Sin texturas, sin modelos 3D, sin bibliotecas. Cuando el dispositivo no da abasto, la imagen pasa sola a variantes más sencillas.',
+ hS:'Estado: experimental',pS:'La versión 1.0 solo se ha comprobado en un navegador sin tarjeta gráfica real. Los teléfonos, el sonido y los modos con varios dispositivos aún no se han probado. La imagen se mueve deprisa y palpita: si eres sensible a las luces intermitentes o al mareo por movimiento, activa el modo «Sin mareo» o no uses la aplicación.',
+ pD:'La guía explica cada botón del menú; la nota técnica describe el shader, los datos y cómo se construye el archivo.',d1:'Guía de uso (RO)',d2:'Nota técnica',d3:'Historial de versiones',
+ lic:'Licencia Apache-2.0',foot:'Proyecto personal, no un servicio oficial.',a1:'Texto más grande',a2:'Alto contraste',a3:'Detener la animación'},
+pt:{kick:'Simulação 3D · jogo · oficina',tag:'Uma montanha-russa por onze mundos fractais',
+ lead:'Uma volta de 13 quilómetros por um espaço desenhado inteiramente pela matemática, diretamente no navegador. Um único ficheiro, sem instalação, sem contas, sem anúncios.',
+ play:'Começar a corrida',docs:'Documentação',src:'Código-fonte',ver:'Versão:',upd:'Última atualização:',
+ s1:'mundos fractais',s2:'km por volta',s3:'salas no cubo',s4:'bibliotecas externas',s5:'KB, um único ficheiro',
+ hW:'Onze mundos',pW:'A cada volta a ordem dos mundos muda e a escala desce: o mesmo caminho, cada vez mais fundo no fractal.',
+ w:['O Horizonte eterno','A Catedral de Apolónio','A Cidade de Menger','A Frota Mandelbox','Os Templos de Sierpinski','O teu Jardim','O Recife giroide','O Labirinto de cubos','O Jardim Mandelbulb','Julia quaterniónico','O Hipercubo 4D'],
+ hF:'O que se faz aqui',f:[['A corrida','Três faixas, cristais, saltos sobre vazios, planar entre carris, laços helicoidais e câmaras de Hilbert.'],['O caleidoscópio','Três cristais seguidos dobram o mundo em 3, 6, 8 ou 12 espelhos. Só uma fatia é a verdadeira.'],['O cubo','729 salas numeradas. Os números primos anunciam armadilhas, as bifurcações deslocam-te num eixo e a borda é a saída.'],['A oficina','Desenhas o traçado com harmónicos, tira-lo de uma palavra, de uma fotografia ou de uma canção e passa-lo adiante como um código.'],['O som','Banda sonora gerada na hora, em sol menor a 85 batidas por minuto, ou a tua música, com a velocidade presa ao ritmo.'],['O teu ritmo','Campanha em 11 capítulos, modo descontraído, modo sem tonturas, corrida só de ouvido e modo de fotografia.']],
+ hC:'Comandos',c1t:'Ecrã tátil',c1:'Toca à esquerda ou à direita para mudar de faixa. Arrasta para olhar em volta. Botões de baixo: Travão, Salto, Turbo, Recuar 5 s.',c2t:'Teclado',c2:'← → faixa · ↑ ↓ velocidade · Enter salto · Espaço pausa · Q e E rodam a quarta dimensão.',c3t:'Menu',c3:'Três separadores: Jogo, Criação, Ajustes. Tudo o que não é a corrida está lá.',altJ:'O ecrã de jogo: nome do mundo, números da sala, velocidade, pontuação e botões de baixo.',
+ hT:'Debaixo do capô',pT:'Tudo é um único shader WebGL que faz avançar raios por funções de distância. Sem texturas, sem modelos 3D, sem bibliotecas. Quando o aparelho não aguenta, a imagem passa sozinha para variantes mais simples.',
+ hS:'Estado: experimental',pS:'A versão 1.0 só foi verificada num navegador sem placa gráfica real. Telemóveis, som e modos com vários dispositivos ainda não foram experimentados. A imagem move-se depressa e pulsa: se és sensível a luzes intermitentes ou a enjoo de movimento, liga o modo «Sem tonturas» ou não uses a aplicação.',
+ pD:'O guia explica cada botão do menu; a nota técnica descreve o shader, os dados e a forma como o ficheiro é construído.',d1:'Guia do utilizador (RO)',d2:'Nota técnica',d3:'Histórico de versões',
+ lic:'Licença Apache-2.0',foot:'Projeto pessoal, não um serviço oficial.',a1:'Texto maior',a2:'Alto contraste',a3:'Parar a animação'},
+de:{kick:'3D-Simulation · Spiel · Werkstatt',tag:'Eine Achterbahn durch elf fraktale Welten',
+ lead:'Eine Runde von 13 Kilometern durch einen Raum, den allein die Mathematik zeichnet, direkt im Browser. Eine einzige Datei, ohne Installation, ohne Konto, ohne Werbung.',
+ play:'Fahrt starten',docs:'Dokumentation',src:'Quellcode',ver:'Version:',upd:'Zuletzt aktualisiert:',
+ s1:'fraktale Welten',s2:'km pro Runde',s3:'Räume im Würfel',s4:'externe Bibliotheken',s5:'KB, eine einzige Datei',
+ hW:'Elf Welten',pW:'In jeder Runde werden die Welten neu gemischt und der Maßstab sinkt: derselbe Weg, immer tiefer ins Fraktal.',
+ w:['Der ewige Horizont','Die Apollonische Kathedrale','Die Menger-Stadt','Die Mandelbox-Flotte','Die Sierpinski-Tempel','Dein Garten','Das Gyroid-Riff','Das Würfellabyrinth','Der Mandelbulb-Garten','Quaternionen-Julia','Der 4D-Hyperwürfel'],
+ hF:'Was man hier tut',f:[['Die Fahrt','Drei Spuren, Kristalle, Sprünge über Lücken, Gleiten zwischen den Schienen, Schraubenloopings und Hilbert-Kammern.'],['Das Kaleidoskop','Drei Kristalle in Folge falten die Welt in 3, 6, 8 oder 12 Spiegel. Nur ein Segment ist das echte.'],['Der Würfel','729 nummerierte Räume. Primzahlen kündigen Fallen an, Abzweigungen verschieben dich auf einer Achse, und der Rand ist der Ausgang.'],['Die Werkstatt','Zeichne die Strecke aus Obertönen, leite sie aus einem Wort, einem Foto oder einem Lied ab und gib sie als Code weiter.'],['Der Klang','Ein live erzeugter Soundtrack in g-Moll bei 85 Schlägen pro Minute, oder deine eigene Musik, mit dem Tempo am Takt.'],['Dein Tempo','Eine Kampagne in 11 Kapiteln, ein Entspannungsmodus, ein Modus ohne Schwindel, eine Fahrt nur nach Gehör und ein Fotomodus.']],
+ hC:'Steuerung',c1t:'Touchscreen',c1:'Tippe links oder rechts, um die Spur zu wechseln. Ziehe, um dich umzusehen. Tasten unten: Bremse, Sprung, Turbo, 5 s zurück.',c2t:'Tastatur',c2:'← → Spur · ↑ ↓ Tempo · Eingabe Sprung · Leertaste Pause · Q und E drehen die vierte Dimension.',c3t:'Menü',c3:'Drei Reiter: Spiel, Gestalten, Einstellungen. Alles außer der Fahrt liegt dort.',altJ:'Der Spielbildschirm: Name der Welt, Raumnummern, Tempo, Punktestand und die Tasten unten.',
+ hT:'Unter der Haube',pT:'Alles ist ein einziger WebGL-Shader, der Strahlen durch Distanzfunktionen schickt. Keine Texturen, keine 3D-Modelle, keine Bibliotheken. Kommt das Gerät nicht mit, wechselt das Bild von selbst auf einfachere Varianten.',
+ hS:'Stand: experimentell',pS:'Version 1.0 wurde nur in einem Browser ohne echte Grafikkarte geprüft. Telefone, Ton und die Modi mit mehreren Geräten sind noch nicht erprobt. Das Bild bewegt sich schnell und pulsiert: Wer empfindlich auf Flackerlicht oder Bewegungsübelkeit reagiert, schaltet den Modus „Ohne Schwindel“ ein oder nutzt die App nicht.',
+ pD:'Der Leitfaden erklärt jede Menütaste; die technische Notiz beschreibt den Shader, die Daten und den Bau der Datei.',d1:'Benutzerhandbuch (RO)',d2:'Technische Notiz',d3:'Versionsverlauf',
+ lic:'Apache-2.0-Lizenz',foot:'Ein persönliches Projekt, kein offizieller Dienst.',a1:'Größerer Text',a2:'Hoher Kontrast',a3:'Animation anhalten'},
+hu:{kick:'3D szimuláció · játék · műhely',tag:'Hullámvasút tizenegy fraktálvilágon át',
+ lead:'Körönként 13 kilométer egy olyan térben, amelyet teljes egészében a matematika rajzol, közvetlenül a böngészőben. Egyetlen fájl, telepítés, fiók és reklám nélkül.',
+ play:'Indulás',docs:'Dokumentáció',src:'Forráskód',ver:'Verzió:',upd:'Utolsó frissítés:',
+ s1:'fraktálvilág',s2:'km körönként',s3:'szoba a kockában',s4:'külső könyvtár',s5:'KB, egyetlen fájl',
+ hW:'Tizenegy világ',pW:'Minden körben összekeveredik a világok sorrendje, és csökken a lépték: ugyanaz az út, egyre mélyebben a fraktálban.',
+ w:['Az örök horizont','Az Apollóniosz-katedrális','A Menger-város','A Mandelbox-flotta','A Sierpiński-templomok','A te kerted','A giroid zátony','A kockalabirintus','A Mandelbulb-kert','Kvaternió-Julia','A 4D hiperkocka'],
+ hF:'Mit lehet itt csinálni',f:[['A menet','Három sáv, kristályok, ugrások a hézagok fölött, siklás a sínek között, csavart hurkok és Hilbert-kamrák.'],['A kaleidoszkóp','Három kristály egymás után 3, 6, 8 vagy 12 tükörbe hajtja a világot. Csak egyetlen szelet valódi.'],['A kocka','729 számozott szoba. A prímszámok csapdát jeleznek, az elágazások egy tengely mentén visznek tovább, a perem pedig a kijárat.'],['A műhely','Felharmonikusokból rajzolod meg a pályát, egy szóból, fényképből vagy dalból vezeted le, és kódként adod tovább.'],['A hang','Helyben generált zene g-mollban, percenként 85 ütéssel, vagy a saját zenéd, a sebesség a ritmushoz igazodik.'],['A saját tempód','Tizenegy fejezetes kampány, pihentető mód, szédülésmentes mód, csak hallás utáni menet és fotómód.']],
+ hC:'Irányítás',c1t:'Érintőképernyő',c1:'Koppints balra vagy jobbra a sávváltáshoz. Húzd az ujjad a körülnézéshez. Alsó gombok: Fék, Ugrás, Turbó, Vissza 5 mp.',c2t:'Billentyűzet',c2:'← → sáv · ↑ ↓ sebesség · Enter ugrás · Szóköz szünet · A Q és az E a negyedik dimenziót forgatja.',c3t:'Menü',c3:'Három fül: Játék, Alkotás, Beállítások. Minden, ami nem a menet, ott található.',altJ:'A játékképernyő: a világ neve, a szoba számai, a sebesség, a pontszám és az alsó gombok.',
+ hT:'A motorháztető alatt',pT:'Az egész egyetlen WebGL-shader, amely távolságfüggvényeken vezeti át a sugarakat. Nincs textúra, nincs 3D-modell, nincs könyvtár. Ha az eszköz nem bírja, a kép magától egyszerűbb változatra vált.',
+ hS:'Állapot: kísérleti',pS:'Az 1.0-s verziót csak valódi grafikus kártya nélküli böngészőben ellenőriztük. Telefonon, hanggal és a több eszközös módokban még nem próbáltuk ki. A kép gyorsan mozog és lüktet: ha érzékeny vagy a villogó fényre vagy a mozgásbetegségre, kapcsold be a „Szédülés nélkül” módot, vagy ne használd az alkalmazást.',
+ pD:'Az útmutató a menü minden gombját elmagyarázza; a műszaki jegyzet a shadert, az adatokat és a fájl felépítését írja le.',d1:'Felhasználói útmutató (RO)',d2:'Műszaki jegyzet',d3:'Verziótörténet',
+ lic:'Apache-2.0 licenc',foot:'Személyes projekt, nem hivatalos szolgáltatás.',a1:'Nagyobb szöveg',a2:'Erős kontraszt',a3:'Animáció leállítása'}
+};
+var $=function(i){return document.getElementById(i);},LS=function(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}};
+function setLang(l){if(!T[l])l='en';var t=T[l];document.documentElement.lang=l;$('lang').value=l;
+  document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')];});
+  document.querySelectorAll('[data-alt]').forEach(function(e){e.alt=t[e.getAttribute('data-alt')];});
+  $('worlds').innerHTML=IMG.map(function(n,i){return '<figure class="world"><img src="assets/'+n+'.jpg" width="640" height="400" loading="lazy" alt=""><figcaption><i>'+(i<9?'0':'')+(i+1)+' / 11</i>'+t.w[i]+'</figcaption></figure>';}).join('');
+  $('feats').innerHTML=t.f.map(function(f){return '<div class="feat"><h3>'+f[0]+'</h3><p>'+f[1]+'</p></div>';}).join('');
+  document.title='VERTIJ · '+t.tag;LS('vertij.site.lang',l);}
+$('lang').onchange=function(){setLang(this.value);};
+setLang(LS('vertij.site.lang')||(navigator.language||'ro').slice(0,2));
+
+/* accesibilitate, sus, trimite */
+function tog(b,fn){b.onclick=function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);fn(on);};}
+tog($('aBig'),function(on){document.documentElement.style.setProperty('--fs',on?1.25:1);});
+tog($('aHc'),function(on){document.body.classList.toggle('hc',on);});
+tog($('aStill'),function(on){document.body.classList.toggle('still',on);still=on;if(!on)requestAnimationFrame(frame);});
+$('bAa').onclick=function(){var o=$('panel').classList.toggle('open');this.setAttribute('aria-expanded',o);};
+$('up').onclick=function(){scrollTo({top:0,behavior:'smooth'});};
+addEventListener('scroll',function(){$('up').classList.toggle('on',scrollY>500);},{passive:true});
+$('bShare').onclick=function(){var d={title:'VERTIJ',text:T[document.documentElement.lang].tag,url:location.href};
+  if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){$('bShare').textContent='✓';setTimeout(function(){$('bShare').textContent='↗';},1500);});};
+/* cafeaua apare doar după trei minute și, odată apăsată, dispare până a doua zi */
+var day=new Date().toISOString().slice(0,10);
+if(LS('vertij.site.bmc')!==day)setTimeout(function(){$('bmc').style.display='inline-flex';},180000);
+$('bmc').onclick=function(){LS('vertij.site.bmc',day);this.style.display='none';};
+if(location.protocol==='https:'&&navigator.serviceWorker)navigator.serviceWorker.register('sw.js').catch(function(){});
+
+/* fundalul: un zbor printr-un fractal apolonian, pliat ca un caleidoscop */
+var still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('gl'),gl=null,prog,uR,uT,vis=true,t0=performance.now();
+try{gl=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});}catch(e){}
+function frame(now){if(!gl)return;var w=Math.max(2,Math.floor(cv.clientWidth*.6)),h=Math.max(2,Math.floor(cv.clientHeight*.6));
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h);}
+  gl.uniform2f(uR,w,h);gl.uniform1f(uT,(now-t0)/1000);gl.drawArrays(gl.TRIANGLES,0,3);
+  if(!still&&vis)requestAnimationFrame(frame);}
+if(gl){var sh=function(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return gl.getShaderParameter(o,gl.COMPILE_STATUS)?o:null;};
+  var vs=sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}');
+  var fs=sh(gl.FRAGMENT_SHADER,[
+'precision highp float;uniform vec2 r;uniform float t;',
+'vec2 pth(float z){return vec2(sin(z*.21)*.35+sin(z*.083)*.5,cos(z*.17)*.3);}',
+'vec4 orb;',
+'float map(vec3 p){vec3 w=p;w.xy-=pth(p.z);float tube=.22-length(w.xy);float s=1.;orb=vec4(1e3);',
+' for(int i=0;i<7;i++){p=-1.+2.*fract(.5*p+.5);float r2=dot(p,p);orb=min(orb,vec4(abs(p),r2));float k=1.22/r2;p*=k;s*=k;}',
+' return max(.25*abs(p.y)/s,tube);}',
+'void main(){vec2 uv=(2.*gl_FragCoord.xy-r)/r.y;',
+' float a=atan(uv.y,uv.x),l=length(uv),n=3.14159/4.;a=abs(mod(a+t*.05,2.*n)-n);uv=l*vec2(cos(a),sin(a));',
+' float z=t*.32;vec3 ro=vec3(pth(z),z),ta=vec3(pth(z+.7),z+.7);vec3 f=normalize(ta-ro),ri=normalize(cross(vec3(sin(t*.11)*.5,1.,0.),f)),u=cross(f,ri);',
+' vec3 rd=normalize(uv.x*ri+uv.y*u+1.25*f);float d=0.,h=1.;float st=0.;',
+' for(int i=0;i<64;i++){h=map(ro+rd*d);if(h<.0007*d||d>9.)break;d+=h;st+=1.;}',
+' vec3 col=vec3(.03,.02,.06);',
+' if(d<9.){vec4 o=orb;vec3 c=mix(vec3(1.,.70,.28),vec3(1.,.37,.82),clamp(o.x*1.6,0.,1.));c=mix(c,vec3(.37,.89,1.),clamp(o.z*1.3,0.,1.));',
+'  float ao=1.-st/64.;c=c*(.25+.75*ao)*(.75+.9*clamp(o.w,0.,1.))+vec3(.37,.89,1.)*.35*pow(1.-ao,2.);col=mix(c,vec3(.10,.04,.16),1.-exp(-.07*d*d));}',
+' col+=vec3(1.,.4,.8)*.22*pow(st/64.,2.);col=pow(col,vec3(.8));gl_FragColor=vec4(col,1.);}'].join('\n'));
+  if(vs&&fs){prog=gl.createProgram();gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);}
+  if(prog&&gl.getProgramParameter(prog,gl.LINK_STATUS)){gl.useProgram(prog);var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(prog,0,'p');gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+    uR=gl.getUniformLocation(prog,'r');uT=gl.getUniformLocation(prog,'t');
+    if('IntersectionObserver' in window)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!vis){vis=true;requestAnimationFrame(frame);}vis=v;}).observe(cv);
+    requestAnimationFrame(frame);}
+  else{gl=null;cv.style.display='none';}}
+else cv.style.display='none';
+</script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERTIJ montagne-russe fractal</title>
+<meta name="claude:search" content="Simulare 3D de montagne-russe prin unsprezece lumi, între care un orizont cu soare la care nu ajungi niciodată, Mandelbulb, Julia cuaternionic, un hipercub 4D și un labirint de camere cubice. Privitorul frânează, sare, planează între șine, trece prin bucle, alege ramura la macazuri, culege cristale care pornesc un caleidoscop cu oglinzi înșelătoare și descifrează numerele camerelor ca să iasă din cub. Are editor de traseu care sună ca o melodie, coduri de lume de trimis, lecții despre fractali, vot al sălii la macaz, mod foto și calitate cinema. Roller coaster fractal, fractal ride, shader demo.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{ /* o singură lume vizuală, întunecată: imaginea ocupă tot ecranul, comenzile plutesc jos, restul stă în meniu */
+  --ink:#f3efe6; --dim:#b9b3c4; --glass:rgba(14,10,24,.62); --edge:rgba(255,255,255,.18); --hot:#ffb347; --bad:#ff4a3d; --bg:#07050d;
+  --display:"Unbounded",ui-rounded,system-ui,sans-serif; --body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+.top{position:fixed;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none;text-shadow:0 1px 6px #000}
+.zone{font-family:var(--display);font-weight:700;font-size:clamp(14px,4vw,24px);text-wrap:balance}
+#room,.score{font-family:var(--display);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.sub{font-size:12px;color:var(--dim);margin-top:4px;max-width:34ch}
+.speed{font-family:var(--display);font-size:clamp(20px,6vw,34px);font-variant-numeric:tabular-nums;text-align:right;line-height:1}
+.speed small{display:block;font-family:var(--body);font-size:11px;color:var(--dim);margin-top:4px}
+.chain{display:flex;gap:5px;justify-content:flex-end;margin-top:6px}
+.chain i{width:11px;height:11px;border-radius:2px;transform:rotate(45deg);border:1px solid var(--edge)}
+#lives{color:var(--bad);font-size:14px;margin-top:6px;letter-spacing:3px}
+#rec,#gh{font:11px var(--body);color:var(--dim);margin-top:6px;font-variant-numeric:tabular-nums}
+#flash{position:fixed;inset:0;background:#e00;opacity:0;transition:opacity .5s;pointer-events:none}
+#toast{position:fixed;left:16px;right:16px;top:36%;text-align:center;font-family:var(--display);font-weight:700;font-size:clamp(18px,5.5vw,38px);text-shadow:0 2px 12px #000;opacity:0;transition:opacity .4s;pointer-events:none;text-wrap:balance}
+.bar{position:fixed;left:16px;right:16px;bottom:14px;display:flex;flex-direction:column;gap:10px}
+.prog{height:4px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--hot)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 13px var(--body);color:var(--ink);background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:10px 14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+button:disabled{opacity:.35;cursor:default}
+button[aria-pressed="true"],button.on{border-color:var(--hot);color:var(--hot)}
+.big{flex:1 1 0;padding:14px 6px;font-size:14px}
+.sheet{position:fixed;left:16px;right:16px;bottom:118px;max-height:62%;overflow:auto;background:var(--glass);border:1px solid var(--edge);border-radius:16px;padding:14px;display:none;flex-direction:column;gap:12px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);touch-action:pan-y}
+.sheet.open{display:flex}
+.pg{display:none;flex-direction:column;gap:12px}.pg.on{display:flex}
+.tab{flex:1 1 0}
+#sched{display:none;gap:3px;margin-top:6px;align-items:center;font-size:11px;color:var(--dim)}#sched.on{display:flex}
+#sched i{width:10px;height:10px;border-radius:2px;background:rgba(255,255,255,.25)}#sched i.t{background:var(--bad)}
+#mis,#obj{font:12px var(--body);color:var(--hot);margin-top:4px}
+#obj{color:#7fe3ff;font-weight:600}
+#gf{font:11px var(--body);color:var(--dim);margin-top:4px;font-variant-numeric:tabular-nums}
+#subt{position:fixed;left:16px;right:16px;bottom:128px;text-align:center;font-size:15px;line-height:1.4;text-shadow:0 1px 8px #000;pointer-events:none;text-wrap:balance}
+#mapC{width:100%;height:auto;aspect-ratio:1;border:1px solid var(--edge);border-radius:10px;background:rgba(0,0,0,.35)}
+#black{position:fixed;inset:0;background:#000;display:none;pointer-events:none}.audio #black{display:block}
+#nav{position:fixed;inset:0;background:rgba(5,3,10,.94);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}#nav.open{display:flex}
+#navN{font:700 clamp(26px,9vw,54px) var(--display);font-variant-numeric:tabular-nums}
+#nav p{margin:0;max-width:34ch;font-size:14px;color:var(--dim)}#nav input{width:min(80vw,360px);accent-color:#ff3ce0}
+#storyT{white-space:pre-wrap;font-size:14px;line-height:1.55;color:var(--ink);-webkit-user-select:text;user-select:text}
+.sheet h2{font:700 12px var(--display);margin:0;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.sheet label{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:10px;font-size:13px}
+.sheet input[type=range]{width:100%;accent-color:var(--hot)}
+.sheet p{margin:0;font-size:12px;color:var(--dim);line-height:1.45}
+.sheet canvas{width:100%;height:96px;border:1px solid var(--edge);border-radius:10px;background:rgba(0,0,0,.35);touch-action:none;display:block}
+.hide .top,.hide .bar,.hide .sheet{opacity:0;pointer-events:none}
+#pbar{position:fixed;left:16px;right:16px;bottom:14px;display:none;gap:8px;justify-content:center}
+.photo #pbar{display:flex}
+#shot{position:fixed;inset:0;background:rgba(5,3,10,.92);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;touch-action:auto;-webkit-user-select:auto;user-select:auto}
+#shot.open{display:flex}
+#shot img{max-width:100%;max-height:68%;border:1px solid var(--edge);border-radius:10px;-webkit-touch-callout:default}
+#shot p{margin:0;font-size:13px;color:var(--dim);text-align:center}
+.top,.bar{transition:opacity .4s}
+#intro,#vote{position:fixed;inset:0;background:rgba(5,3,10,.86);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center}
+#intro.open,#vote.open{display:flex}
+#intro h2,#vote h2{font:700 clamp(18px,5vw,28px) var(--display);margin:0;text-wrap:balance}
+#intro p,#vote p{margin:0;max-width:34ch;font-size:15px;line-height:1.5;color:var(--dim)}
+#vote .big{flex:0 0 auto;min-width:120px;padding:22px 18px;font-size:18px}
+#wBox{display:none;grid-template-columns:auto 1fr;gap:10px;align-items:center;font-size:12px;background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:6px 14px}
+#wBox.on{display:grid}
+#wBox input{width:100%;accent-color:#ff3ce0}
+.sheet textarea,.sheet input[type=text]{width:100%;box-sizing:border-box;background:rgba(0,0,0,.35);color:var(--ink);border:1px solid var(--edge);border-radius:10px;padding:8px;font:12px ui-monospace,monospace;-webkit-user-select:text;user-select:text}
+#lesF{font:13px ui-monospace,monospace;color:var(--hot);white-space:pre-wrap}
+#scale{font:11px var(--body);color:var(--dim);margin-top:4px;font-variant-numeric:tabular-nums}
+#err{position:fixed;inset:0;display:none;place-items:center;padding:24px;text-align:center;font-size:15px;line-height:1.5}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Simulare montagne-russe prin fractali"></canvas>
+<div class="top">
+  <div><div class="zone" id="zone">Catedrala Apollonian</div><div id="room">Camera <span id="rn">000</span></div><div id="scale"></div><div id="sched"><i></i><i></i><i></i><i></i><i></i><i></i><span id="schedT"></span></div><div id="mis"></div><div id="obj"></div><div class="sub" id="sub">Atinge stânga sau dreapta ca să schimbi banda. Trage ca să privești în jur.</div></div>
+  <div class="speed"><span id="kmh">0</span><small>km/h</small><div class="score"><span id="score">0</span> p</div><div class="chain" id="chain" title="Trei cristale de aceeași culoare pornesc caleidoscopul"><i></i><i></i><i></i></div><div id="lives"></div><div id="gh"></div><div id="rec"></div><div id="gf"></div></div>
+</div>
+<div id="black"></div>
+<div id="flash"></div>
+<div id="toast"></div>
+<div id="menu" class="sheet">
+  <div class="btns" role="tablist"><button class="tab on" data-t="joc">Joc</button><button class="tab" data-t="creatie">Creație</button><button class="tab" data-t="reglaje">Reglaje</button></div>
+  <div class="pg on" data-p="joc">
+    <div class="btns">
+      <button id="bCamp">Campanie: pornește</button>
+      <button id="bDirector" aria-pressed="true">Regizor</button>
+      <button id="bMode">Mod: normal</button>
+      <button id="bSpeed">Viteză 1×</button>
+      <button id="bNext">Zona următoare</button>
+      <button id="bCtl">Control: atingeri</button>
+      <button id="bCalm" aria-pressed="false">Fără amețeală</button>
+      <button id="bIntro">Introducere</button>
+    </div>
+    <h2>Reguli</h2>
+    <div class="btns">
+      <button id="bKal">Caleidoscop: joc</button>
+      <button id="bSym">Simetrie bonus: 6 (×2)</button>
+      <button id="bSched" aria-pressed="false">Orarul cubului</button>
+      <button id="bTheo" aria-pressed="false">Teoreme pe șină</button>
+      <button id="bBeat" aria-pressed="true">Totul pe bătaie</button>
+      <button id="bDuet" aria-pressed="false">Duet cu fantoma</button>
+    </div>
+    <h2>Feluri de a juca</h2>
+    <div class="btns">
+      <button id="bDaily">Cubul zilei</button>
+      <button id="bAudio" aria-pressed="false">Cursa pe auz</button>
+      <button id="bDemo">Tur de prezentare</button>
+      <button id="bHall">Sală: oprit</button>
+    </div>
+    <p>Cubul: cele trei numere ale camerei ascund poziția ta. Suma cifrelor fiecărui număr e o coordonată între 10 și 18; la 10 sau 18 pe orice axă ai ieșit din cub. Fiecare macaz mută o axă: ramura de sus +1, cea de jos −1. Dacă vreunul dintre numere e prim, camera e capcană. Un număr cu suma cifrelor divizibilă cu 3 nu poate fi prim, deci unde toate cele trei coordonate sunt 12 sau 15 camerele sunt sigure. În modul expert capcanele nu se văd: sari peste ele.</p>
+    <p>Sală: „gazdă” numără voturile spectatorilor la macaz. „Pilot” și „navigator” împart același vagonet pe două telefoane: pilotul conduce fără să vadă numerele, navigatorul vede doar numerele, alege ramura și rotește lumea 4D.</p>
+  </div>
+  <div class="pg" data-p="creatie">
+    <div class="btns">
+      <button id="bEdit">Editor de traseu</button>
+      <button id="bWorlds">Lumi și coduri</button>
+      <button id="bLesson">Lecția zonei</button>
+      <button id="bPhoto">Mod foto</button>
+      <button id="bAtlas">Atlasul cursei</button>
+      <button id="bStory">Povestea drumului</button>
+      <button id="bMap">Harta cubului</button>
+      <button id="bEcho">Partitura ecourilor</button>
+      <button id="bBook">Cartea pe șină</button>
+    </div>
+    <h2>Fractal</h2>
+    <label for="p1">Scară<input type="range" id="p1" min="-1" max="1" step="0.01" value="0"></label>
+    <label for="p2">Undă<input type="range" id="p2" min="-1" max="1" step="0.01" value="0"></label>
+    <label for="p3">Răsucire<input type="range" id="p3" min="-1" max="1" step="0.01" value="0"></label>
+    <div class="btns"><button id="bReset">Fractal inițial</button><button id="bTrail" aria-pressed="true">Urma turelor</button></div>
+    <p>Grădina ta, a unsprezecea lume, crește din felul în care joci: simetria aleasă dă numărul de ramuri, culoarea culeasă cel mai des dă înclinarea și frunzele, lanțurile de trei dau adâncimea.</p>
+  </div>
+  <div class="pg" data-p="reglaje">
+    <div class="btns">
+      <button id="bQual">Calitate: auto</button>
+      <button id="bVR" aria-pressed="false">Vedere VR alăturată</button>
+      <button id="bDome" aria-pressed="false">Cupolă 180°</button>
+      <button id="bFull">Ecran complet</button>
+      <button id="bHide">Ascunde comenzile</button>
+      <button id="bLang">Limbă: română</button>
+      <button id="bLog">Jurnal de reglaj</button>
+    </div>
+    <h2>Sunet</h2>
+    <div class="btns">
+      <button id="bSound" aria-pressed="false">Sunet și muzică</button>
+      <button id="bMus">Muzică: Orizont etern</button>
+      <button id="bTrack">Muzica ta din fișier</button>
+    </div>
+    <input type="file" id="file" accept="audio/*" hidden>
+    <p>Calitatea „cinema” adaugă umbre, reflexii, refracție prin cristale și lumină volumetrică; e gândită pentru laptop și pentru modul foto. În pauză imaginea se netezește singură în câteva secunde.</p>
+    <p>Control „volan”: ții degetul în jumătatea de jos a ecranului și îl miști stânga-dreapta. Merge și un gamepad: maneta stângă pentru bandă, A salt, declanșatoarele frână și turbo.</p>
+    <p>Două degete: depărtezi sau apropii pentru câmpul vizual, rotești ca să învârți oglinzile caleidoscopului. Tastatură: săgeți stânga/dreapta pentru bandă, sus turbo, jos frână, Enter salt, spațiu pauză.</p>
+  </div>
+</div>
+<div id="editor" class="sheet">
+  <h2>Editor de traseu</h2>
+  <p>Desenează cu degetul profilul unei zone de 1,2 km; se repetă în fiecare zonă. Traseul e netezit și pantele prea abrupte sunt îndulcite.</p>
+  <p>Dealuri (sus, jos)</p><canvas id="eY"></canvas>
+  <p>Viraje (stânga jos, dreapta sus)</p><canvas id="eX"></canvas>
+  <p>Semnătură: scrie un cuvânt de mână; linia lui devine șina, văzută din față</p><canvas id="eS"></canvas>
+  <div class="btns"><button id="bApply">Aplică traseul</button><button id="bListen">Ascultă traseul</button><button id="bSnap">Aliniază la note</button><button id="bEng">Proba inginerului</button><button id="bSign">Aplică semnătura</button><button id="bMoore">Curbă Moore: ordin 1</button><button id="bSong">Traseu din piesa ta</button><button id="bOrig">Traseul inițial</button><button id="bClose">Închide</button></div>
+  <p id="engT"></p>
+  <p>Dealurile sunt și melodie: înălțimea dă nota, virajul dă partea din care se aude. Curba Moore e varianta închisă a curbei Hilbert și crește cu un ordin la fiecare tur.</p>
+</div>
+<div id="worlds" class="sheet">
+  <h2>Lumi și coduri</h2>
+  <p>Codul conține traseul, forma fractalilor, ordinea zonelor și fantoma ta. Trimite-l cuiva; cine îl aplică primește aceeași cursă. Codul salvării mută recordurile și traseul tău pe alt dispozitiv.</p>
+  <label for="code" style="grid-template-columns:1fr">Codul lumii<textarea id="code" rows="4" spellcheck="false"></textarea></label>
+  <div class="btns"><button id="bCodeMake">Scrie codul lumii mele</button><button id="bCodeCopy">Copiază</button><button id="bCodeApply">Aplică codul</button></div>
+  <p id="lin"></p>
+  <input type="file" id="imgF" accept="image/*" hidden>
+  <label for="stName" style="grid-template-columns:1fr">Numele constelației tale<input type="text" id="stName" maxlength="30" placeholder="apare în codul lumii"></label>
+  <label for="word" style="grid-template-columns:1fr">Lume dintr-un cuvânt<input type="text" id="word" maxlength="40" placeholder="un nume sau un cuvânt"></label>
+  <div class="btns"><button id="bWord">Creează lumea cuvântului</button><button id="bCross">Încrucișează cu codul lipit</button><button id="bPhotoW">Lume din fotografie</button><button id="bSaveMake">Scrie codul salvării</button><button id="bSaveApply">Aplică salvarea</button><button id="bWorldsClose">Închide</button></div>
+</div>
+<div id="lesson" class="sheet">
+  <h2 id="lesT">Lecția zonei</h2>
+  <div id="lesF"></div>
+  <p id="lesP"></p>
+  <label for="itSl">Iterații<input type="range" id="itSl" min="1" max="10" step="1" value="10"></label>
+  <p>Mută glisorul: la 1 vezi forma de pornire, iar fiecare pas adaugă un nivel de detaliu.</p>
+  <div class="btns"><button id="bLesClose">Închide și continuă</button></div>
+</div>
+<div id="story" class="sheet">
+  <h2>Povestea drumului</h2>
+  <div id="storyT">Povestea se scrie din camerele prin care treci. Ia un macaz ca să înceapă.</div>
+  <div class="btns"><button id="bStoryCopy">Copiază</button><button id="bFrag">Fragmentele mele</button><button id="bFragSave" hidden>Salvează fragmentele</button><button id="bStoryClose">Închide</button></div>
+  <textarea id="fragT" rows="10" hidden spellcheck="false"></textarea>
+  <p>Fiecare frază se leagă din trei bucăți, alese de coordonatele X, Y și Z: 9 rânduri de loc, 9 de întâmplare, 9 de urmare. Scrie-le pe ale tale, câte una pe rând.</p>
+</div>
+<div id="logS" class="sheet">
+  <h2 id="logH">Jurnal de reglaj</h2>
+  <textarea id="logT" rows="12" readonly spellcheck="false"></textarea>
+  <div class="btns"><button id="bLogCopy">Copiază</button><button id="bLogClose">Închide</button></div>
+</div>
+<div id="mapS" class="sheet">
+  <h2>Harta cubului</h2>
+  <p id="mapP"></p>
+  <canvas id="mapC" width="600" height="600"></canvas>
+  <div class="btns"><button id="bMapClose">Închide</button></div>
+</div>
+<div id="bookS" class="sheet">
+  <h2>Cartea pe șină</h2>
+  <p>Lipește un text sau încarcă un fișier .txt. E rostit în timpul cursei: propozițiile scurte grăbesc șina, replicile de dialog aleg ramura de sus la macaz, un capitol nou schimbă lumea.</p>
+  <textarea id="bookT" rows="8" spellcheck="false" placeholder="Lipește aici textul tău"></textarea>
+  <input type="file" id="bookF" accept=".txt,text/plain" hidden>
+  <div class="btns"><button id="bBookStart">Pornește lectura</button><button id="bBookStop">Oprește</button><button id="bBookFile">Încarcă .txt</button><button id="bBookClose">Închide</button></div>
+</div>
+<div id="nav">
+  <p id="navZ">Navigator: aștept pilotul…</p>
+  <div id="navN">— — —</div>
+  <p id="navA">Suma cifrelor fiecărui număr e o coordonată între 10 și 18. La 10 sau 18 ieșiți din cub. Un număr prim înseamnă capcană.</p>
+  <div class="btns"><button class="big" id="bNavUp">Sus +1</button><button class="big" id="bNavDown">Jos −1</button><button class="big" id="bNavWarn">Capcană!</button></div>
+  <label for="navW">Rotire 4D<br><input type="range" id="navW" min="0" max="6.283" step="0.01" value="0"></label>
+  <div class="btns"><button id="bNavClose">Ieși</button></div>
+</div>
+<div id="intro">
+  <h2 id="inT"></h2><p id="inP"></p>
+  <div class="btns"><button id="bInCalm" aria-pressed="false">Fără amețeală</button><button id="bInNext">Înainte</button><button id="bInSkip">Sari peste</button></div>
+</div>
+<div id="vote">
+  <h2>Sala alege macazul</h2><p id="voteP">Votează ramura pe care o va lua cursa de pe ecranul mare.</p>
+  <div class="btns"><button class="big" id="bVoteUp">Sus</button><button class="big" id="bVoteDown">Jos</button></div>
+  <p>Orchestra sălii: pornește sau oprește un strat din muzica de pe ecranul mare.</p>
+  <div class="btns"><button class="orch" data-l="0" aria-pressed="false">Pad</button><button class="orch" data-l="1" aria-pressed="false">Bas</button><button class="orch" data-l="2" aria-pressed="false">Arpegiu</button><button class="orch" data-l="3" aria-pressed="false">Tobe</button></div>
+  <div class="btns"><button id="bVoteClose">Ieși din vot</button></div>
+</div>
+<div id="pbar"><button id="bShot">Fotografiază</button><button id="bExitPhoto">Ieși din foto</button></div>
+<div id="shot"><img id="shotImg" alt="Fotografia făcută în VERTIJ"><p>Ține apăsat pe imagine ca să o salvezi sau să o trimiți.</p><div class="btns"><button id="bSave" hidden>Salvează imaginea</button><button id="bCopy">Copiază imaginea</button><button id="bShotClose">Închide</button></div></div>
+<div id="subt"></div>
+<div class="bar">
+  <label id="wBox" for="wSl">Rotire 4D<input type="range" id="wSl" min="0" max="6.283" step="0.01" value="0"></label>
+  <div class="prog" title="Progres pe traseu"><i id="prog"></i></div>
+  <div class="btns">
+    <button class="big" id="bBrake">Frână</button>
+    <button class="big" id="bJump">Salt</button>
+    <button class="big" id="bTurbo">Turbo</button>
+    <button id="bRew" hidden>Înapoi 5 s</button>
+    <button id="bPause" aria-pressed="false">Pauză</button>
+    <button id="bMenu" aria-expanded="false">Meniu</button>
+  </div>
+</div>
+<div id="err">Browserul acesta nu poate porni WebGL, așa că simularea nu se poate desena. Încearcă într-un browser actualizat, cu accelerarea grafică pornită.</div>
+
+<script id="fs" type="x-shader/x-fragment">
+{{SCENE}}
+</script>
+<script id="fsAcc" type="x-shader/x-fragment">
+precision mediump float;uniform sampler2D uA,uB;uniform vec2 uRes;uniform float uMix;
+void main(){vec2 uv=gl_FragCoord.xy/uRes;gl_FragColor=mix(texture2D(uB,uv),texture2D(uA,uv),uMix);}
+</script>
+<script id="fsBlur" type="x-shader/x-fragment">
+precision mediump float;uniform sampler2D uT;uniform vec2 uRes,uDir;uniform float uThr;
+void main(){vec2 uv=gl_FragCoord.xy/uRes;vec3 c=vec3(0.);float ws=0.;
+  for(int i=-5;i<=5;i++){float f=float(i);float w=exp(-f*f*.09);vec3 s=texture2D(uT,uv+uDir*f).rgb;
+    if(uThr>.5)s=max(s-.7,0.)*3.;c+=s*w;ws+=w;}
+  gl_FragColor=vec4(c/ws,1.);}
+</script>
+<script id="fsComp" type="x-shader/x-fragment">
+precision mediump float;uniform sampler2D uS,uB;uniform vec2 uRes;uniform float uBloom,uMB,uCA,uDof,uStereo,uAA;
+float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
+void main(){vec2 uv=gl_FragCoord.xy/uRes;vec2 cen=vec2(uStereo>.5?(uv.x<.5?.25:.75):.5,.5);vec2 dv=uv-cen;
+  vec4 s0=texture2D(uS,uv);vec3 c=s0.rgb;
+  if(uDof>.5){float coc=clamp(abs(s0.a-.14)*5.,0.,1.)*.012;vec3 a=vec3(0.);
+    for(int i=0;i<16;i++){float f=float(i);float r=sqrt((f+.5)/16.)*coc;float an=f*2.39996;
+      a+=texture2D(uS,uv+vec2(cos(an)*uRes.y/uRes.x,sin(an))*r).rgb;}c=a/16.;}
+  else if(uMB>.0005){vec3 a=vec3(0.);for(int i=0;i<6;i++)a+=texture2D(uS,uv-dv*uMB*float(i)).rgb;c=a/6.;}
+  else if(uAA>.5){vec2 px=1./uRes;vec3 n=texture2D(uS,uv+vec2(0.,px.y)).rgb,s=texture2D(uS,uv-vec2(0.,px.y)).rgb,e=texture2D(uS,uv+vec2(px.x,0.)).rgb,w=texture2D(uS,uv-vec2(px.x,0.)).rgb;
+    float lc=lum(c),ln=lum(n),ls=lum(s),le=lum(e),lw=lum(w);float rg=max(max(ln,ls),max(le,lw))-min(min(ln,ls),min(le,lw));
+    if(rg>.06){vec2 g=vec2(abs(ln-ls),abs(le-lw));vec3 bl=g.x>g.y?(n+s)*.5:(e+w)*.5;c=mix(c,bl,clamp(rg*3.,0.,.55));}}
+  if(uCA>.0002){c.r=mix(c.r,texture2D(uS,uv+dv*uCA).r,.8);c.b=mix(c.b,texture2D(uS,uv-dv*uCA).b,.8);}
+  c+=texture2D(uB,uv).rgb*uBloom;
+  gl_FragColor=vec4(c,1.);}
+</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+# VERTIJ
+
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+
+**Des montagnes russes à travers onze mondes fractals, dans un seul fichier HTML.**
+
+Version : 1.0.0 · Dernière mise à jour : 11 décembre 2026 · État : expérimental
+
+![VERTIJ](assets/apollonian.jpg)
+
+## De quoi il s’agit
+
+VERTIJ est une course 3D à travers des fractales tracées par lancer de rayons, qui tourne dans le navigateur : 13,2 km par tour, onze mondes, trois voies, des cristaux, des pièges, des boucles et un cube de 729 salles numérotées. Ni installation, ni compte, ni serveur, ni publicité.
+
+## Essayer
+
+- En ligne : ouvrez la page de présentation et appuyez sur **Lancer la course**. → <https://chiuta.github.io/VERTIJ/>
+- Hors ligne : téléchargez `vertij.html` et ouvrez-le dans un navigateur récent. Tout est dans ce fichier.
+
+## Ce qu’il contient
+
+- **Onze mondes** : Horizon éternel, Cathédrale d’Apollonius, Ville de Menger, Flotte Mandelbox, Temples de Sierpinski, Ton Jardin, Récif gyroïde, Labyrinthe de cubes, Jardin Mandelbulb, Julia quaternionique, Hypercube 4D.
+- **La course** : voies, sauts par-dessus les vides, vol plané, boucles hélicoïdales, chambres de Hilbert, bifurcations, retour de 5 secondes.
+- **Le kaléidoscope** : trois cristaux d’affilée plient le monde en 3, 6, 8 ou 12 miroirs.
+- **Le cube** : des numéros de salle dont les sommes de chiffres sont des coordonnées ; les nombres premiers signalent des pièges ; le bord est la sortie.
+- **L’atelier** : éditeur de tracé, mondes tirés d’un mot, d’une photo ou d’une chanson, codes de monde à partager.
+- **Le son** : bande-son générée en sol mineur à 85 BPM, ou votre fichier audio.
+- **Confort** : campagne, mode détente, mode sans vertige, course à l’oreille, mode photo, VR côte à côte, dôme 180°.
+
+| | | |
+|---|---|---|
+| ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+
+## Commandes
+
+Tactile : touchez à gauche ou à droite pour changer de voie, faites glisser pour regarder autour. Clavier : ← → voie, ↑ ↓ vitesse, Entrée saut, Espace pause, Q et E font tourner la quatrième dimension.
+
+## Limites connues
+
+- Vérifié uniquement dans un navigateur à rendu logiciel. Les vrais téléphones, le son et les modes à plusieurs appareils n’ont pas encore été essayés.
+- L’interface est en roumain et en anglais (2 sur 8). Les longs textes d’aide sont en roumain seulement.
+- Le vote de la salle, le pilote avec navigateur et l’orchestre ne fonctionnent que lorsque la page tourne comme artefact Claude ; dans le fichier autonome, ils restent désactivés.
+- L’image bouge vite et pulse. Les personnes sensibles aux lumières clignotantes ou au mal des transports devraient utiliser le mode « Sans vertige » ou éviter l’application.
+
+## Documentation
+
+[Guide (RO)](docs/GHID.md) · [Guide (EN)](docs/GUIDE.md) · [Note technique (RO)](docs/TEHNIC.md) · [Historique](CHANGELOG.md)
+
+## Construction
+
+`cd src && python3 build.py` réunit `page.html`, `scene.glsl` et `app.js` en un seul fichier.
+
+## Licence
+
+Apache-2.0. © 2026 Alexandru-Ionuț Chiuță (Alexio). Projet personnel, pas un service officiel. [LICENSE](LICENSE) · [NOTICE](NOTICE)
+
+## Soutien
+
+[Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings) · [chiuta.ro](https://chiuta.ro)
