@@ -689,7 +689,7 @@ var lane=0,lean=0,br=1,jumpT=0,score=0,chain=[],beads=[],kUntil=-1,symN=6,trueW=
 var lap=0,lapT=0,order=[9,0,1,2,3,10,4,5,6,7,8],mode=0,lives=3,photo=false,stereo=false,demo=false,demoT=0;
 var P=[0,0,0],beat=0,time=0,prevZZ=null,lastC=null,lastB=null,shownRoom='',toastT=0,loopTh=-1,brakeV=0,caV=0;
 var wAng=0,depth=0,itMax=99,coords=[14,14,14],forkN=0,exiting=false,glide=null,moore=0,mooreOn=false;
-var qLv=[['auto',1,1],['eco',0,.55],['ultra',1,1.5],['cinema',2,1]],qi=0,scale=.7,ft=20,sig='';
+var qLv=[['auto',1,1],['eco',0,.55],['ultra',1,1.5],['cinema',2,1]],qi=0,scale=.7,ft=20,rsig='';
 var best={score:0,lap:0,laps:{}},ghost=null,ghostStep=.5,rec=[],recT=0,trackId='orig';
 function load(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
@@ -1467,7 +1467,7 @@ function frame(now){
   var Q=qLv[qi][1];
 
   var still=paused&&!np;var sg=[yaw,pitch,fov,P[0],P[1],P[2],kv,kUser,stereo,photo,qi,cv.width,z,loopTh,itMax,wAng,calm].join();
-  if(!still||sg!==sig){accN=0;sig=sg;}
+  if(!still||sg!==rsig){accN=0;rsig=sg;}
   var jx=0,jy=0,tmp2=Q>=2&&!still;fcount++;if(still){jx=HAL[accN%8]-.5;jy=HAL3[accN%8]-.5;}else if(tmp2){jx=HAL[fcount%8]-.5;jy=HAL3[fcount%8]-.5;}
   var w=cv.width,h=cv.height;
 
