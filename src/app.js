@@ -642,7 +642,9 @@ el('bLogCopy').onclick=function(){var b=this,t=el('logT');try{navigator.clipboar
 el('bLogClose').onclick=closeSheets;
 var NN=['do','do#','re','re#','mi','fa','fa#','sol','sol#','la','la#','si'];
 function nName(f){var n=Math.round(12*Math.log(f/440)/Math.LN2)+57;return NN[((n%12)+12)%12]+Math.floor(n/12);}
-el('bEcho').onclick=function(){var t='';[echoRec].concat(echoLay).forEach(function(Ly,i){t+=(i===0?'Turul de acum':'Acum '+i+(i===1?' tur':' tururi'))+' ('+Ly.length+' note):\n'+Ly.map(function(e){return nName(e.f);}).join(' ')+'\n\n';});
+var PAU={uk:' кола',ru:' круга',cs:' kola',sk:' kolá',sr:' круга',hr:' kruga',pl:' okrążenia',rue:' кола'};
+function lapW(i){return (i>=2&&i<=4&&PAU[lang])?PAU[lang]:trS(i===1?' tur':' tururi');}
+el('bEcho').onclick=function(){var t='';[echoRec].concat(echoLay).forEach(function(Ly,i){t+=(i===0?trS('Turul de acum'):trS('Acum ')+i+lapW(i))+' ('+Ly.length+'):\n'+Ly.map(function(e){return nName(e.f);}).join(' ')+'\n\n';});
   showText('Partitura ecourilor',t+'Notele culese într-un tur se aud din nou, la același loc, în următoarele trei.');};
 function drawMap(){var c=el('mapC'),x=c.getContext('2d'),n=0,k;x.clearRect(0,0,600,600);x.font='14px system-ui,sans-serif';
   for(var Z=0;Z<9;Z++){var ox=10+(Z%3)*198,oy=24+Math.floor(Z/3)*196;x.fillStyle='#b9b3c4';x.fillText('Z = '+(Z+10),ox,oy-6);
