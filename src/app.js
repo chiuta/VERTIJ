@@ -115,10 +115,10 @@ function drawScale(){el('scale').textContent='Scara '+(depth===0?'1:1':depth===1
 var SX=['Într-o cameră fără umbre','Sub un tavan care respira','Lângă o trapă încă rece','Pe o podea de sticlă neagră','Între patru pereți identici','Într-un coridor care se închidea în urmă','Acolo unde lumina venea de jos','Într-o cameră care tocmai sosise','La marginea unde pereții se subțiau'],
  SY=['am numărat cifrele până au ieșit egale','am auzit șina cântând singură','cineva lăsase un cristal neatins','numerele s-au schimbat cât am clipit','am ales fără să știu de ce','am recunoscut drumul dintr-un tur mai vechi','oglinzile au arătat șase dintre mine','un număr prim aștepta pe ușă','am rotit lumea până s-a deschis'],
  SZ=['și am înțeles că cubul nu doarme','iar cineva, undeva, a notat asta','și camera următoare era deja altundeva','așa că am mers mai departe','și frica a rămas cu o cameră în urmă','iar suma a ieșit, în sfârșit, altfel','și pentru o clipă am știut unde sunt','iar liniștea a ținut exact trei bătăi','și ieșirea a părut mai aproape'];
-var story=[],lastStory='',visited=[],snaps=[],snapReq=null,atlasData=null,daily=null;
+var newRm=0,story=[],lastStory='',visited=[],snaps=[],snapReq=null,atlasData=null,daily=null;
 function addStory(){rooms[coords.join('.')]=1;story.push(SX[coords[0]-10]+' '+SY[coords[1]-10]+', '+SZ[coords[2]-10]+'.');visited.push(coords.slice());}
 function snap(l){snapReq=l;}
-function newCube(){for(var i=0;i<3;i++)coords[i]=12+Math.floor(Math.random()*5);forkN=0;exiting=false;story=[];visited=[];addStory();drawScale();}
+function newCube(){newRm=0;for(var i=0;i<3;i++)coords[i]=12+Math.floor(Math.random()*5);forkN=0;exiting=false;story=[];visited=[];addStory();drawScale();}
 drawRec();
 
 function resize(){var dpr=Math.min(window.devicePixelRatio||1,2);var q=qLv[qi];
@@ -593,11 +593,11 @@ el('bFrag').onclick=function(){var t=el('fragT');t.hidden=!t.hidden;el('bFragSav
 el('bFragSave').onclick=function(){var a=el('fragT').value.split('\n').map(function(s){return s.trim().slice(0,200);}).filter(function(s){return s;});
   if(setFrag(a)){save('vertij.frag',a);toast('Fragmentele tale sunt salvate');}else toast('Am nevoie de 27 de rânduri: 9 de loc, 9 de întâmplare, 9 de urmare');};el('bStoryClose').onclick=closeSheets;
 el('bStoryCopy').onclick=function(){var b=this;try{navigator.clipboard.writeText(el('storyT').textContent).then(function(){b.textContent='Copiat';},function(){b.textContent='Copierea e blocată aici';});}catch(e){b.textContent='Copierea e blocată aici';}};
-function atlas(){var D=visited.length>1||!atlasData?{visited:visited,snaps:snaps,score:score,scale:el('scale').textContent,exit:false,t:lapT}:atlasData;
+function atlas(){var D=visited.length>1||!atlasData?{visited:visited,snaps:snaps,score:score,scale:el('scale').textContent,exit:false,t:lapT,nr:newRm}:atlasData;
   var c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d');x.fillStyle='#07050d';x.fillRect(0,0,1080,1350);
   x.fillStyle='#f3efe6';x.font='700 64px system-ui,sans-serif';x.fillText('VERTIJ',60,110);
   x.font='28px system-ui,sans-serif';x.fillStyle='#b9b3c4';var d=new Date();
-  x.fillText(d.toLocaleDateString(bcp())+' · '+D.score+' '+trS('p')+' · '+fmtT(D.t)+(D.exit?' · '+trS('ieșit din cub'):''),60,160);x.fillText(D.scale,60,200);
+  x.fillText(d.toLocaleDateString(bcp())+' · '+D.score+' '+trS('p')+' · '+fmtT(D.t)+(D.exit?' · '+trS('ieșit din cub'):''),60,160);x.fillText(D.scale,60,200);x.fillText(trS('Camere noi: ')+(D.nr||0),60,236);
   function pr(p){var X=p[0]-14,Y=p[1]-14,Z=p[2]-14;return [540+(X-Z)*44,470+(X+Z)*22-Y*44];}
   x.strokeStyle='rgba(255,255,255,.22)';x.lineWidth=2;var cs=[10,18],i,k,m;
   for(i=0;i<2;i++)for(k=0;k<2;k++){var a=[[cs[0],cs[i],cs[k]],[cs[1],cs[i],cs[k]],[cs[i],cs[0],cs[k]],[cs[i],cs[1],cs[k]],[cs[i],cs[k],cs[0]],[cs[i],cs[k],cs[1]]];
@@ -738,7 +738,7 @@ function u3(l,a){gl.uniform3f(l,a[0],a[1],a[2]);}
 var AX=['X','Y','Z'];
 function finishLap(full){
   if(!full){story.push('Apoi peretele s-a deschis și cubul a rămas în urmă.');lastStory=story.join('\n\n');}
-  atlasData={visited:visited.slice(),snaps:snaps.slice(),score:score,scale:el('scale').textContent,exit:!full,t:lapT};
+  atlasData={visited:visited.slice(),snaps:snaps.slice(),score:score,scale:el('scale').textContent,exit:!full,t:lapT,nr:newRm};
   if(daily){el('code').value=trS('VERTIJ · cubul zilei ')+daily+' · '+score+' p · '+fmtT(lapT)+(full?'':' · ieșit din cub');daily=null;}
   save('vertij.garden',gst);save('vertij.rooms',rooms);save('vertij.stars',Array.prototype.join.call(stars,''));
   echoLay.unshift(echoRec);if(echoLay.length>3)echoLay.length=3;echoRec=[];echoP=[0,0,0];hist=[];
@@ -781,7 +781,7 @@ function frame(now){
       else br=lane<-.33?-1:lane>.33?1:(bookBr||(Math.random()<.5?-1:1));
       bookBr=0;logE(br<0?'macaz-sus':'macaz-jos',1);
       if(hall===3&&navBr){br=navBr;toast('Navigatorul a ales '+(br<0?'sus':'jos'));}
-      votes={};var ax=forkN%3,was=coords[ax];coords[ax]=Math.max(10,Math.min(18,was+(br<0?1:-1)));forkN++;drawScale();shownRoom='';var moved=coords[ax]!==was;if(moved&&!rooms[coords.join('.')]){setScore(score+150);toast('Cameră nouă +150');}if(moved&&(coords[ax]===11||coords[ax]===17))toast('Aproape de marginea cubului');if(moved){addStory();snap('Macaz pe axa '+AX[ax]);}
+      votes={};var ax=forkN%3,was=coords[ax];coords[ax]=Math.max(10,Math.min(18,was+(br<0?1:-1)));forkN++;drawScale();shownRoom='';var moved=coords[ax]!==was;if(moved&&!rooms[coords.join('.')]){setScore(score+150);newRm++;toast('Cameră nouă +150');}if(moved&&(coords[ax]===11||coords[ax]===17))toast('Aproape de marginea cubului');if(moved){addStory();snap('Macaz pe axa '+AX[ax]);}
       if(!(hall===1&&nv>0))toast('Axa '+AX[ax]+': '+was+' → '+coords[ax]);
       if(coords[ax]===10||coords[ax]===18){if(!exiting&&moved)snap('Marginea cubului');exiting=true;}
       else if(!trapOK())toast('Camere sigure: niciun număr de aici nu poate fi prim');}
