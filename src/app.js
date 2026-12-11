@@ -169,7 +169,8 @@ function curZone(){return order[slotOf(z)];}
 /* afișaj */
 var GC=['#ff9a1a','#1ae6ff','#ff33cc'],audioMode=false,cueG=null,kSnapAt=-1;
 var tts=null;
-function speak(t){try{var ss=window.speechSynthesis;if(!ss||!ss.getVoices||!ss.getVoices().length){if(tts)tts.speak(t,{language:bcp().slice(0,2),rate:1.2}).catch(function(){});return;}var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.rate=1.15;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function hasVoice(ss){var p=bcp().slice(0,2).toLowerCase();try{return ss.getVoices().some(function(v){return (v.lang||'').toLowerCase().replace('_','-').slice(0,2)===p;});}catch(e){return false;}}
+function speak(t){try{var ss=window.speechSynthesis;if(ss&&ss.getVoices&&ss.getVoices().length&&!hasVoice(ss))return;if(!ss||!ss.getVoices||!ss.getVoices().length){if(tts)tts.speak(t,{language:bcp().slice(0,2),rate:1.2}).catch(function(){});return;}var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.rate=1.15;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 var gst=load('vertij.garden');if(!gst||!gst.c||gst.c.length!==3)gst={c:[0,0,0],ch:0};
 function toast(t){if(demo)return;if(audioMode)speak(t);el('toast').textContent=t;el('toast').style.opacity=1;toastT=2.2;}
 function drawChain(){var d=el('chain').children;for(var i=0;i<3;i++)d[i].style.background=i<chain.length?GC[chain[0]]:'transparent';}
@@ -678,7 +679,8 @@ Array.prototype.forEach.call(document.querySelectorAll('.orch'),function(b){b.on
 /* cartea pe șină */
 var book=null;
 function speakP(t){return new Promise(function(res){try{var ss=window.speechSynthesis;
-    if(ss&&ss.getVoices&&ss.getVoices().length){var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.onend=res;u.onerror=res;ss.speak(u);}
+    if(ss&&ss.getVoices&&ss.getVoices().length&&!hasVoice(ss)){setTimeout(res,Math.max(1200,t.length*65));}
+    else if(ss&&ss.getVoices&&ss.getVoices().length){var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.onend=res;u.onerror=res;ss.speak(u);}
     else if(tts){tts.speak(t,{language:bcp().slice(0,2)}).then(res,res);}
     else setTimeout(res,Math.max(1200,t.length*65));}catch(e){setTimeout(res,1500);}});}
 function bookNext(){if(!book)return;if(paused){setTimeout(bookNext,400);return;}if(book.i>=book.s.length){bookStop();toast('Sfârșitul lecturii');return;}
