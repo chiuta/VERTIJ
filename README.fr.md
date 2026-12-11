@@ -58,3 +58,5 @@ Apache-2.0. © 2026 Alexandru-Ionuț Chiuță (Alexio). Projet personnel, pas un
 ## Soutien
 
 [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings) · [chiuta.ro](https://chiuta.ro)
+
+<!-- traducere: fr=automat -->
