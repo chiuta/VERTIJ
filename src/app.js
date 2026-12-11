@@ -781,7 +781,7 @@ function frame(now){
       else br=lane<-.33?-1:lane>.33?1:(bookBr||(Math.random()<.5?-1:1));
       bookBr=0;logE(br<0?'macaz-sus':'macaz-jos',1);
       if(hall===3&&navBr){br=navBr;toast('Navigatorul a ales '+(br<0?'sus':'jos'));}
-      votes={};var ax=forkN%3,was=coords[ax];coords[ax]=Math.max(10,Math.min(18,was+(br<0?1:-1)));forkN++;drawScale();shownRoom='';var moved=coords[ax]!==was;if(moved){addStory();snap('Macaz pe axa '+AX[ax]);}
+      votes={};var ax=forkN%3,was=coords[ax];coords[ax]=Math.max(10,Math.min(18,was+(br<0?1:-1)));forkN++;drawScale();shownRoom='';var moved=coords[ax]!==was;if(moved&&!rooms[coords.join('.')]){setScore(score+150);toast('Cameră nouă +150');}if(moved&&(coords[ax]===11||coords[ax]===17))toast('Aproape de marginea cubului');if(moved){addStory();snap('Macaz pe axa '+AX[ax]);}
       if(!(hall===1&&nv>0))toast('Axa '+AX[ax]+': '+was+' → '+coords[ax]);
       if(coords[ax]===10||coords[ax]===18){if(!exiting&&moved)snap('Marginea cubului');exiting=true;}
       else if(!trapOK())toast('Camere sigure: niciun număr de aici nu poate fi prim');}
