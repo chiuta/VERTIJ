@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **A roller coaster through eleven fractal worlds, in a single HTML file.**
 
@@ -39,7 +39,7 @@ Touch: tap left or right to change lane, drag to look around. Keyboard: ← → 
 ## Known limits
 
 - Checked only in a browser with software rendering. Real phones, sound and multi-device modes have not been tried yet.
-- The interface is in Romanian and English (2 of 8). Long help texts are in Romanian only.
+- The interface, the presentation page and the user guide exist in 27 languages. The translations are AI-assisted and have not been reviewed by native speakers; the 19 languages beyond the original eight have had the least checking.
 - The hall vote, pilot and navigator, and the orchestra work only when the page runs as a Claude artifact; in the standalone file they stay off.
 - The picture moves fast and pulses. People sensitive to flashing lights or motion sickness should use “No dizziness” mode or avoid the app.
 

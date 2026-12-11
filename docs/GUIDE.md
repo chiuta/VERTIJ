@@ -1,12 +1,12 @@
 # VERTIJ: user guide
 
-Version: 1.0.0 · Last updated: 11 December 2026 · [Română](GHID.md)
+Version: 1.0.0 · Last updated: 11 December 2026 · [English](GUIDE.md) · [Română](GHID.md) · [Français](GUIDE.fr.md) · [Italiano](GUIDE.it.md) · [Español](GUIDE.es.md) · [Português](GUIDE.pt.md) · [Deutsch](GUIDE.de.md) · [Magyar](GUIDE.hu.md) · [Українська](GUIDE.uk.md) · [Romani čhib](GUIDE.rmy.md) · [Türkçe](GUIDE.tr.md) · [Qırımtatarca](GUIDE.crh.md) · [Русский](GUIDE.ru.md) · [Српски](GUIDE.sr.md) · [Slovenčina](GUIDE.sk.md) · [Български](GUIDE.bg.md) · [Hrvatski](GUIDE.hr.md) · [Ελληνικά](GUIDE.el.md) · [ייִדיש](GUIDE.yi.md) · [Čeština](GUIDE.cs.md) · [Polski](GUIDE.pl.md) · [Հայերեն](GUIDE.hy.md) · [Русиньскый язык](GUIDE.rue.md) · [Shqip](GUIDE.sq.md) · [Македонски](GUIDE.mk.md) · [Esperanto](GUIDE.eo.md) · [Latina](GUIDE.la.md)
 
 ## Before you start
 
 The picture moves fast, rolls and pulses. If you are sensitive to flashing lights or motion sickness, press **No dizziness** in the intro or do not use the app. Stop if you feel unwell.
 
-You need a recent browser with WebGL. On weak devices the picture drops to a lower quality by itself and tells you so. Switch the interface to English from Menu → Settings → Language.
+You need a recent browser with WebGL. On weak devices the picture drops to a lower quality by itself and tells you so. Change the interface language in Menu → Settings → Language (27 languages).
 
 ## The screen
 
@@ -45,7 +45,7 @@ Every room has three numbers. The digit sum of each is a coordinate between 10 a
 
 **Create**: Track editor, Worlds and codes (share a world, build one from a word or a photo, cross two worlds, move your save), Zone lesson, Photo mode, Ride atlas, Story of the road, Cube map, Echo score, Book on the rail.
 
-**Settings**: Quality (auto, eco, ultra, cinema), VR side-by-side, 180° dome, Full screen, Hide controls, Language, Sound and music, Your music from a file, Lap trails, Tuning log.
+**Settings**: Quality (auto, eco, ultra, cinema), VR side-by-side, 180° dome, Full screen, Hide controls, Language (27, from a list), Sound and music, Your music from a file, Lap trails, Tuning log.
 
 ## Your data
 
@@ -56,7 +56,7 @@ Records, trails and settings stay on the device, in browser storage. The app sen
 - Version 1.0 has only been checked in a browser with software rendering. Phones, sound and the Hall modes have not been tried yet.
 - The Hall modes only work when the page runs as a Claude artifact.
 - The simplest picture variant has no Hilbert chambers and no lap trails.
-- Long texts (lessons, story, help) are in Romanian only.
+- The translations are AI-assisted and have not been reviewed by native speakers.
 
 ## Problems and ideas
 

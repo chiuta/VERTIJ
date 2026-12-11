@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **Montagne-russe prin unsprezece lumi fractale, într-un singur fișier HTML.**
 
@@ -39,7 +39,7 @@ Tactil: atingi stânga sau dreapta ca să schimbi banda, tragi ca să privești 
 ## Limite cunoscute
 
 - Verificat doar într-un browser cu redare software. Telefoanele reale, sunetul și modurile cu mai multe dispozitive n-au fost încă probate.
-- Interfața e în română și engleză (2 din 8). Textele lungi de ajutor sunt doar în română.
+- Interfața, pagina de prezentare și ghidul utilizatorului există în 27 de limbi. Traducerile sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi; cele 19 limbi de după primele opt au fost verificate cel mai puțin.
 - Votul sălii, pilotul cu navigator și orchestra merg numai când pagina rulează ca artefact Claude; în fișierul de sine stătător rămân oprite.
 - Imaginea se mișcă repede și pulsează. Cine e sensibil la lumini intermitente sau la rău de mișcare să folosească modul „Fără amețeală” sau să evite aplicația.
 

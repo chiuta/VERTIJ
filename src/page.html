@@ -32,6 +32,8 @@ html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family
 .prog i{display:block;height:100%;width:0;background:var(--hot)}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 button{font:600 13px var(--body);color:var(--ink);background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:10px 14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;touch-action:manipulation}
+select{font:600 13px var(--body);color:var(--ink);background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:10px 14px;max-width:100%}
+select option{background:#14101f;color:#f3efe6}
 button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 button:disabled{opacity:.35;cursor:default}
 button[aria-pressed="true"],button.on{border-color:var(--hot);color:var(--hot)}
@@ -146,7 +148,7 @@ button[aria-pressed="true"],button.on{border-color:var(--hot);color:var(--hot)}
       <button id="bDome" aria-pressed="false">Cupolă 180°</button>
       <button id="bFull">Ecran complet</button>
       <button id="bHide">Ascunde comenzile</button>
-      <button id="bLang">Limbă: română</button>
+      <select id="selLang" aria-label="Language"></select>
       <button id="bLog">Jurnal de reglaj</button>
     </div>
     <h2>Sunet</h2>

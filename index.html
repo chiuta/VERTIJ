@@ -80,6 +80,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
 #up{opacity:0;pointer-events:none;transition:opacity .3s}#up.on{opacity:1;pointer-events:auto}
 #bmc{position:fixed;right:14px;bottom:14px;z-index:19;display:none}
 @media (max-width:760px){.worlds{grid-template-columns:1fr 1fr;gap:10px}.world figcaption{font-size:.72rem;padding:24px 10px 8px}.tools,.share{top:auto;bottom:12px;transform:none}#panel{right:10px;top:auto;bottom:116px;transform:none}#bmc{bottom:120px}.split{grid-template-columns:1fr}.hero .wrap{padding-bottom:40px}section{padding:52px 0}.wrap{padding:0 18px}.tools{right:6px}.share{left:6px}}
+.trn{font-size:12px;opacity:.7;margin-top:6px}
 </style>
 </head>
 <body>
@@ -88,8 +89,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="topbar"><b>VERTIJ</b>
     <select id="lang" aria-label="Limbă · Language">
-      <option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="it">Italiano</option>
-      <option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="hu">Magyar</option>
+      <option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="hu">Magyar</option><option value="uk">Українська</option><option value="rmy">Romani čhib</option><option value="tr">Türkçe</option><option value="crh">Qırımtatarca</option><option value="ru">Русский</option><option value="sr">Српски</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="el">Ελληνικά</option><option value="yi">ייִדיש</option><option value="cs">Čeština</option><option value="pl">Polski</option><option value="hy">Հայերեն</option><option value="rue">Русиньскый язык</option><option value="sq">Shqip</option><option value="mk">Македонски</option><option value="eo">Esperanto</option><option value="la">Latina</option>
     </select></div>
   <div class="wrap">
     <div class="kicker" data-t="kick"></div>
@@ -97,7 +97,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
     <p class="tag" data-t="tag"></p>
     <p class="lead" data-t="lead"></p>
     <div class="cta">
-      <a class="btn go" href="vertij.html" data-t="play"></a>
+      <a class="btn go" id="goPlay" href="vertij.html" data-t="play"></a>
       <a class="btn" href="#docs" data-t="docs"></a>
       <a class="btn" href="https://github.com/chiuta/VERTIJ" data-t="src"></a>
     </div>
@@ -148,7 +148,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
   <h2 data-t="docs"></h2><p class="sub" data-t="pD"></p>
   <div class="docs">
     <a class="btn" href="https://github.com/chiuta/VERTIJ#readme">README</a>
-    <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/GHID.md" data-t="d1"></a>
+    <a class="btn" id="goGuide" href="https://github.com/chiuta/VERTIJ/blob/main/docs/GHID.md" data-t="d1"></a>
     <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/GUIDE.md">User guide (EN)</a>
     <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/docs/TEHNIC.md" data-t="d2"></a>
     <a class="btn" href="https://github.com/chiuta/VERTIJ/blob/main/CHANGELOG.md" data-t="d3"></a>
@@ -158,6 +158,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
 
 <footer><div class="wrap">
   <p>© 2026 Alexandru-Ionuț Chiuță (Alexio) · <span data-t="lic"></span> · <span data-t="foot"></span></p>
+  <p class="trn" data-t="tr"></p>
   <p><a href="https://chiuta.ro">chiuta.ro</a><a href="https://github.com/chiuta/VERTIJ">GitHub</a><a href="LICENSE">Apache-2.0</a><a href="https://buymeacoffee.com/echo.of.the.strings">Buy Me a Coffee</a></p>
 </div></footer>
 
@@ -176,7 +177,7 @@ footer a{margin-right:14px;display:inline-block;padding:6px 0}
 <script>
 var IMG=['orizont','apollonian','menger','mandelbox','sierpinski','gradina','coral','camere','mandelbulb','julia','hipercub'];
 var T={
-ro:{kick:'Simulare 3D · joc · atelier',tag:'Montagne-russe prin unsprezece lumi fractale',
+ro:{tr:'Traducerile sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi.',kick:'Simulare 3D · joc · atelier',tag:'Montagne-russe prin unsprezece lumi fractale',
  lead:'O cursă de 13 kilometri pe tur printr-un spațiu desenat în întregime de matematică, direct în browser. Un singur fișier, fără instalare, fără conturi, fără reclame.',
  play:'Pornește cursa',docs:'Documentație',src:'Cod sursă',ver:'Versiune:',upd:'Ultima actualizare:',
  s1:'lumi fractale',s2:'km pe tur',s3:'camere în cub',s4:'biblioteci externe',s5:'KB, un singur fișier',
@@ -188,7 +189,7 @@ ro:{kick:'Simulare 3D · joc · atelier',tag:'Montagne-russe prin unsprezece lum
  hS:'Stadiu: experimental',pS:'Versiunea 1.0 a fost verificată doar într-un browser fără placă grafică reală. Pe telefoane, sunetul și modurile cu mai multe dispozitive n-au fost încă probate. Imaginea se mișcă repede și pulsează: dacă ești sensibil la lumini intermitente sau la rău de mișcare, pornește modul „Fără amețeală” sau nu folosi aplicația.',
  pD:'Ghidul explică fiecare buton din meniu; nota tehnică descrie shaderul, datele și felul în care se construiește fișierul.',d1:'Ghidul utilizatorului (RO)',d2:'Notă tehnică',d3:'Istoric versiuni',
  lic:'Licență Apache-2.0',foot:'Proiect personal, nu un serviciu oficial.',a1:'Text mai mare',a2:'Contrast puternic',a3:'Oprește animația'},
-en:{kick:'3D simulation · game · workshop',tag:'A roller coaster through eleven fractal worlds',
+en:{tr:'The translations are AI-assisted and have not been reviewed by native speakers.',kick:'3D simulation · game · workshop',tag:'A roller coaster through eleven fractal worlds',
  lead:'A 13-kilometre lap through a space drawn entirely by mathematics, right in your browser. One file, no install, no accounts, no ads.',
  play:'Start the ride',docs:'Documentation',src:'Source code',ver:'Version:',upd:'Last updated:',
  s1:'fractal worlds',s2:'km per lap',s3:'rooms in the cube',s4:'external libraries',s5:'KB, a single file',
@@ -200,7 +201,7 @@ en:{kick:'3D simulation · game · workshop',tag:'A roller coaster through eleve
  hS:'Status: experimental',pS:'Version 1.0 has only been checked in a browser without a real graphics card. Phones, sound and the multi-device modes have not been tried yet. The picture moves fast and pulses: if you are sensitive to flashing lights or motion sickness, turn on “No dizziness” mode or do not use the app.',
  pD:'The guide explains every menu button; the technical note covers the shader, the data and how the file is built.',d1:'User guide (RO)',d2:'Technical note',d3:'Changelog',
  lic:'Apache-2.0 licence',foot:'A personal project, not an official service.',a1:'Larger text',a2:'High contrast',a3:'Stop animation'},
-fr:{kick:'Simulation 3D · jeu · atelier',tag:'Des montagnes russes à travers onze mondes fractals',
+fr:{tr:'Les traductions sont réalisées avec l\'aide de l\'IA et n\'ont pas été relues par des locuteurs natifs.',kick:'Simulation 3D · jeu · atelier',tag:'Des montagnes russes à travers onze mondes fractals',
  lead:'Un tour de 13 kilomètres dans un espace entièrement dessiné par les mathématiques, directement dans le navigateur. Un seul fichier, sans installation, sans compte, sans publicité.',
  play:'Lancer la course',docs:'Documentation',src:'Code source',ver:'Version :',upd:'Dernière mise à jour :',
  s1:'mondes fractals',s2:'km par tour',s3:'salles dans le cube',s4:'bibliothèques externes',s5:'Ko, un seul fichier',
@@ -212,7 +213,7 @@ fr:{kick:'Simulation 3D · jeu · atelier',tag:'Des montagnes russes à travers 
  hS:'État : expérimental',pS:'La version 1.0 n’a été vérifiée que dans un navigateur sans vraie carte graphique. Les téléphones, le son et les modes à plusieurs appareils n’ont pas encore été essayés. L’image bouge vite et pulse : si tu es sensible aux lumières clignotantes ou au mal des transports, active le mode « Sans vertige » ou n’utilise pas l’application.',
  pD:'Le guide explique chaque bouton du menu ; la note technique décrit le shader, les données et la construction du fichier.',d1:'Guide d’utilisation (RO)',d2:'Note technique',d3:'Historique des versions',
  lic:'Licence Apache-2.0',foot:'Projet personnel, pas un service officiel.',a1:'Texte plus grand',a2:'Contraste élevé',a3:'Arrêter l’animation'},
-it:{kick:'Simulazione 3D · gioco · laboratorio',tag:'Montagne russe attraverso undici mondi frattali',
+it:{tr:'Le traduzioni sono realizzate con l\'aiuto dell\'IA e non sono state riviste da madrelingua.',kick:'Simulazione 3D · gioco · laboratorio',tag:'Montagne russe attraverso undici mondi frattali',
  lead:'Un giro di 13 chilometri in uno spazio disegnato interamente dalla matematica, direttamente nel browser. Un solo file, senza installazione, senza account, senza pubblicità.',
  play:'Avvia la corsa',docs:'Documentazione',src:'Codice sorgente',ver:'Versione:',upd:'Ultimo aggiornamento:',
  s1:'mondi frattali',s2:'km per giro',s3:'stanze nel cubo',s4:'librerie esterne',s5:'KB, un solo file',
@@ -224,7 +225,7 @@ it:{kick:'Simulazione 3D · gioco · laboratorio',tag:'Montagne russe attraverso
  hS:'Stato: sperimentale',pS:'La versione 1.0 è stata verificata soltanto in un browser senza una vera scheda grafica. Telefoni, suono e modalità con più dispositivi non sono ancora stati provati. L’immagine si muove in fretta e pulsa: se sei sensibile alle luci intermittenti o alla chinetosi, attiva la modalità «Senza vertigini» oppure non usare l’applicazione.',
  pD:'La guida spiega ogni pulsante del menu; la nota tecnica descrive lo shader, i dati e come si costruisce il file.',d1:'Guida per l’utente (RO)',d2:'Nota tecnica',d3:'Cronologia delle versioni',
  lic:'Licenza Apache-2.0',foot:'Progetto personale, non un servizio ufficiale.',a1:'Testo più grande',a2:'Contrasto elevato',a3:'Ferma l’animazione'},
-es:{kick:'Simulación 3D · juego · taller',tag:'Una montaña rusa por once mundos fractales',
+es:{tr:'Las traducciones se han hecho con ayuda de la IA y no han sido revisadas por hablantes nativos.',kick:'Simulación 3D · juego · taller',tag:'Una montaña rusa por once mundos fractales',
  lead:'Una vuelta de 13 kilómetros por un espacio dibujado por completo con matemáticas, directamente en el navegador. Un solo archivo, sin instalación, sin cuentas, sin anuncios.',
  play:'Empezar el viaje',docs:'Documentación',src:'Código fuente',ver:'Versión:',upd:'Última actualización:',
  s1:'mundos fractales',s2:'km por vuelta',s3:'salas en el cubo',s4:'bibliotecas externas',s5:'KB, un solo archivo',
@@ -236,7 +237,7 @@ es:{kick:'Simulación 3D · juego · taller',tag:'Una montaña rusa por once mun
  hS:'Estado: experimental',pS:'La versión 1.0 solo se ha comprobado en un navegador sin tarjeta gráfica real. Los teléfonos, el sonido y los modos con varios dispositivos aún no se han probado. La imagen se mueve deprisa y palpita: si eres sensible a las luces intermitentes o al mareo por movimiento, activa el modo «Sin mareo» o no uses la aplicación.',
  pD:'La guía explica cada botón del menú; la nota técnica describe el shader, los datos y cómo se construye el archivo.',d1:'Guía de uso (RO)',d2:'Nota técnica',d3:'Historial de versiones',
  lic:'Licencia Apache-2.0',foot:'Proyecto personal, no un servicio oficial.',a1:'Texto más grande',a2:'Alto contraste',a3:'Detener la animación'},
-pt:{kick:'Simulação 3D · jogo · oficina',tag:'Uma montanha-russa por onze mundos fractais',
+pt:{tr:'As traduções foram feitas com a ajuda da IA e não foram revistas por falantes nativos.',kick:'Simulação 3D · jogo · oficina',tag:'Uma montanha-russa por onze mundos fractais',
  lead:'Uma volta de 13 quilómetros por um espaço desenhado inteiramente pela matemática, diretamente no navegador. Um único ficheiro, sem instalação, sem contas, sem anúncios.',
  play:'Começar a corrida',docs:'Documentação',src:'Código-fonte',ver:'Versão:',upd:'Última atualização:',
  s1:'mundos fractais',s2:'km por volta',s3:'salas no cubo',s4:'bibliotecas externas',s5:'KB, um único ficheiro',
@@ -248,7 +249,7 @@ pt:{kick:'Simulação 3D · jogo · oficina',tag:'Uma montanha-russa por onze mu
  hS:'Estado: experimental',pS:'A versão 1.0 só foi verificada num navegador sem placa gráfica real. Telemóveis, som e modos com vários dispositivos ainda não foram experimentados. A imagem move-se depressa e pulsa: se és sensível a luzes intermitentes ou a enjoo de movimento, liga o modo «Sem tonturas» ou não uses a aplicação.',
  pD:'O guia explica cada botão do menu; a nota técnica descreve o shader, os dados e a forma como o ficheiro é construído.',d1:'Guia do utilizador (RO)',d2:'Nota técnica',d3:'Histórico de versões',
  lic:'Licença Apache-2.0',foot:'Projeto pessoal, não um serviço oficial.',a1:'Texto maior',a2:'Alto contraste',a3:'Parar a animação'},
-de:{kick:'3D-Simulation · Spiel · Werkstatt',tag:'Eine Achterbahn durch elf fraktale Welten',
+de:{tr:'Die Übersetzungen sind KI-gestützt und wurden nicht von Muttersprachlern geprüft.',kick:'3D-Simulation · Spiel · Werkstatt',tag:'Eine Achterbahn durch elf fraktale Welten',
  lead:'Eine Runde von 13 Kilometern durch einen Raum, den allein die Mathematik zeichnet, direkt im Browser. Eine einzige Datei, ohne Installation, ohne Konto, ohne Werbung.',
  play:'Fahrt starten',docs:'Dokumentation',src:'Quellcode',ver:'Version:',upd:'Zuletzt aktualisiert:',
  s1:'fraktale Welten',s2:'km pro Runde',s3:'Räume im Würfel',s4:'externe Bibliotheken',s5:'KB, eine einzige Datei',
@@ -260,7 +261,7 @@ de:{kick:'3D-Simulation · Spiel · Werkstatt',tag:'Eine Achterbahn durch elf fr
  hS:'Stand: experimentell',pS:'Version 1.0 wurde nur in einem Browser ohne echte Grafikkarte geprüft. Telefone, Ton und die Modi mit mehreren Geräten sind noch nicht erprobt. Das Bild bewegt sich schnell und pulsiert: Wer empfindlich auf Flackerlicht oder Bewegungsübelkeit reagiert, schaltet den Modus „Ohne Schwindel“ ein oder nutzt die App nicht.',
  pD:'Der Leitfaden erklärt jede Menütaste; die technische Notiz beschreibt den Shader, die Daten und den Bau der Datei.',d1:'Benutzerhandbuch (RO)',d2:'Technische Notiz',d3:'Versionsverlauf',
  lic:'Apache-2.0-Lizenz',foot:'Ein persönliches Projekt, kein offizieller Dienst.',a1:'Größerer Text',a2:'Hoher Kontrast',a3:'Animation anhalten'},
-hu:{kick:'3D szimuláció · játék · műhely',tag:'Hullámvasút tizenegy fraktálvilágon át',
+hu:{tr:'A fordítások MI segítségével készültek, anyanyelvi beszélők nem ellenőrizték őket.',kick:'3D szimuláció · játék · műhely',tag:'Hullámvasút tizenegy fraktálvilágon át',
  lead:'Körönként 13 kilométer egy olyan térben, amelyet teljes egészében a matematika rajzol, közvetlenül a böngészőben. Egyetlen fájl, telepítés, fiók és reklám nélkül.',
  play:'Indulás',docs:'Dokumentáció',src:'Forráskód',ver:'Verzió:',upd:'Utolsó frissítés:',
  s1:'fraktálvilág',s2:'km körönként',s3:'szoba a kockában',s4:'külső könyvtár',s5:'KB, egyetlen fájl',
@@ -274,14 +275,19 @@ hu:{kick:'3D szimuláció · játék · műhely',tag:'Hullámvasút tizenegy fra
  lic:'Apache-2.0 licenc',foot:'Személyes projekt, nem hivatalos szolgáltatás.',a1:'Nagyobb szöveg',a2:'Erős kontraszt',a3:'Animáció leállítása'}
 };
 var $=function(i){return document.getElementById(i);},LS=function(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}};
-function setLang(l){if(!T[l])l='en';var t=T[l];document.documentElement.lang=l;$('lang').value=l;
+var CORE=['ro','en','fr','it','es','pt','de','hu'];
+function guideUrl(l){var b='https://github.com/chiuta/VERTIJ/blob/main/docs/';return l==='ro'?b+'GHID.md':l==='en'?b+'GUIDE.md':b+'GUIDE.'+l+'.md';}
+function setLang(l,fb){if(!T[l]){if(!fb&&/^[a-z]{2,3}$/.test(l)&&$('lang').querySelector('option[value="'+l+'"]')){var sc=document.createElement('script');sc.src='lang/site-'+l+'.js';sc.onload=function(){setLang(l,1);};sc.onerror=function(){setLang('en',1);};document.head.appendChild(sc);return;}l='en';}
+  var t=T[l];document.documentElement.lang=l;document.documentElement.dir=l==='yi'?'rtl':'ltr';$('lang').value=l;
   document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')];});
   document.querySelectorAll('[data-alt]').forEach(function(e){e.alt=t[e.getAttribute('data-alt')];});
   $('worlds').innerHTML=IMG.map(function(n,i){return '<figure class="world"><img src="assets/'+n+'.jpg" width="640" height="400" loading="lazy" alt=""><figcaption><i>'+(i<9?'0':'')+(i+1)+' / 11</i>'+t.w[i]+'</figcaption></figure>';}).join('');
   $('feats').innerHTML=t.f.map(function(f){return '<div class="feat"><h3>'+f[0]+'</h3><p>'+f[1]+'</p></div>';}).join('');
+  $('goPlay').href='vertij.html'+(l==='ro'?'':'?l='+l);$('goGuide').href=guideUrl(l);
   document.title='VERTIJ · '+t.tag;LS('vertij.site.lang',l);}
+window.SITE=function(l,o){T[l]=o;};
 $('lang').onchange=function(){setLang(this.value);};
-setLang(LS('vertij.site.lang')||(navigator.language||'ro').slice(0,2));
+setLang((location.search.match(/[?&]l=([a-z]+)/)||[])[1]||LS('vertij.site.lang')||(navigator.language||'ro').slice(0,2));
 
 /* accesibilitate, sus, trimite */
 function tog(b,fn){b.onclick=function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);fn(on);};}

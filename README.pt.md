@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **Uma montanha-russa por onze mundos fractais, num único ficheiro HTML.**
 
@@ -14,7 +14,7 @@ VERTIJ é uma corrida 3D por fractais desenhados com ray marching que funciona n
 
 ## Experimentar
 
-- Online: abre a página de apresentação e carrega em **Começar a corrida**. → <https://vertij.chiuta.ro/>
+- Online: abre a página de apresentação e carrega em **Começar a corrida**. → <https://chiuta.github.io/VERTIJ/>
 - Offline: descarrega `vertij.html` e abre-o num navegador recente. Está tudo nesse ficheiro.
 
 ## O que contém

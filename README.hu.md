@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **Hullámvasút tizenegy fraktálvilágon át, egyetlen HTML-fájlban.**
 
@@ -14,7 +14,7 @@ A VERTIJ egy böngészőben futó 3D-s menet sugárléptetéssel rajzolt fraktá
 
 ## Kipróbálás
 
-- Online: nyisd meg a bemutatóoldalt, és nyomd meg az **Indulás** gombot. → <https://vertij.chiuta.ro/>
+- Online: nyisd meg a bemutatóoldalt, és nyomd meg az **Indulás** gombot. → <https://chiuta.github.io/VERTIJ/>
 - Hálózat nélkül: töltsd le a `vertij.html` fájlt, és nyisd meg egy friss böngészőben. Minden ebben az egy fájlban van.
 
 ## Mi van benne

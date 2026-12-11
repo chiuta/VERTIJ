@@ -1,6 +1,6 @@
 # VERTIJ: ghidul utilizatorului
 
-Versiune: 1.0.0 · Ultima actualizare: 11 decembrie 2026 · [English](GUIDE.md)
+Versiune: 1.0.0 · Ultima actualizare: 11 decembrie 2026 · [English](GUIDE.md) · [Română](GHID.md) · [Français](GUIDE.fr.md) · [Italiano](GUIDE.it.md) · [Español](GUIDE.es.md) · [Português](GUIDE.pt.md) · [Deutsch](GUIDE.de.md) · [Magyar](GUIDE.hu.md) · [Українська](GUIDE.uk.md) · [Romani čhib](GUIDE.rmy.md) · [Türkçe](GUIDE.tr.md) · [Qırımtatarca](GUIDE.crh.md) · [Русский](GUIDE.ru.md) · [Српски](GUIDE.sr.md) · [Slovenčina](GUIDE.sk.md) · [Български](GUIDE.bg.md) · [Hrvatski](GUIDE.hr.md) · [Ελληνικά](GUIDE.el.md) · [ייִדיש](GUIDE.yi.md) · [Čeština](GUIDE.cs.md) · [Polski](GUIDE.pl.md) · [Հայերեն](GUIDE.hy.md) · [Русиньскый язык](GUIDE.rue.md) · [Shqip](GUIDE.sq.md) · [Македонски](GUIDE.mk.md) · [Esperanto](GUIDE.eo.md) · [Latina](GUIDE.la.md)
 
 ## Înainte să pornești
 
@@ -69,7 +69,7 @@ Fiecare cameră are trei numere. Suma cifrelor fiecăruia e o coordonată între
 
 - **Calitate**: auto, eco, ultra, cinema.
 - **Vedere VR alăturată**, **Cupolă 180°**, **Ecran complet**, **Ascunde comenzile**.
-- **Limbă**: română sau engleză.
+- **Limbă**: 27 de limbi, la alegere dintr-o listă.
 - **Sunet și muzică**, **Muzică** („Orizont etern” sau „după dealuri”), **Muzica ta din fișier**.
 - **Urma turelor**, **Fractal inițial**.
 - **Jurnal de reglaj**: un rezumat al cursei tale, pe care îl poți copia și trimite autorului.
@@ -83,7 +83,7 @@ Recordurile, urmele și reglajele rămân pe aparat, în memoria browserului. Ap
 - Versiunea 1.0 a fost verificată doar într-un browser cu redare software. Pe telefoane, sunetul și modurile din **Sală** n-au fost încă probate.
 - Modurile din **Sală** merg numai când pagina rulează ca artefact Claude.
 - Pe varianta simplă de imagine lipsesc camerele Hilbert și urmele turelor.
-- Textele lungi (lecții, poveste, ajutor) sunt doar în română.
+- Traducerile sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi.
 
 ## Probleme și idei
 

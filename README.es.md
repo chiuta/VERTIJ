@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **Una montaña rusa por once mundos fractales, en un solo archivo HTML.**
 
@@ -14,7 +14,7 @@ VERTIJ es un viaje 3D por fractales dibujados con trazado de rayos que funciona 
 
 ## Pruébalo
 
-- En línea: abre la página de presentación y pulsa **Empezar el viaje**. → <https://vertij.chiuta.ro/>
+- En línea: abre la página de presentación y pulsa **Empezar el viaje**. → <https://chiuta.github.io/VERTIJ/>
 - Sin conexión: descarga `vertij.html` y ábrelo en un navegador reciente. Todo está en ese archivo.
 
 ## Qué contiene

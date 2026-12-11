@@ -169,7 +169,7 @@ function curZone(){return order[slotOf(z)];}
 /* afișaj */
 var GC=['#ff9a1a','#1ae6ff','#ff33cc'],audioMode=false,cueG=null,kSnapAt=-1;
 var tts=null;
-function speak(t){try{var ss=window.speechSynthesis;if(!ss||!ss.getVoices||!ss.getVoices().length){if(tts)tts.speak(t,{language:lang==='en'?'en':'ro',rate:1.2}).catch(function(){});return;}var u=new SpeechSynthesisUtterance(t);u.lang=lang==='en'?'en-US':'ro-RO';u.rate=1.15;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function speak(t){try{var ss=window.speechSynthesis;if(!ss||!ss.getVoices||!ss.getVoices().length){if(tts)tts.speak(t,{language:bcp().slice(0,2),rate:1.2}).catch(function(){});return;}var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.rate=1.15;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 var gst=load('vertij.garden');if(!gst||!gst.c||gst.c.length!==3)gst={c:[0,0,0],ch:0};
 function toast(t){if(demo)return;if(audioMode)speak(t);el('toast').textContent=t;el('toast').style.opacity=1;toastT=2.2;}
 function drawChain(){var d=el('chain').children;for(var i=0;i<3;i++)d[i].style.background=i<chain.length?GC[chain[0]]:'transparent';}
@@ -503,70 +503,31 @@ el('bSaveApply').onclick=function(){var o;try{o=JSON.parse(atob(el('code').value
   loadTrackRec();drawRec();closeSheets();toast('Salvarea a fost adusă');};
 
 /* limbă: traducere în engleză a comenzilor și mesajelor */
-var lang='ro',EXT={'Frână':'Brake','Salt':'Jump','Pauză':'Pause','Continuă':'Resume','Meniu':'Menu','Joc':'Game','Fractal':'Fractal','Imagine și sunet':'Picture and sound',
- 'Zona următoare':'Next zone','Tur de prezentare':'Demo tour','Editor de traseu':'Track editor','Fără amețeală':'No dizziness','Lumi și coduri':'Worlds and codes','Lecția zonei':'Zone lesson',
- 'Introducere':'Intro','Scară':'Scale','Undă':'Wave','Răsucire':'Twist','Fractal inițial':'Reset fractal','Mod foto':'Photo mode','Vedere VR alăturată':'Side-by-side VR','Sunet și muzică':'Sound and music',
- 'Muzica ta din fișier':'Your music from a file','Altă piesă din fișier':'Another track from a file','Ecran complet':'Full screen','Ascunde comenzile':'Hide controls','Aplică traseul':'Apply track',
- 'Ascultă traseul':'Listen to the track','Aliniază la note':'Snap to notes','Traseu din piesa ta':'Track from your song','Traseul inițial':'Original track','Închide':'Close','Fotografiază':'Take photo',
- 'Ieși din foto':'Leave photo mode','Salvează imaginea':'Save image','Copiază imaginea':'Copy image','Scrie codul lumii mele':'Write my world code','Copiază':'Copy','Aplică codul':'Apply code',
- 'Creează lumea cuvântului':'Create the word world','Scrie codul salvării':'Write save code','Aplică salvarea':'Apply save','Închide și continuă':'Close and resume','Înainte':'Next','Pornește':'Start',
- 'Sari peste':'Skip','Sus':'Up','Jos':'Down','Ieși din vot':'Leave vote','Sala alege macazul':'The hall picks the switch','Trei benzi':'Three lanes','Salt, frână, turbo':'Jump, brake, turbo',
- 'Numerele camerei':'The room numbers','Rotire 4D':'4D rotation','Iterații':'Iterations','Codul lumii':'World code','Lume dintr-un cuvânt':'World from a word','Dealuri (sus, jos)':'Hills (up, down)',
- 'Viraje (stânga jos, dreapta sus)':'Turns (left low, right high)',
- 'Catedrala Apollonian':'Apollonian Cathedral','Orașul Menger':'Menger City','Flota Mandelbox':'Mandelbox Fleet','Templele Sierpinski':'Sierpinski Temples','Reciful giroid':'Gyroid Reef',
- 'Labirintul de cuburi':'Cube Maze','Grădina Mandelbulb':'Mandelbulb Garden','Julia cuaternionic':'Quaternion Julia','Hipercubul 4D':'4D Hypercube','Orizontul etern':'Eternal Horizon',
- 'Atinge stânga sau dreapta ca să schimbi banda. Trage ca să privești în jur.':'Tap left or right to change lane. Drag to look around.',
- 'Atinge jumătatea stângă sau dreaptă a ecranului ca să schimbi banda. Culege cristalele: trei de aceeași culoare pornesc caleidoscopul.':'Tap the left or right half of the screen to change lane. Collect crystals: three of one colour start the kaleidoscope.',
- 'Butoanele de jos. Sari când șina se întrerupe. Acolo unde șina lipsește mult, zbori liber: tragi cu degetul, poți aluneca pe fractal, dar revino pe mijloc până la capăt.':'The buttons below. Jump where the rail breaks. Where a long stretch is missing you fly free: drag to steer, slide on the fractal if you like, but be back on the centre line by the end.',
- 'Dacă unul dintre cele trei numere e prim, camera ascunde o capcană. Suma cifrelor fiecărui număr îți spune unde ești în cub; la macaz alegi ramura care te duce spre margine.':'If one of the three numbers is prime, the room hides a trap. Each number\'s digit sum tells you where you are in the cube; at a switch, pick the branch that takes you to the edge.',
- 'Votează ramura pe care o va lua cursa de pe ecranul mare.':'Vote for the branch the ride on the big screen will take.',
- 'Regizor':'Director','Harta cubului':'Cube map','Partitura ecourilor':'Echo score','Cartea pe șină':'Book on rails','Jurnal de reglaj':'Tuning log','Încrucișează cu codul lipit':'Cross with the pasted code','Lume din fotografie':'World from a photo',
- 'Proba inginerului':'Engineer\'s test','Pornește lectura':'Start reading','Oprește':'Stop','Încarcă .txt':'Load .txt','Numele constelației tale':'Your constellation\'s name','Arpegiu':'Arpeggio','Tobe':'Drums','Bas':'Bass',
- 'Creație':'Create','Reglaje':'Settings','Reguli':'Rules','Feluri de a juca':'Ways to play','Sunet':'Sound','Orarul cubului':'Cube timetable','Teoreme pe șină':'Theorems on rails','Totul pe bătaie':'Everything on the beat',
- 'Duet cu fantoma':'Duet with the ghost','Cubul zilei':'Cube of the day','Cursa pe auz':'Ride by ear','Atlasul cursei':'Ride atlas','Povestea drumului':'Story of the route','Urma turelor':'Lap trails','Cupolă 180°':'180° dome',
- 'Aplică semnătura':'Apply signature','Fragmentele mele':'My fragments','Salvează fragmentele':'Save fragments','Sus +1':'Up +1','Jos −1':'Down −1','Capcană!':'Trap!','Ieși':'Leave','Lumi și coduri':'Worlds and codes'},
-FRG=[['Campanie: pornește','Campaign: start'],['Campanie: continuă capitolul ','Campaign: continue chapter '],['Campanie: capitolul ','Campaign: chapter '],[' (oprește)',' (stop)'],['Capitol trecut','Chapter passed'],
- ['Campanie încheiată: de acum e joc liber','Campaign finished: free play from now on'],['Campania s-a oprit: joc liber','Campaign stopped: free play'],['Capitolul ','Chapter '],
- [': Benzile',': Lanes'],[': Lanțul',': The chain'],[': Saltul și zborul',': Jump and flight'],[': Macazul',': The switch'],[': Numerele',': The numbers'],[': Ieșirea',': The exit'],[': Orarul',': The timetable'],[': Teorema',': The theorem'],[': A patra dimensiune',': The fourth dimension'],[': Simetria',': Symmetry'],
- ['culege 12 cristale','collect 12 crystals'],['fă două lanțuri de trei cristale de aceeași culoare','make two chains of three same-colour crystals'],['reușește două salturi sau aterizări','land two jumps or flights'],['ia ramura de sus la un macaz (banda stângă)','take the upper branch at a switch (left lane)'],
- ['treci de 4 camere cu număr prim fără să fii lovit','pass 4 prime-number rooms without being hit'],['ieși din cub: du o coordonată la 18','leave the cube: bring a coordinate to 18'],['treci de 6 capcane cu orarul pornit','pass 6 traps with the timetable on'],
- ['prinde 10 cristale corecte într-o teoremă','catch 10 correct crystals in a theorem'],['deschide 3 porți 4D în Hipercub','open 3 4D gates in the Hypercube'],['culege 4 cristale într-un caleidoscop cu 12 oglinzi','collect 4 crystals in a 12-mirror kaleidoscope'],['sari peste 3 capcane invizibile','jump over 3 invisible traps'],
- ['Regizorul: te avertizez mai devreme la salturi','Director: I will warn you earlier before jumps'],['Regizorul: pornesc orarul cubului','Director: starting the cube timetable'],['Regizorul: opresc orarul','Director: stopping the timetable'],['Regizorul: capcanele sună înainte să ajungi','Director: traps now sound before you reach them'],
- ['Regizorul: pornesc teoremele','Director: starting the theorems'],['Regizorul: măresc ritmul','Director: picking up the pace'],['Regizorul: încetinesc puțin','Director: slowing down a little'],['Regizorul: ritm obișnuit','Director: normal pace'],
- ['Regizorul potrivește cursa după cum joci','The director fits the ride to how you play'],['Regizorul s-a oprit','Director off'],['Înapoi cinci secunde','Back five seconds'],['Înapoi 5 s','Back 5 s'],['Nu pot derula peste linia de start','Cannot rewind across the start line'],
- ['Telefonul nu ține pasul: am trecut pe calitatea eco','The phone cannot keep up: switched to eco quality'],['Am trecut pe o variantă mai simplă a imaginii','Switched to a simpler picture'],['S-a născut o lume cu doi părinți','A world with two parents was born'],['Lipește întâi codul celeilalte lumi','Paste the other world\'s code first'],
- ['Lumea din fotografie: culorile și relieful vin din ea','World from the photo: its colours and relief come from it'],['Fotografia nu a putut fi citită','The photo could not be read'],['Pe cer: constelația „','In the sky: the constellation “'],['Lectura începe: ','Reading starts: '],[' propoziții',' sentences'],['Sfârșitul lecturii','End of the reading'],['Lectura s-a oprit','Reading stopped'],['Lipește întâi un text','Paste a text first'],
- ['Părinți: ','Parents: '],[' · bunici: ',' · grandparents: '],['Sală: pilot','Hall: pilot'],['Sală: navigator','Hall: navigator'],['Orar: capcanele se mută la fiecare 8 secunde','Timetable: traps move every 8 seconds'],['Orarul s-a oprit','Timetable stopped'],
- ['Teoreme: ciur, Collatz și Fibonacci, pe rând, în zone','Theorems: sieve, Collatz and Fibonacci, zone by zone'],['Teoremele s-au oprit','Theorems stopped'],['Teoremă trecută: ','Theorem passed: '],
- ['ciurul lui Eratostene','the sieve of Eratosthenes'],['șirul Collatz','the Collatz sequence'],['șirul Fibonacci','the Fibonacci sequence'],['Ciur: ','Sieve: '],[' (culege doar numerele prime)',' (collect primes only)'],
- [' (par la stânga, impar la dreapta)',' (even left, odd right)'],[' nu e prim: ',' is not prime: '],['Cristalele cad pe bătaie când muzica e pornită','Crystals land on the beat when music is on'],['Viteza nu mai urmează ritmul','Speed no longer follows the beat'],
- ['Duet: cristalele culese de fantomă lipsesc','Duet: crystals the ghost took are gone'],['Duetul începe după primul tur complet','The duet starts after your first full lap'],['Duetul s-a oprit','Duet stopped'],
- ['Proiecție pentru cupolă, 180 de grade','Dome projection, 180 degrees'],['Imagine obișnuită','Normal picture'],['Cursa pe auz: ascultă din ce parte vine cristalul','Ride by ear: listen for the side the crystal comes from'],['Imaginea a revenit','The picture is back'],
- ['Cubul zilei ','Cube of the day '],[': aceeași lume pentru toți',': the same world for everyone'],['Pilot: numerele le vede doar navigatorul','Pilot: only the navigator sees the numbers'],['Navigatorul a ales sus','The navigator chose up'],['Navigatorul a ales jos','The navigator chose down'],
- ['Navigatorul: capcană!','Navigator: trap!'],['Șina are acum forma scrisului tău','The rail now has the shape of your handwriting'],['Scrie întâi ceva în caseta de semnătură','Write something in the signature box first'],[' mutare în ',' shift in '],
- ['Zbor liber','Free flight'],['Fragmentele tale sunt salvate','Your fragments are saved'],['Am nevoie de 27 de rânduri','I need 27 lines'],['Urma prietenului e pe traseu','Your friend\'s trail is on the track'],
- ['Mod: relaxare','Mode: relaxed'],['Mod: provocare','Mode: challenge'],['Mod: ','Mode: '],['Viteză ','Speed '],['Caleidoscop: joc','Kaleidoscope: game'],['Caleidoscop: oprit','Kaleidoscope: off'],['Caleidoscop: ','Kaleidoscope: '],
- ['Control: atingeri','Control: taps'],['Control: volan','Control: wheel'],['Control: înclinare','Control: tilt'],['Simetrie bonus: ','Bonus symmetry: '],['Sală: oprit','Hall: off'],['Sală: gazdă','Hall: host'],['Sală: spectator','Hall: audience'],
- ['Calitate: ','Quality: '],['Muzică: Orizont etern','Music: Eternal Horizon'],['Muzică: după dealuri','Music: follows the hills'],['Curbă Moore: ordin ','Moore curve: order '],['Limbă: română','Language: Romanian'],
- ['Curba Hilbert, ordin ','Hilbert curve, order '],['Curba Hilbert în față','Hilbert curve ahead'],['Curba Hilbert parcursă: ','Hilbert curve done: '],[' celule',' cells'],['Camera ','Room '],['Scara ','Scale '],[' · cub ',' · cube '],
- ['Record ','Best '],[' · tur ',' · lap '],['Fantomă ','Ghost '],['Voturi: ','Votes: '],[' sus · ',' up · '],[' jos',' down'],['Macaz în față: alege banda','Switch ahead: pick a lane'],['Macaz pe axa ','Switch on axis '],[': sus +1, jos −1',': up +1, down −1'],
- ['Axa ','Axis '],['Sala a ales sus','The hall chose up'],['Sala a ales jos','The hall chose down'],['Gol în șină: sari!','Gap in the rail: jump!'],['Șina se termină: zbori liber și revino pe mijloc!','The rail ends: fly free and come back to the centre!'],
- ['Salt reușit','Clean jump'],['Ai ratat saltul','You missed the jump'],['Aterizare reușită','Clean landing'],['Aterizare ratată','Missed landing'],['Aluneci pe fractal','Sliding on the fractal'],['Buclă verticală!','Vertical loop!'],
- ['Capcană: ','Trap: '],[' e putere de număr prim',' is a prime power'],[' e număr prim',' is prime'],[': capcană evitată',': trap avoided'],['Poartă 4D închisă: rotește lumea','4D gate closed: rotate the world'],
- [': o singură felie e adevărată',': only one slice is real'],['Caleidoscop ×','Kaleidoscope ×'],['Joc terminat: ','Game over: '],['Ai ieșit din cub!','You left the cube!'],['Camere sigure: niciun număr de aici nu poate fi prim','Safe rooms: no number here can be prime'],
- ['Cub nou','New cube'],['Turul ','Lap '],[': ai coborât la scara ',': you descended to scale '],['Relaxare: fără capcane','Relaxed: no traps'],['Provocare: trei vieți','Challenge: three lives'],['Expert: capcanele nu se văd, sari peste ele','Expert: traps are invisible, jump over them'],
- ['Mod normal','Normal mode'],['Fără rotiri, bucle și caleidoscop','No rolls, loops or kaleidoscope'],['Rotirile au revenit','Rolls are back'],['Traseul tău e activ','Your track is active'],['Traseul inițial','Original track'],
- ['Lumea din cod e activă','The coded world is active'],['Codul nu e valid','The code is not valid'],['Codul nu e o salvare validă','The code is not a valid save'],['Salvarea a fost adusă','Save imported'],['Scrie întâi un cuvânt','Type a word first'],
- ['Fractalii pulsează pe muzica ta','The fractals pulse to your music'],['Fișierul nu a putut fi redat','The file could not be played'],['Traseul urmează piesa: pasajele tari sunt văile rapide','The track follows the song: loud parts are the fast valleys'],
- ['Senzorul de înclinare nu răspunde aici: am trecut pe volan','The tilt sensor does not respond here: switched to wheel'],['Modul sală nu e disponibil în această vizualizare','Hall mode is not available in this view'],
- ['Ai votat: sus','You voted: up'],['Ai votat: jos','You voted: down'],['. Poți schimba până la macaz.','. You can change it until the switch.'],['Lumea „','World “'],['Curbă Moore de ordin ','Moore curve of order '],[' colțuri pe zonă',' corners per zone'],
- ['Copiată','Copied'],['Copiat','Copied'],['Salvată','Saved'],['Selectat: copiază manual','Selected: copy by hand'],['Copierea e blocată aici','Copying is blocked here'],['Salvarea nu merge aici','Saving does not work here']];
-function trS(t){var k=t.trim();if(!k)return t;if(EXT[k])return t.replace(k,EXT[k]);var o=t;for(var i=0;i<FRG.length;i++)if(o.indexOf(FRG[i][0])>=0)o=o.split(FRG[i][0]).join(FRG[i][1]);return o;}
-function trNode(n){if(lang==='ro')return;if(n.__tr===n.data)return;n.__ro=n.data;var t=trS(n.data);n.__tr=t;if(t!==n.data)n.data=t;}
-function walk(root,fn){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n;while((n=w.nextNode())){var pn=n.parentNode&&n.parentNode.nodeName;if(pn!=='SCRIPT'&&pn!=='STYLE'&&pn!=='TEXTAREA')fn(n);}}
-try{new MutationObserver(function(ms){if(lang==='ro')return;ms.forEach(function(m){if(m.type==='characterData')trNode(m.target);else for(var i=0;i<m.addedNodes.length;i++){var a=m.addedNodes[i];if(a.nodeType===3)trNode(a);else if(a.nodeType===1)walk(a,trNode);}});}).observe(document.body,{subtree:true,childList:true,characterData:true});}catch(e){}
-el('bLang').onclick=function(){if(lang==='ro'){lang='en';walk(document.body,trNode);this.textContent='Language: English';document.documentElement.lang='en';}
-  else{lang='ro';walk(document.body,function(n){if(n.__ro!==undefined&&n.__tr===n.data)n.data=n.__ro;n.__ro=undefined;n.__tr=undefined;});this.textContent='Limbă: română';document.documentElement.lang='ro';}save('vertij.lang',lang);};
+var lang='ro',pack=null,PK={};
+var VLANGS=[['en','English'],['ro','Română'],['fr','Français'],['it','Italiano'],['es','Español'],['pt','Português'],['de','Deutsch'],['hu','Magyar'],['uk','Українська'],['rmy','Romani čhib'],['tr','Türkçe'],['crh','Qırımtatarca'],['ru','Русский'],['sr','Српски'],['sk','Slovenčina'],['bg','Български'],['hr','Hrvatski'],['el','Ελληνικά'],['yi','ייִדיש'],['cs','Čeština'],['pl','Polski'],['hy','Հայերեն'],['rue','Русиньскый язык'],['sq','Shqip'],['mk','Македонски'],['eo','Esperanto'],['la','Latina']];
+var BCP={ro:'ro-RO',en:'en-US',pt:'pt-PT',sr:'sr-RS',el:'el-GR',hy:'hy-AM',yi:'yi',la:'la'};
+function bcp(){return BCP[lang]||lang;}
+function prep(p){var F=(p.f||[]).slice(),E=p.e||{};for(var k in E)if(k.length>=14&&!/^\s|\s$/.test(k))F.push([k,E[k]]);F.sort(function(a,b){return b[0].length-a[0].length;});return {e:E,f:F};}
+window.VL=function(code,p){PK[code]=prep(p);};
+/*EN_PACK*/
+function trS(t){if(!pack)return t;var k=t.trim();if(!k)return t;var e=pack.e[k];if(e!==undefined&&Object.prototype.hasOwnProperty.call(pack.e,k))return t.replace(k,function(){return e;});
+  var F=pack.f,used=[],hits=[];for(var i=0;i<F.length;i++){var a=F[i][0],p=-1,from=0;while((p=t.indexOf(a,from))>=0){var ok=true;for(var j=0;j<used.length;j++)if(p<used[j][1]&&p+a.length>used[j][0]){ok=false;break;}if(ok){used.push([p,p+a.length]);hits.push([p,a.length,F[i][1]]);}from=p+a.length;}}
+  if(!hits.length)return t;hits.sort(function(a,b){return a[0]-b[0];});var o='',pos=0;for(var h=0;h<hits.length;h++){o+=t.slice(pos,hits[h][0])+hits[h][2];pos=hits[h][0]+hits[h][1];}return o+t.slice(pos);}
+var TRC={},TRN=0;
+function trC(t){var r=TRC[t];if(r===undefined){r=trS(t);if(TRN>4000){TRC={};TRN=0;}TRC[t]=r;TRN++;}return r;}
+function trNode(n){if(!pack)return;if(n.__tr===n.data)return;n.__ro=n.data;var t=trC(n.data);n.__tr=t;if(t!==n.data)n.data=t;}
+function walk(root,fn){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n;while((n=w.nextNode())){var pn=n.parentNode&&n.parentNode.nodeName;if(pn!=='SCRIPT'&&pn!=='STYLE'&&pn!=='TEXTAREA'&&pn!=='OPTION')fn(n);}}
+var ATT=['placeholder','title','aria-label','alt'];
+function trAttrs(root){var L=root.nodeType===1?[root].concat([].slice.call(root.querySelectorAll('[placeholder],[title],[aria-label],[alt]'))):[];L.forEach(function(x){ATT.forEach(function(a){var v=x.getAttribute&&x.getAttribute(a);if(!v)return;x.__oa=x.__oa||{};var o=x.__oa[a];if(o&&o.t===v)return;var t=trC(v);x.__oa[a]={o:v,t:t};if(t!==v)x.setAttribute(a,t);});});}
+function untrAttrs(){[].forEach.call(document.querySelectorAll('[placeholder],[title],[aria-label],[alt]'),function(x){if(!x.__oa)return;for(var a in x.__oa){if(x.getAttribute(a)===x.__oa[a].t)x.setAttribute(a,x.__oa[a].o);}x.__oa=null;});}
+try{new MutationObserver(function(ms){if(!pack)return;ms.forEach(function(m){if(m.type==='characterData')trNode(m.target);else if(m.type==='attributes'){trAttrs(m.target);}else for(var i=0;i<m.addedNodes.length;i++){var a=m.addedNodes[i];if(a.nodeType===3)trNode(a);else if(a.nodeType===1){walk(a,trNode);trAttrs(a);}}});}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATT});}catch(e){}
+function setLangUI(code){document.documentElement.lang=code;document.documentElement.dir=code==='yi'?'rtl':'ltr';var s=el('selLang');if(s)s.value=code;}
+function applyLang(code,cb){
+  if(code==='ro'){pack=null;lang='ro';walk(document.body,function(n){if(n.__ro!==undefined&&n.__tr===n.data)n.data=n.__ro;n.__ro=undefined;n.__tr=undefined;});untrAttrs();TRC={};TRN=0;setLangUI('ro');save('vertij.lang','ro');if(cb)cb();return;}
+  if(!PK[code]){var sc=document.createElement('script');sc.src='lang/'+code+'.js';sc.onload=function(){if(PK[code])applyLang(code,cb);else toast('Language pack empty');};sc.onerror=function(){toast('Language pack unavailable offline');setLangUI(lang);};document.head.appendChild(sc);return;}
+  if(pack){walk(document.body,function(n){if(n.__ro!==undefined&&n.__tr===n.data)n.data=n.__ro;n.__ro=undefined;n.__tr=undefined;});untrAttrs();}
+  pack=PK[code];lang=code;TRC={};TRN=0;walk(document.body,trNode);trAttrs(document.body);setLangUI(code);save('vertij.lang',code);if(cb)cb();}
+(function(){var s=el('selLang');if(!s)return;VLANGS.forEach(function(v){var o=document.createElement('option');o.value=v[0];o.textContent=v[1];s.appendChild(o);});s.value='ro';s.onchange=function(){applyLang(this.value);};})();
 
 /* lecția zonei */
 function drawLesson(){var Z=zones[curZone()];el('lesT').textContent=Z.n;el('lesF').textContent=Z.f;el('lesP').textContent=Z.t;el('itSl').max=Z.it;el('itSl').value=Z.it;itMax=99;}
@@ -636,14 +597,14 @@ function atlas(){var D=visited.length>1||!atlasData?{visited:visited,snaps:snaps
   var c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d');x.fillStyle='#07050d';x.fillRect(0,0,1080,1350);
   x.fillStyle='#f3efe6';x.font='700 64px system-ui,sans-serif';x.fillText('VERTIJ',60,110);
   x.font='28px system-ui,sans-serif';x.fillStyle='#b9b3c4';var d=new Date();
-  x.fillText(d.toLocaleDateString('ro-RO')+' · '+D.score+' p · '+fmtT(D.t)+(D.exit?' · ieșit din cub':''),60,160);x.fillText(D.scale,60,200);
+  x.fillText(d.toLocaleDateString(bcp())+' · '+D.score+' '+trS('p')+' · '+fmtT(D.t)+(D.exit?' · '+trS('ieșit din cub'):''),60,160);x.fillText(D.scale,60,200);
   function pr(p){var X=p[0]-14,Y=p[1]-14,Z=p[2]-14;return [540+(X-Z)*44,470+(X+Z)*22-Y*44];}
   x.strokeStyle='rgba(255,255,255,.22)';x.lineWidth=2;var cs=[10,18],i,k,m;
   for(i=0;i<2;i++)for(k=0;k<2;k++){var a=[[cs[0],cs[i],cs[k]],[cs[1],cs[i],cs[k]],[cs[i],cs[0],cs[k]],[cs[i],cs[1],cs[k]],[cs[i],cs[k],cs[0]],[cs[i],cs[k],cs[1]]];
     for(m=0;m<6;m+=2){var p0=pr(a[m]),p1=pr(a[m+1]);x.beginPath();x.moveTo(p0[0],p0[1]);x.lineTo(p1[0],p1[1]);x.stroke();}}
   x.strokeStyle='#ffb347';x.lineWidth=5;x.beginPath();D.visited.forEach(function(p,n){var q=pr(p);if(n)x.lineTo(q[0],q[1]);else x.moveTo(q[0],q[1]);});x.stroke();
   D.visited.forEach(function(p,n){var q=pr(p);x.fillStyle=n===0?'#1ae6ff':(n===D.visited.length-1?'#ff33cc':'#ffb347');x.beginPath();x.arc(q[0],q[1],9,0,7);x.fill();});
-  x.fillStyle='#b9b3c4';x.font='24px ui-monospace,monospace';x.fillText('Drumul prin cub: '+D.visited.map(function(p){return p.join('·');}).join(' → ').slice(0,70),60,820);
+  x.fillStyle='#b9b3c4';x.font='24px ui-monospace,monospace';x.fillText(trS('Drumul prin cub: ')+D.visited.map(function(p){return p.join('·');}).join(' → ').slice(0,70),60,820);
   D.snaps.forEach(function(s,n){var X=60+(n%3)*330,Y=870+Math.floor(n/3)*235;x.drawImage(s.c,X,Y,300,188);x.fillStyle='#f3efe6';x.font='20px system-ui,sans-serif';x.fillText(s.l,X,Y+212);});
   return c;}
 el('bAtlas').onclick=function(){try{var c=atlas();el('shotImg').src=c.toDataURL('image/jpeg',.92);c.toBlob(function(b){shotBlob=b;},'image/png');
@@ -715,8 +676,8 @@ Array.prototype.forEach.call(document.querySelectorAll('.orch'),function(b){b.on
 /* cartea pe șină */
 var book=null;
 function speakP(t){return new Promise(function(res){try{var ss=window.speechSynthesis;
-    if(ss&&ss.getVoices&&ss.getVoices().length){var u=new SpeechSynthesisUtterance(t);u.lang=lang==='en'?'en-US':'ro-RO';u.onend=res;u.onerror=res;ss.speak(u);}
-    else if(tts){tts.speak(t,{language:lang==='en'?'en':'ro'}).then(res,res);}
+    if(ss&&ss.getVoices&&ss.getVoices().length){var u=new SpeechSynthesisUtterance(t);u.lang=bcp();u.onend=res;u.onerror=res;ss.speak(u);}
+    else if(tts){tts.speak(t,{language:bcp().slice(0,2)}).then(res,res);}
     else setTimeout(res,Math.max(1200,t.length*65));}catch(e){setTimeout(res,1500);}});}
 function bookNext(){if(!book)return;if(paused){setTimeout(bookNext,400);return;}if(book.i>=book.s.length){bookStop();toast('Sfârșitul lecturii');return;}
   var s=book.s[book.i++];if(s.charAt(0)==='\u0001'){s=s.slice(1);if(book.i>1)el('bNext').click();}el('subt').textContent=s;
@@ -776,7 +737,7 @@ var AX=['X','Y','Z'];
 function finishLap(full){
   if(!full){story.push('Apoi peretele s-a deschis și cubul a rămas în urmă.');lastStory=story.join('\n\n');}
   atlasData={visited:visited.slice(),snaps:snaps.slice(),score:score,scale:el('scale').textContent,exit:!full,t:lapT};
-  if(daily){el('code').value='VERTIJ · cubul zilei '+daily+' · '+score+' p · '+fmtT(lapT)+(full?'':' · ieșit din cub');daily=null;}
+  if(daily){el('code').value=trS('VERTIJ · cubul zilei ')+daily+' · '+score+' p · '+fmtT(lapT)+(full?'':' · ieșit din cub');daily=null;}
   save('vertij.garden',gst);save('vertij.rooms',rooms);save('vertij.stars',Array.prototype.join.call(stars,''));
   echoLay.unshift(echoRec);if(echoLay.length>3)echoLay.length=3;echoRec=[];echoP=[0,0,0];hist=[];
   try{var tb='';for(var ti=1024*4;ti<1024*16;ti+=4)tb+=String.fromCharCode(GT[ti],GT[ti+1],GT[ti+3]);save('vertij.trail',btoa(tb));}catch(e){}
@@ -967,7 +928,7 @@ function frame(now){
 try{var tb0=load('vertij.trail');if(tb0){var ts=atob(tb0);for(var q0=0;q0<3072&&q0*3+2<ts.length;q0++){var o0=(1024+q0)*4;GT[o0]=ts.charCodeAt(q0*3);GT[o0+1]=ts.charCodeAt(q0*3+1);GT[o0+3]=ts.charCodeAt(q0*3+2);}}}catch(e){}
 gemsReady=true;newCube();buildGems();campShow();
 resize();requestAnimationFrame(frame);
-if(load('vertij.lang')==='en')el('bLang').click();
+(function(){var q=(location.search.match(/[?&]l=([a-z]+)/)||[])[1],c=q||load('vertij.lang');if(c&&c!=='ro'&&VLANGS.some(function(v){return v[0]===c;}))applyLang(c);})();
 if(!load('vertij.intro')&&!/[?&]t=1/.test(location.search))showIntro(0);
 window.__t=function(o){if(o.z!==undefined)jumpTo(o.z);if(o.k!==undefined)ki=o.k;if(o.beads)beads=o.beads;
   if(o.photo!==undefined){photo=o.photo;paused=o.photo;yaw=o.yaw||0;}
@@ -978,7 +939,7 @@ window.__t=function(o){if(o.z!==undefined)jumpTo(o.z);if(o.k!==undefined)ki=o.k;
   if(o.bonus){kUntil=time+60;trueW=o.bonus;}if(o.code)return applyCode(worldCode());if(o.intro)showIntro(0);if(o.lap)finishLap(true);
   if(o.stereo!==undefined)stereo=o.stereo;if(o.P)P=o.P;if(o.pass!==undefined)gemPass(o.pass);
   if(o.lite!==undefined){var np3=prog('fs',SN,DEFS[o.lite]);if(np3){PS=np3;lite=o.lite;}}if(o.ev)logE(o.ev[0],o.ev[1]);if(o.set){if(o.set.bank!==undefined)bank=o.set.bank;if(o.set.rewT!==undefined)rewT=o.set.rewT;}if(o.click)el(o.click).click();if(o.tab)document.querySelector('.tab[data-t='+o.tab+']').click();if(o.gst)gst=o.gst;if(o.fork){coords[0]++;addStory();snap('test');}
-  if(o.en)el('bLang').click();if(o.menu)el('bMenu').click();if(o.unhide)document.body.classList.remove('hide');
+  if(o.en)applyLang('en');if(o.menu)el('bMenu').click();if(o.unhide)document.body.classList.remove('hide');
   if(o.hil!==undefined){lap=o.hil;z=Math.floor(z/ZL)*ZL+1040;startHil();hil.s=o.hs||0;}
   if(o.gl){glide={x:o.gl[0],y:o.gl[1],tx:o.gl[0],ty:o.gl[1]};}
   return {lite:lite,camp:camp,campN:campN,LG:Object.keys(LG).length,ok:trapOK(),score:score,z:z,loop:loopTh,glide:glide,probe:probe,coords:coords.slice(),room:el('rn').textContent,scale:el('scale').textContent,slot:slotOf(z)};};

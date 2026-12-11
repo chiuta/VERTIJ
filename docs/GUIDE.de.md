@@ -1,0 +1,65 @@
+# VERTIJ: Anleitung
+
+Version: 1.0.0 · Zuletzt aktualisiert: 11. Dezember 2026 · [English](GUIDE.md) · [Română](GHID.md) · [Français](GUIDE.fr.md) · [Italiano](GUIDE.it.md) · [Español](GUIDE.es.md) · [Português](GUIDE.pt.md) · [Deutsch](GUIDE.de.md) · [Magyar](GUIDE.hu.md) · [Українська](GUIDE.uk.md) · [Romani čhib](GUIDE.rmy.md) · [Türkçe](GUIDE.tr.md) · [Qırımtatarca](GUIDE.crh.md) · [Русский](GUIDE.ru.md) · [Српски](GUIDE.sr.md) · [Slovenčina](GUIDE.sk.md) · [Български](GUIDE.bg.md) · [Hrvatski](GUIDE.hr.md) · [Ελληνικά](GUIDE.el.md) · [ייִדיש](GUIDE.yi.md) · [Čeština](GUIDE.cs.md) · [Polski](GUIDE.pl.md) · [Հայերեն](GUIDE.hy.md) · [Русиньскый язык](GUIDE.rue.md) · [Shqip](GUIDE.sq.md) · [Македонски](GUIDE.mk.md) · [Esperanto](GUIDE.eo.md) · [Latina](GUIDE.la.md)
+
+## Bevor du loslegst
+
+Das Bild bewegt sich schnell, rollt und pulsiert. Wenn du empfindlich auf Lichtblitze oder Bewegungsübelkeit reagierst, drück gleich im Intro auf **Ohne Schwindel** oder nutze die App nicht. Hör auf, wenn dir unwohl wird.
+
+Du brauchst einen aktuellen Browser mit WebGL. Auf schwachen Geräten wechselt das Bild von selbst auf eine niedrigere Qualität und sagt dir Bescheid. Die Sprache der Oberfläche änderst du unter Menü → Einstellungen → Sprache (27 Sprachen).
+
+## Der Bildschirm
+
+- **Oben links**: Name der Welt, die drei Zahlen des Raums, Maßstab, Würfelkoordinaten und, wenn aktiv, das Ziel der Mission oder des Kapitels.
+- **Oben rechts**: Tempo, Punkte, Kristallkette, Leben, Rekord und G-Kraft.
+- **Unten**: Bremse, Sprung, Turbo, Zurück 5 s, Pause, Menü und der 4D-Regler.
+
+## Steuerung
+
+| Aktion | Touch | Tastatur |
+|---|---|---|
+| Spur wechseln | links oder rechts tippen | ← → |
+| Umsehen | ziehen | |
+| Tempo | Bremse, Turbo | ↓ ↑ |
+| Springen | Sprung | Enter |
+| Pause | Pause | Leertaste |
+| Vierte Dimension drehen | 4D-Regler | Q, E |
+| Beim Gleiten steigen oder sinken | | ↑ ↓ |
+
+## So spielst du
+
+1. **Kristalle** liegen auf drei Spuren und kommen in drei Farben. Drei in derselben Farbe hintereinander starten für 12 Sekunden den **Kaleidoskop-Bonus**.
+2. Während des Bonus faltet sich die Welt in 3, 6, 8 oder 12 Spiegel (du wählst im Menü; mehr Spiegel, höherer Multiplikator). Nur ein Keil ist echt; die anderen zeigen verschobene Spuren.
+3. **Lücken** in der Schiene sind kurz (spring) oder lang (gleite).
+4. **Weichen** bringen dich einen Schritt entlang einer Achse des Würfels weiter.
+5. **Loopings** und **Hilbert-Kammern** kommen gegen Ende jeder Welt.
+6. Am Ende einer Runde werden die Welten neu gemischt und der Maßstab sinkt.
+
+## Der Würfel
+
+Jeder Raum hat drei Zahlen. Die Quersumme jeder Zahl ist eine Koordinate zwischen 10 und 18. Ist eine der Zahlen eine **Primzahl**, steckt im Raum eine Falle: ein Würfel, ein Laser oder Wände. Räume, deren Summen alle durch 3 teilbar sind, sind sicher. Erreichst du auf irgendeiner Koordinate 10 oder 18, hast du den Ausgang gefunden: Die Runde endet früher, mit einem Preis.
+
+## Das Menü
+
+**Spiel**: Kampagne (11 Kapitel; der Rest des Menüs ist gesperrt, solange ein Kapitel läuft), Regisseur, Modus (normal, entspannt, Herausforderung, Experte), Tempo, Nächste Zone, Steuerung, Ohne Schwindel, Intro, Kaleidoskop und Bonus-Symmetrie, Würfel-Fahrplan (Fallen wechseln alle 8 Sekunden), Theoreme auf der Schiene, Alles im Takt, Duett mit dem Geist, Würfel des Tages, Fahrt nach Gehör, Demotour, Saal.
+
+**Kreation**: Streckeneditor, Welten und Codes (eine Welt teilen, eine aus einem Wort oder einem Foto erschaffen, zwei Welten kreuzen, deinen Speicherstand übertragen), Zonenlektion, Fotomodus, Fahrtatlas, Geschichte des Weges, Würfelkarte, Echo-Partitur, Buch auf der Schiene.
+
+**Einstellungen**: Qualität (auto, eco, ultra, Cinema), VR nebeneinander, 180°-Kuppel, Vollbild, Steuerung ausblenden, Sprache (27, aus einer Liste), Ton und Musik, Deine Musik aus einer Datei, Rundenspuren, Abstimmungsprotokoll.
+
+## Deine Daten
+
+Rekorde, Spuren und Einstellungen bleiben auf dem Gerät, im Speicher des Browsers. Die App sendet nichts irgendwohin. Zum Übertragen nutzt du den Speicher-Code unter Welten und Codes.
+
+## Grenzen
+
+- Version 1.0 wurde nur in einem Browser mit Software-Rendering geprüft. Handys, Ton und die Saal-Modi sind noch nicht ausprobiert.
+- Die Saal-Modi funktionieren nur, wenn die Seite als Claude-Artefakt läuft.
+- Die einfachste Bildvariante hat keine Hilbert-Kammern und keine Rundenspuren.
+- Die Übersetzungen sind KI-gestützt und wurden nicht von Muttersprachlern geprüft.
+
+## Probleme und Ideen
+
+<https://github.com/chiuta/VERTIJ/issues> oder alexio@trom.tf. Sehr hilfreich ist es, das **Abstimmungsprotokoll** einzufügen.
+
+<!-- traducere: de=automat -->

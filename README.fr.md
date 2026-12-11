@@ -1,6 +1,6 @@
 # VERTIJ
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 **Des montagnes russes à travers onze mondes fractals, dans un seul fichier HTML.**
 
@@ -14,7 +14,7 @@ VERTIJ est une course 3D à travers des fractales tracées par lancer de rayons,
 
 ## Essayer
 
-- En ligne : ouvrez la page de présentation et appuyez sur **Lancer la course**. → <https://vertij.chiuta.ro/>
+- En ligne : ouvrez la page de présentation et appuyez sur **Lancer la course**. → <https://chiuta.github.io/VERTIJ/>
 - Hors ligne : téléchargez `vertij.html` et ouvrez-le dans un navigateur récent. Tout est dans ce fichier.
 
 ## Ce qu’il contient

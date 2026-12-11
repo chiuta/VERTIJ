@@ -1,0 +1,65 @@
+# VERTIJ: gvidilo por uzantoj
+
+Versio: 1.0.0 · Lasta ĝisdatigo: 11 decembro 2026 · [English](GUIDE.md) · [Română](GHID.md) · [Français](GUIDE.fr.md) · [Italiano](GUIDE.it.md) · [Español](GUIDE.es.md) · [Português](GUIDE.pt.md) · [Deutsch](GUIDE.de.md) · [Magyar](GUIDE.hu.md) · [Українська](GUIDE.uk.md) · [Romani čhib](GUIDE.rmy.md) · [Türkçe](GUIDE.tr.md) · [Qırımtatarca](GUIDE.crh.md) · [Русский](GUIDE.ru.md) · [Српски](GUIDE.sr.md) · [Slovenčina](GUIDE.sk.md) · [Български](GUIDE.bg.md) · [Hrvatski](GUIDE.hr.md) · [Ελληνικά](GUIDE.el.md) · [ייִדיש](GUIDE.yi.md) · [Čeština](GUIDE.cs.md) · [Polski](GUIDE.pl.md) · [Հայերեն](GUIDE.hy.md) · [Русиньскый язык](GUIDE.rue.md) · [Shqip](GUIDE.sq.md) · [Македонски](GUIDE.mk.md) · [Esperanto](GUIDE.eo.md) · [Latina](GUIDE.la.md)
+
+## Antaŭ ol komenci
+
+La bildo moviĝas rapide, turniĝas kaj pulsas. Se vi sentemas pri palpebrumantaj lumoj aŭ pri movmalsano, premu **Sen kapturno** en la enkonduko aŭ ne uzu la aplikaĵon. Haltu, se vi sentas malbonon.
+
+Vi bezonas ĝisdatan retumilon kun WebGL. Sur malfortaj aparatoj la bildo mem pasas al pli malalta kvalito kaj informas vin pri tio. Ŝanĝu la lingvon de la interfaco en Menuo → Agordoj → Lingvo (27 lingvoj).
+
+## La ekrano
+
+- **Supre maldekstre**: nomo de la mondo, la tri numeroj de la ĉambro, skalo, koordinatoj en la kubo kaj, kiam aktivas, la misio aŭ la celo de la ĉapitro.
+- **Supre dekstre**: rapideco, poentaro, ĉeno de kristaloj, vivoj, rekordo kaj G-forto.
+- **Malsupre**: Bremsi, Salti, Turbo, Reen 5 s, Paŭzo, Menuo kaj la 4D-ŝovilo.
+
+## Regiloj
+
+| Ago | Tuŝo | Klavaro |
+|---|---|---|
+| Ŝanĝi strion | tuŝi maldekstre aŭ dekstre | ← → |
+| Rigardi ĉirkaŭen | tiri | |
+| Rapideco | Bremsi, Turbo | ↓ ↑ |
+| Salti | Salti | Enter |
+| Paŭzo | Paŭzo | Spacoklavo |
+| Turni la kvaran dimension | 4D-ŝovilo | Q, E |
+| Supreniri aŭ subeniri dum flugado | | ↑ ↓ |
+
+## Kiel ludi
+
+1. **Kristaloj** troviĝas sur tri strioj kaj havas tri kolorojn. Tri de sama koloro en vico startigas la **kaleidoskopan bonuson** por 12 sekundoj.
+2. Dum la bonuso la mondo faldiĝas en 3, 6, 8 aŭ 12 spegulojn (via elekto en la menuo; pli da speguloj, pli alta obligilo). Nur unu tranĉaĵo estas la vera; la aliaj montras ŝovitajn striojn.
+3. **Truoj** en la relo estas mallongaj (salto) aŭ longaj (flugado).
+4. **Vojforkoj** movas vin je unu paŝo laŭ unu akso de la kubo.
+5. **Bukloj** kaj **ĉambroj de Hilbert** venas proksime de la fino de ĉiu mondo.
+6. Ĉe la fino de rondo la mondoj miksiĝas denove kaj la skalo malsupreniras.
+
+## La kubo
+
+Ĉiu ĉambro havas tri numerojn. La ciferosumo de ĉiu estas koordinato inter 10 kaj 18. Se unu el la numeroj estas **prima**, la ĉambro enhavas kaptilon: kubon, laseron aŭ murojn. Ĉambroj, kies sumoj ĉiuj dividiĝas per 3, estas sekuraj. Atingu 10 aŭ 18 sur iu ajn koordinato kaj vi trovis la elirejon: la rondo finiĝas pli frue, kun premio.
+
+## La menuo
+
+**Ludo**: Kampanjo (11 ĉapitroj; la resto de la menuo estas ŝlosita dum ĉapitro daŭras), Reĝisoro, Reĝimo (normala, malstreĉo, defio, fakulo), Rapideco, Sekva zono, Regilo, Sen kapturno, Enkonduko, Kaleidoskopo kaj Bonusa simetrio, Horaro de la kubo (la kaptiloj moviĝas ĉiun 8 sekundojn), Teoremoj sur relo, Ĉio laŭ la ritmo, Duopo kun la fantomo, Kubo de la tago, Veturo laŭ aŭdo, Montra turo, Salono.
+
+**Kreo**: Vojredaktilo, Mondoj kaj kodoj (kunhavigi mondon, krei unu el vorto aŭ foto, kruci du mondojn, transporti vian konservon), Leciono de la zono, Foto-reĝimo, Atlaso de la veturo, Rakonto de la vojo, Mapo de la kubo, Partituro de la eĥoj, Libro sur relo.
+
+**Agordoj**: Kvalito (aŭtomata, ekonomia, ultra, kino), VR flanko-ĉe-flanke, Kupolo 180°, Plena ekrano, Kaŝi la regilojn, Lingvo (27, el listo), Sono kaj muziko, Via muziko el dosiero, Spuroj de la rondoj, Agorda protokolo.
+
+## Viaj datumoj
+
+Rekordoj, spuroj kaj agordoj restas sur la aparato, en la konservejo de la retumilo. La aplikaĵo nenien sendas ion. Por translokigi ilin, uzu la konservkodon en Mondoj kaj kodoj.
+
+## Limoj
+
+- La versio 1.0 estis kontrolita nur en retumilo kun programara bildigo. Telefonoj, la sono kaj la reĝimoj de la salono ankoraŭ ne estis provitaj.
+- La reĝimoj de la salono funkcias nur kiam la paĝo rulas kiel Claude-artefakto.
+- La plej simpla bildvarianto ne havas ĉambrojn de Hilbert nek spurojn de rondoj.
+- La tradukoj estas faritaj helpe de AI kaj ne estis reviziitaj de denaskaj parolantoj.
+
+## Problemoj kaj ideoj
+
+<https://github.com/chiuta/VERTIJ/issues> aŭ alexio@trom.tf. Algluo de la **Agorda protokolo** tre helpas.
+
+<!-- traducere: eo=automat -->

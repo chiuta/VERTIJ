@@ -10,6 +10,7 @@ Prima versiune publică.
 - Cubul: 729 de camere, capcane anunțate de numere prime, hartă, orar, cubul zilei.
 - Atelierul: editor de traseu, lumi din cuvânt, fotografie sau cântec, coduri de lume și de salvare.
 - Sunet: coloană sonoră generată, muzică din fișier, viteză pe bătaie, cursă pe auz, carte citită pe șină.
+- Interfața, pagina de prezentare și ghidul în 27 de limbi (traduceri asistate de IA, nerevizuite de vorbitori nativi); documentația tehnică și acest istoric rămân în română.
 - Campanie în 11 capitole, regizor, jurnal de reglaj, mod foto, atlas, VR alăturat, cupolă 180°.
 - Interfață în română și engleză.
 - Pagină de prezentare în 8 limbi, README în 8 limbi, instalabilă ca aplicație web, licență Apache-2.0.
