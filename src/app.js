@@ -592,7 +592,7 @@ var IN=[['Trei benzi','Atinge jumătatea stângă sau dreaptă a ecranului ca s�
  ['Salt, frână, turbo','Butoanele de jos. Sari când șina se întrerupe. Acolo unde șina lipsește mult, zbori liber: tragi cu degetul, poți aluneca pe fractal, dar revino pe mijloc până la capăt.'],
  ['Numerele camerei','Dacă unul dintre cele trei numere e prim, camera ascunde o capcană. Suma cifrelor fiecărui număr îți spune unde ești în cub; la macaz alegi ramura care te duce spre margine.']],inI=0;
 function showIntro(i){inI=i;el('inT').textContent=IN[i][0];el('inP').textContent=IN[i][1];el('bInNext').textContent=i===2?'Pornește':'Înainte';el('intro').classList.add('open');paused=true;}
-function endIntro(){el('intro').classList.remove('open');save('vertij.intro',1);setPause(false);}
+function endIntro(){el('intro').classList.remove('open');save('vertij.intro',1);setPause(false);if(typeof ecAuto==='function')ecAuto();}
 el('bInNext').onclick=function(){if(inI<2)showIntro(inI+1);else endIntro();};
 el('bInSkip').onclick=endIntro;
 el('bIntro').onclick=function(){closeSheets();showIntro(0);};
@@ -990,8 +990,13 @@ function frame(now){
 try{var tb0=load('vertij.trail');if(tb0){var ts=atob(tb0);for(var q0=0;q0<3072&&q0*3+2<ts.length;q0++){var o0=(1024+q0)*4;GT[o0]=ts.charCodeAt(q0*3);GT[o0+1]=ts.charCodeAt(q0*3+1);GT[o0+3]=ts.charCodeAt(q0*3+2);}}}catch(e){}
 gemsReady=true;newCube();buildGems();campShow();
 resize();requestAnimationFrame(frame);
-(function(){var q=(location.search.match(/[?&]l=([a-z]+)/)||[])[1],c=q||load('vertij.lang');if(c&&c!=='ro'&&VLANGS.some(function(v){return v[0]===c;}))applyLang(c);})();
+/* ?ec=1 (butonul din prezentare): pornește direct Ecoul Stringurilor, după introducere și după încărcarea limbii */
+var wantEc=/[?&]ec=1/.test(location.search),ecRdy=false;
+function ecAuto(){if(wantEc&&ecRdy&&ec<0&&!el('intro').classList.contains('open')){wantEc=false;el('bEc').click();}}
+(function(){var q=(location.search.match(/[?&]l=([a-z]+)/)||[])[1],c=q||load('vertij.lang');if(c&&c!=='ro'&&VLANGS.some(function(v){return v[0]===c;}))applyLang(c,function(){ecRdy=true;ecAuto();});else ecRdy=true;})();
+setTimeout(function(){ecRdy=true;ecAuto();},4000);
 if(!load('vertij.intro')&&!/[?&]t=1/.test(location.search))showIntro(0);
+ecAuto();
 window.__t=function(o){if(o.z!==undefined)jumpTo(o.z);if(o.k!==undefined)ki=o.k;if(o.beads)beads=o.beads;
   if(o.photo!==undefined){photo=o.photo;paused=o.photo;yaw=o.yaw||0;}
   if(o.zone!==undefined){var s=slotOf(z),i=order.indexOf(o.zone);order[i]=order[s];order[s]=o.zone;}

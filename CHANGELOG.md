@@ -9,6 +9,7 @@ Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același
 - 79 de trasee, câte unul pentru fiecare dimensiune de la 0D la Singularitatea Finală (după centrulstring.com); stadiile 1D–52D poartă și capitolul corespunzător din romanul „Ecoul Stringurilor”.
 - Fiecare stadiu are traseul, lumea, nuanța, viteza și obiectivul lui; înaintea nivelului apare o fișă cu dimensiunea, rezumatul capitolului și obiectivul.
 - Stadiul la care ai ajuns se păstrează; la oprire revin traseul și lumile de dinainte.
+- Butonul din secțiunea „Ecoul Stringurilor” a paginii de prezentare pornește direct campania (`vertij.html?ec=1`), după introducere la prima vizită.
 - Dimensiunile, rezumatele și textele campaniei sunt traduse în 27 de limbi.
 
 ### Imagine și viteză
