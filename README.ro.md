@@ -14,7 +14,7 @@ VERTIJ este o cursă 3D prin fractali desenați cu raza, care merge în browser:
 
 ## Încearcă
 
-- Online: deschide pagina de prezentare și apasă **Pornește cursa**. → <https://chiuta.github.io/VERTIJ/>
+- Online: deschide pagina de prezentare și apasă **Pornește cursa**. → <https://vertij.chiuta.ro/>
 - Fără rețea: descarcă `vertij.html` și deschide-l într-un browser recent. Totul e în acel fișier.
 
 ## Ce conține

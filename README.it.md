@@ -14,7 +14,7 @@ VERTIJ è una corsa 3D attraverso frattali disegnati con il ray marching, che gi
 
 ## Provalo
 
-- Online: apri la pagina di presentazione e premi **Avvia la corsa**. → <https://chiuta.github.io/VERTIJ/>
+- Online: apri la pagina di presentazione e premi **Avvia la corsa**. → <https://vertij.chiuta.ro/>
 - Offline: scarica `vertij.html` e aprilo in un browser recente. È tutto in quel file.
 
 ## Che cosa contiene

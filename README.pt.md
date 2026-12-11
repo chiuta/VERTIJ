@@ -14,7 +14,7 @@ VERTIJ é uma corrida 3D por fractais desenhados com ray marching que funciona n
 
 ## Experimentar
 
-- Online: abre a página de apresentação e carrega em **Começar a corrida**. → <https://chiuta.github.io/VERTIJ/>
+- Online: abre a página de apresentação e carrega em **Começar a corrida**. → <https://vertij.chiuta.ro/>
 - Offline: descarrega `vertij.html` e abre-o num navegador recente. Está tudo nesse ficheiro.
 
 ## O que contém

@@ -14,7 +14,7 @@ A VERTIJ egy böngészőben futó 3D-s menet sugárléptetéssel rajzolt fraktá
 
 ## Kipróbálás
 
-- Online: nyisd meg a bemutatóoldalt, és nyomd meg az **Indulás** gombot. → <https://chiuta.github.io/VERTIJ/>
+- Online: nyisd meg a bemutatóoldalt, és nyomd meg az **Indulás** gombot. → <https://vertij.chiuta.ro/>
 - Hálózat nélkül: töltsd le a `vertij.html` fájlt, és nyisd meg egy friss böngészőben. Minden ebben az egy fájlban van.
 
 ## Mi van benne

@@ -14,7 +14,7 @@ VERTIJ ist eine 3D-Fahrt durch per Raymarching gezeichnete Fraktale, die im Brow
 
 ## Ausprobieren
 
-- Online: die Präsentationsseite öffnen und **Fahrt starten** drücken. → <https://chiuta.github.io/VERTIJ/>
+- Online: die Präsentationsseite öffnen und **Fahrt starten** drücken. → <https://vertij.chiuta.ro/>
 - Offline: `vertij.html` herunterladen und in einem aktuellen Browser öffnen. Alles steckt in dieser einen Datei.
 
 ## Was drin ist
