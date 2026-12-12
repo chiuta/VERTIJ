@@ -1,6 +1,6 @@
 # Sar si dikhlo
 
-Versia 1.0.0, 11 dekembri 2026.
+Versia 1.1.0, 12 dekembri 2026.
 
 ## So si dikhlo
 

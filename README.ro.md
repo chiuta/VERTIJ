@@ -4,7 +4,7 @@
 
 **Montagne-russe prin unsprezece lumi fractale, într-un singur fișier HTML.**
 
-Versiune: 1.0.0 · Ultima actualizare: 11 decembrie 2026 · Stadiu: experimental
+Versiune: 1.1.0 · Ultima actualizare: 12 decembrie 2026 · Stadiu: experimental
 
 ![VERTIJ](assets/apollonian.jpg)
 

@@ -1,6 +1,6 @@
 # VERTIJ: notă tehnică
 
-Versiune: 1.0.0 · Ultima actualizare: 11 decembrie 2026
+Versiune: 1.1.0 · Ultima actualizare: 12 decembrie 2026
 
 ## Fișiere
 
@@ -27,7 +27,7 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - Fiecare lume are propriul program de shader (`#define ZONE`), în trei variante de complexitate. Programul se compilează fără să blocheze pagina (`KHR_parallel_shader_compile`, unde există), iar cel al lumii următoare se pregătește la 3 secunde după intrarea într-o lume.
 - Pornirea: primele cadre se desenează la rezoluție mică; la prima vizită cursa începe pe varianta cea mai simplă și urcă o treaptă când cadrele sunt rapide; dacă în următoarele 120 de cadre unul trece de 48 ms, revine și nu mai încearcă. Reușita se ține minte în `vertij.tier0`.
 - Pe „auto”, imaginea are un buget de 650 000 de pixeli. Rezoluția se judecă o dată la 24 de cadre, pe media timpului de cadru: sub 24 ms urcă cu 6–12 %, peste 36 ms coboară cu 8 %, iar un cadru de peste 90 ms o taie pe loc cu 20 %. Nu coboară sub 0,3; dacă nici așa nu ajunge, se schimbă treapta de shader.
-- Cât timp cursa merge, pagina ține ecranul aprins cu `navigator.wakeLock` (Chrome 84+, Safari 16.4+, Firefox 126+); la pauză îl eliberează. Pe browsere mai vechi nu are ce face și ecranul se stinge după regula telefonului.
+- Cât timp cursa merge, pagina ține ecranul aprins cu `navigator.wakeLock` (Chrome 84+, Safari 16.4+, Firefox 126+); la pauză îl eliberează. Pe browsere fără această interfață redă în buclă un video de 2,5 KB, mut, pus în pagină ca `data:`; e metoda obișnuită pentru iOS vechi și nu a fost probată pe un aparat real.
 - Dacă un cadru durează peste 45 ms timp de 3 secunde, aplicația trece pe eco, apoi pe varianta simplă. Varianta simplă nu are camerele Hilbert și urmele turelor.
 - La pierderea contextului WebGL pagina se reîncarcă la rezoluție mică. Erorile de shader apar pe ecran, nu doar în consolă.
 - O textură de date de 1024×4 ține starea cristalelor, stelele constelației și urmele turelor.
@@ -46,6 +46,7 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - Fiecare stadiu își calculează traseul dintr-o sămânță fixă (numărul stadiului), deci e același pentru toată lumea: 0D și 1D sunt drepte, 2D cotește doar în plan, iar de la 3D în sus numărul de armonice crește. Cuvântul-cheie al stadiului alege lumea, nuanța și amplitudinea: mică pentru liniște, armonie și unitate, mare pentru paradox, furtună, fractură și umbră.
 - Ce se desenează depinde de stadiu (`uEc`): la 0D funcția de distanță întoarce doar cristalele, pe cer negru; la 1D șina e o singură linie luminoasă, iar vagonetul un punct; la 2D se adaugă un plan cu grilă; la 3D o rețea de muchii cu pasul 28 și cerul cu stele; de la 4D în sus, lumile obișnuite.
 - De la 5D, la fiecare 80 m e o poartă: un poligon regulat cu atâtea laturi câte dimensiuni are stadiul (cel mult 60), înscris în tunel.
+- În 25 de capitole cu un personaj numit, făptura ia parametrii din `EKC` (pe numărul capitolului) în loc de `EK`. Tot acolo e și o amenințare (`ETH`): un braț, desenat ca o capsulă de la făptură la banda dinspre ea, iar `entPass` judecă la trecere dacă vagonetul era pe banda aceea fără să sară.
 - Făptura capitolului e un IFS pliat (`ent` în shader), cu unghiuri, scară, formă de bază, nuanță și animație luate din tabelul `EK`, după cuvântul-cheie al stadiului. La 1D e o linie întreruptă, la 2D o secțiune plată, de la 3D un corp cu 2–5 iterații. Două făpturi sunt active deodată, la câte 160 m, alternativ pe stânga și pe dreapta; în lumile dense li se sapă o sală alungită de-a lungul șinei, iar făptura luminează suprafețele din jur cu culoarea ei. Nu intră în trecerea de sondare, deci nu ating vagonetul.
 - Obiectivul e unul dintre cele 11 ale campaniei de bază, cu ținta mărită pe treptele de sus; viteza crește de la 0,9× la 1,6×.
 - Stadiul curent se păstrează în `vertij.ec`. Traseul, lumile și reglajele de dinainte se țin deoparte și revin la oprire; traseul campaniei nu îl suprascrie pe cel salvat de utilizator.

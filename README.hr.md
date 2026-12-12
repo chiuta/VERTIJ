@@ -4,7 +4,7 @@
 
 **Tobogan kroz jedanaest fraktalnih svjetova, u jednoj HTML datoteci.**
 
-Verzija: 1.0.0 · Zadnje ažuriranje: 11. prosinca 2026. · Stanje: eksperimentalno
+Verzija: 1.1.0 · Zadnje ažuriranje: 12. prosinca 2026. · Stanje: eksperimentalno
 
 ![VERTIJ](assets/apollonian.jpg)
 

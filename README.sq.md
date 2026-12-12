@@ -4,7 +4,7 @@
 
 **Slitë ruse nëpër njëmbëdhjetë botë fraktale, në një skedar të vetëm HTML.**
 
-Versioni: 1.0.0 · Përditësimi i fundit: 11 dhjetor 2026 · Gjendja: eksperimentale
+Versioni: 1.1.0 · Përditësimi i fundit: 12 dhjetor 2026 · Gjendja: eksperimentale
 
 ![VERTIJ](assets/apollonian.jpg)
 

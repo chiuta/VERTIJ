@@ -1,6 +1,6 @@
 # Stav ověření
 
-Verze 1.0.0, 11. prosince 2026.
+Verze 1.1.0, 12. prosince 2026.
 
 ## Co bylo ověřeno
 

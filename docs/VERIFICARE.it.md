@@ -1,6 +1,6 @@
 # Stato della verifica
 
-Versione 1.0.0, 11 dicembre 2026.
+Versione 1.1.0, 12 dicembre 2026.
 
 ## Cosa è stato verificato
 

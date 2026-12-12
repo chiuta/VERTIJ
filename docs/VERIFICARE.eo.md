@@ -1,6 +1,6 @@
 # Stato de kontrolo
 
-Versio 1.0.0, la 11-a de decembro 2026.
+Versio 1.1.0, la 12-a de decembro 2026.
 
 ## Kio estis kontrolita
 

@@ -1,6 +1,6 @@
 # Tekşerüv aläti
 
-Sürüm 1.0.0, 2026 senesi decabr 11.
+Sürüm 1.1.0, 2026 senesi decabr 12.
 
 ## Neler tekşerildi
 

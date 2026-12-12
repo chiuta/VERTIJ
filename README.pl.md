@@ -4,7 +4,7 @@
 
 **Kolejka górska przez jedenaście fraktalnych światów, w jednym pliku HTML.**
 
-Wersja: 1.0.0 · Ostatnia aktualizacja: 11 grudnia 2026 · Stan: eksperymentalny
+Wersja: 1.1.0 · Ostatnia aktualizacja: 12 grudnia 2026 · Stan: eksperymentalny
 
 ![VERTIJ](assets/apollonian.jpg)
 

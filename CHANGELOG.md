@@ -1,24 +1,13 @@
 # Istoric versiuni · Changelog
 
-## 1.0.0 · 11.12.2026
+## 1.1.0 · 12.12.2026
 
-Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același număr de versiune.
+### Personaje și pericole
 
-### Campania Ecoul Stringurilor
-
-- 79 de trasee, câte unul pentru fiecare dimensiune de la 0D la Singularitatea Finală (după centrulstring.com); stadiile 1D–52D poartă și capitolul corespunzător din romanul „Ecoul Stringurilor”.
-- Fiecare stadiu are traseul, lumea, nuanța, viteza și obiectivul lui; înaintea nivelului apare o fișă cu dimensiunea, rezumatul capitolului și obiectivul.
-- Lumea se construiește pe trepte: la 0D se văd doar cristalele; la 1D apare șina, ca o linie șerpuită; la 2D grila; la 3D rețeaua de cuburi și vagonetul; de la 4D lumile fractale. Pe 0D–2D nu sunt capcane.
-- De la 1D, lângă șină stă făptura capitolului: un fractal pliat ales după tema capitolului (timp, spațiu, umbră, fractură, foc, tăcere, paradox, furtună și celelalte), desenat ca linie la 1D, ca figură plată la 2D și ca un corp tot mai detaliat de la 3D în sus. Făpturile amenințătoare sunt întunecate, cu margine luminoasă. Sunt doar de privit, nu lovesc vagonetul.
-- Stadiul la care ai ajuns se păstrează; la oprire revin traseul și lumile de dinainte.
-- Butonul din secțiunea „Ecoul Stringurilor” a paginii de prezentare pornește direct campania (`vertij.html?ec=1`), după introducere la prima vizită.
-- Dimensiunile, rezumatele și textele campaniei sunt traduse în 27 de limbi.
-
-### Imagine și viteză
-
-- Câte un program de shader pentru fiecare lume, compilat fără să blocheze pagina; cursa pornește pe o treaptă ușoară și urcă doar cât timp cadrele rămân rapide.
-- Buget de pixeli, încălzire la rezoluție mică, refacere după pierderea contextului WebGL, erori de shader afișate pe ecran. Aceste schimbări repară blocarea de pe calculatoarele de birou.
-- Citirea sondei de contact nu mai ține procesorul în loc un cadru întreg.
+- Personajele numite din roman au figura lor: Umbra, Vechii Creatori, Căzutul, Focul regenerării, Tăcerea, Fractura, Paradoxul Final, furtunile, Kael, Entropia Supremă, Ananke, Eon, Discordia, Enigma, Vortexia și celelalte, în 25 de capitole.
+- În aceste capitole făptura e un pericol adevărat: întinde un braț peste banda dinspre ea. Dacă treci pe acolo fără să sari, pierzi 100 de puncte și lanțul; dacă o ocolești, primești 30. În modul relaxat brațul lipsește.
+- Pilotul își trimite starea către navigator doar când se schimbă, cu un semn de viață la 15 secunde, ca să nu consume limita releului public.
+- Pe browserele fără Screen Wake Lock, ecranul e ținut aprins cu un video mic, mut, redat în buclă.
 
 ### Pe telefon
 
@@ -42,6 +31,26 @@ Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același
 ### Verificare pe mai multe browsere
 
 - Jocul liber și campania au fost pornite în Chromium 158, 110 și 102, Firefox 155 și 108, WebKit 26.6 și în emulări de iPhone 14 și Pixel 7, toate cu redare software; shaderele au trecut și printr-un compilator GLSL strict. Nu a ieșit nimic de reparat în desen.
+
+## 1.0.0 · 11.12.2026
+
+Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același număr de versiune.
+
+### Campania Ecoul Stringurilor
+
+- 79 de trasee, câte unul pentru fiecare dimensiune de la 0D la Singularitatea Finală (după centrulstring.com); stadiile 1D–52D poartă și capitolul corespunzător din romanul „Ecoul Stringurilor”.
+- Fiecare stadiu are traseul, lumea, nuanța, viteza și obiectivul lui; înaintea nivelului apare o fișă cu dimensiunea, rezumatul capitolului și obiectivul.
+- Lumea se construiește pe trepte: la 0D se văd doar cristalele; la 1D apare șina, ca o linie șerpuită; la 2D grila; la 3D rețeaua de cuburi și vagonetul; de la 4D lumile fractale. Pe 0D–2D nu sunt capcane.
+- De la 1D, lângă șină stă făptura capitolului: un fractal pliat ales după tema capitolului (timp, spațiu, umbră, fractură, foc, tăcere, paradox, furtună și celelalte), desenat ca linie la 1D, ca figură plată la 2D și ca un corp tot mai detaliat de la 3D în sus. Făpturile amenințătoare sunt întunecate, cu margine luminoasă. Sunt doar de privit, nu lovesc vagonetul.
+- Stadiul la care ai ajuns se păstrează; la oprire revin traseul și lumile de dinainte.
+- Butonul din secțiunea „Ecoul Stringurilor” a paginii de prezentare pornește direct campania (`vertij.html?ec=1`), după introducere la prima vizită.
+- Dimensiunile, rezumatele și textele campaniei sunt traduse în 27 de limbi.
+
+### Imagine și viteză
+
+- Câte un program de shader pentru fiecare lume, compilat fără să blocheze pagina; cursa pornește pe o treaptă ușoară și urcă doar cât timp cadrele rămân rapide.
+- Buget de pixeli, încălzire la rezoluție mică, refacere după pierderea contextului WebGL, erori de shader afișate pe ecran. Aceste schimbări repară blocarea de pe calculatoarele de birou.
+- Citirea sondei de contact nu mai ține procesorul în loc un cadru întreg.
 
 ### Joc
 

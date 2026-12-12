@@ -4,7 +4,7 @@
 
 **Montagne russe attraverso undici mondi frattali, in un solo file HTML.**
 
-Versione: 1.0.0 · Ultimo aggiornamento: 11 dicembre 2026 · Stato: sperimentale
+Versione: 1.1.0 · Ultimo aggiornamento: 12 dicembre 2026 · Stato: sperimentale
 
 ![VERTIJ](assets/apollonian.jpg)
 

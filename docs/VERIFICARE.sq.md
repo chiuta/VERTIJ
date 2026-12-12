@@ -1,6 +1,6 @@
 # Gjendja e verifikimit
 
-Versioni 1.0.0, 11 dhjetor 2026.
+Versioni 1.1.0, 12 dhjetor 2026.
 
 ## Çfarë u verifikua
 

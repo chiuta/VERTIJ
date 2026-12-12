@@ -4,7 +4,7 @@
 
 **Eine Achterbahn durch elf fraktale Welten, in einer einzigen HTML-Datei.**
 
-Version: 1.0.0 · Zuletzt aktualisiert: 11. Dezember 2026 · Stand: experimentell
+Version: 1.1.0 · Zuletzt aktualisiert: 12. Dezember 2026 · Stand: experimentell
 
 ![VERTIJ](assets/apollonian.jpg)
 

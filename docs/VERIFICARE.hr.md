@@ -1,6 +1,6 @@
 # Stanje provjere
 
-Verzija 1.0.0, 11. prosinca 2026.
+Verzija 1.1.0, 12. prosinca 2026.
 
 ## Što je provjereno
 

@@ -1,6 +1,6 @@
 # Verification status
 
-Version 1.0.0, 11 December 2026.
+Version 1.1.0, 12 December 2026.
 
 ## What was verified
 

@@ -4,7 +4,7 @@
 
 **A roller coaster through eleven fractal worlds, in a single HTML file.**
 
-Version: 1.0.0 · Last updated: 11 December 2026 · Status: experimental
+Version: 1.1.0 · Last updated: 12 December 2026 · Status: experimental
 
 ![VERTIJ](assets/apollonian.jpg)
 

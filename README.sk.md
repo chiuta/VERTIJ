@@ -4,7 +4,7 @@
 
 **Horská dráha jedenástimi fraktálovými svetmi v jedinom súbore HTML.**
 
-Verzia: 1.0.0 · Posledná aktualizácia: 11. decembra 2026 · Stav: experimentálny
+Verzia: 1.1.0 · Posledná aktualizácia: 12. decembra 2026 · Stav: experimentálny
 
 ![VERTIJ](assets/apollonian.jpg)
 

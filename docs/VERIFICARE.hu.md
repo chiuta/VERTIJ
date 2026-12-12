@@ -1,6 +1,6 @@
 # Ellenőrzési állapot
 
-1.0.0 verzió, 2026. december 11.
+1.1.0 verzió, 2026. december 12.
 
 ## Mit ellenőriztünk
 

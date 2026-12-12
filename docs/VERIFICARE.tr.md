@@ -1,6 +1,6 @@
 # Doğrulama durumu
 
-Sürüm 1.0.0, 11 Aralık 2026.
+Sürüm 1.1.0, 12 Aralık 2026.
 
 ## Neler doğrulandı
 

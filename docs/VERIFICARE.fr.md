@@ -1,6 +1,6 @@
 # État de la vérification
 
-Version 1.0.0, 11 décembre 2026.
+Version 1.1.0, 12 décembre 2026.
 
 ## Ce qui a été vérifié
 

@@ -1,6 +1,6 @@
 # Status verificationis
 
-Versio 1.0.0, die undecimo mensis Decembris anni 2026.
+Versio 1.1.0, die undecimo mensis Decembris anni 2026.
 
 ## Quae verificata sunt
 

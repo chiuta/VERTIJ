@@ -4,7 +4,7 @@
 
 **Fervojo tra dek unu fraktalaj mondoj, en unu sola HTML-dosiero.**
 
-Versio: 1.0.0 · Lasta ĝisdatigo: 11 decembro 2026 · Stato: eksperimenta
+Versio: 1.1.0 · Lasta ĝisdatigo: 12 decembro 2026 · Stato: eksperimenta
 
 ![VERTIJ](assets/apollonian.jpg)
 

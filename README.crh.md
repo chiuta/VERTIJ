@@ -4,7 +4,7 @@
 
 **On bir fraktal dünya arasında tezlik treni, bir HTML faylında.**
 
-Versiya: 1.0.0 · Soñki yañartuv: 11.12.2026 · Hal: tecribeviy
+Versiya: 1.1.0 · Soñki yañartuv: 11.12.2026 · Hal: tecribeviy
 
 ![VERTIJ](assets/apollonian.jpg)
 

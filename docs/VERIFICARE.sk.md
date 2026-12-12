@@ -1,6 +1,6 @@
 # Stav overenia
 
-Verzia 1.0.0, 11. decembra 2026.
+Verzia 1.1.0, 12. decembra 2026.
 
 ## Čo bolo overené
 

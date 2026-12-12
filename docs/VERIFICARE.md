@@ -1,6 +1,6 @@
 # Starea verificării
 
-Versiunea 1.0.0, 11 decembrie 2026.
+Versiunea 1.1.0, 12 decembrie 2026.
 
 ## Ce a fost verificat
 

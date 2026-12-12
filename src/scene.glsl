@@ -7,7 +7,7 @@ uniform vec3 uPal,uFog,uSky,uP,uCamP,uCartP,uCR,uCU,uCF,uLC,uLF,uLU,uGhP,uGhR,uG
 uniform float uK,uKRot,uFov,uPhoto,uStereo,uRelax,uBeat,uQ,uCus,uGhost,uBrake;
 uniform float uLZ,uCalm,uIt,uW,uDepth,uTrueW,uBar,uProbe,uDome,uShift,uTrail;
 uniform sampler2D uGT; uniform vec3 uG; uniform vec2 uFeat;
-uniform float uEc,uEcN; uniform vec4 uEcA,uEcB; uniform vec3 uEcC; uniform vec2 uEcD; uniform vec3 uEn[2];
+uniform float uEc,uEcN,uEcT; uniform vec3 uEt[2]; uniform vec4 uEcA,uEcB; uniform vec3 uEcC; uniform vec2 uEcD; uniform vec3 uEn[2];
 uniform float uBeads[8]; uniform float uHA[48]; uniform float uHil,uHN;
 #ifndef LITE
 uniform vec3 uHP[64];
@@ -138,7 +138,8 @@ float map(vec3 p){
   if(uProbe>.5){mat=0.;return d;}
   if(uEcB.w>.5){for(int ei=0;ei<2;ei++){vec3 eq=p-uEn[ei];float bl=length(eq)-5.1;
     if(!eLow)d=max(d,7.4-length(eq*vec3(1.,1.,.22)));
-    if(bl<.7){float e=ent(eq);if(e<d){d=e;dm=10.;}}else d=min(d,bl);}}
+    if(bl<.7){float e=ent(eq);if(e<d){d=e;dm=10.;}}else d=min(d,bl);
+    if(uEcT>.5){vec3 ba=uEt[ei]-uEn[ei];float th=clamp(dot(eq,ba)/dot(ba,ba),0.,1.);float td=length(eq-ba*th)-mix(.4,.13,th)-.05*sin(th*18.-uTime*5.);if(td<d){d=td;dm=10.;}}}}
   float r=l-1.75;float mm=1.;
   if(l<2.05){
     vec2 k;float along;bool rails=true;r=1e3;

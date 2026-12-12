@@ -4,7 +4,7 @@
 
 **On bir fraktal dünyadan geçen, tek bir HTML dosyasında hız treni.**
 
-Sürüm: 1.0.0 · Son güncelleme: 11 Aralık 2026 · Durum: deneysel
+Sürüm: 1.1.0 · Son güncelleme: 12 Aralık 2026 · Durum: deneysel
 
 ![VERTIJ](assets/apollonian.jpg)
 

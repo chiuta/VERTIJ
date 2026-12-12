@@ -4,7 +4,7 @@
 
 **Montagne-russe prin deš-u-jekh lumja fraktalenge, ande jekh fajlo HTML.**
 
-Versija: 1.0.0 · Palutni aktualizarin: 11 decembrie 2026 · Stadiu: experimentalo
+Versija: 1.1.0 · Palutni aktualizarin: 12 decembrie 2026 · Stadiu: experimentalo
 
 ![VERTIJ](assets/apollonian.jpg)
 

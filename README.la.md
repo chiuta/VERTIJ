@@ -4,7 +4,7 @@
 
 **Montes russici per undecim mundos fractales, in uno fasciculo HTML.**
 
-Versio: 1.0.0 · Ultima renovatio: 11 decembris 2026 · Status: experimentalis
+Versio: 1.1.0 · Ultima renovatio: 12 decembris 2026 · Status: experimentalis
 
 ![VERTIJ](assets/apollonian.jpg)
 

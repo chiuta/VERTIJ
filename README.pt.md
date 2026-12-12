@@ -4,7 +4,7 @@
 
 **Uma montanha-russa por onze mundos fractais, num único ficheiro HTML.**
 
-Versão: 1.0.0 · Última atualização: 11 de dezembro de 2026 · Estado: experimental
+Versão: 1.1.0 · Última atualização: 12 de dezembro de 2026 · Estado: experimental
 
 ![VERTIJ](assets/apollonian.jpg)
 

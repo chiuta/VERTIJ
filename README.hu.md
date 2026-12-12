@@ -4,7 +4,7 @@
 
 **Hullámvasút tizenegy fraktálvilágon át, egyetlen HTML-fájlban.**
 
-Verzió: 1.0.0 · Utolsó frissítés: 2026. december 11. · Állapot: kísérleti
+Verzió: 1.1.0 · Utolsó frissítés: 2026. december 12. · Állapot: kísérleti
 
 ![VERTIJ](assets/apollonian.jpg)
 

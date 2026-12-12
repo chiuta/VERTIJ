@@ -4,7 +4,7 @@
 
 **Des montagnes russes à travers onze mondes fractals, dans un seul fichier HTML.**
 
-Version : 1.0.0 · Dernière mise à jour : 11 décembre 2026 · État : expérimental
+Version : 1.1.0 · Dernière mise à jour : 12 décembre 2026 · État : expérimental
 
 ![VERTIJ](assets/apollonian.jpg)
 
