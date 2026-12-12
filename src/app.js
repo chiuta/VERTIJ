@@ -232,14 +232,18 @@ var EKC={3:[.6,.2,2.2,0,.8,.5,.74,1,1],7:[1,.6,2.5,1,1.1,.3,.02,1,1.2],8:[.6,.6,
   27:[0,0,2,2,.9,0,.55,0,.9],28:[.6,.3,1.8,1,1.1,3,.04,0,2.2],29:[.6,.5,2,1,1,2,.06,1,1.9],30:[1.3,1.1,2.1,3,.75,2,.88,1,1.4],33:[.75,.5,2.2,2,.8,3.2,.62,1,1.3],40:[.1,.1,2.1,0,.85,.4,.7,1,1],
   42:[.8,.2,2.2,1,1.05,.7,0,1,1.3],43:[0,0,2,0,1.1,0,.75,1,1],45:[.3,.3,2,3,.75,.4,.1,1,1.2],46:[0,0,1.6,0,.95,.2,.15,0,1.7],48:[1.1,.5,2.2,2,.8,2,.9,1,1.3],49:[.9,1.3,2,3,.7,1,.8,1,1.2],51:[.7,.3,2.1,2,.8,3,.58,1,1.3]};
 var ETH={};[3,7,8,11,12,13,14,15,16,18,19,24,27,28,29,30,33,40,42,43,45,46,48,49,51].forEach(function(c){ETH[c]=1;});
-function ecThreat(){return ec>=3&&ETH[ec]===1&&mode!==1;}
-var lastE=null,lastW=null;
+function ecThreat(){return ecFin<0&&ec>=3&&ETH[ec]===1&&mode!==1;}
+var lastE=null,lastW=null,ecFin=-1,ecFinT=0;
+function ecFinale(){if(ecFin>=0)return;ecFin=performance.now();note(523,.6,.25,'sine');clearTimeout(ecFinT);ecFinT=setTimeout(function(){if(ecFin<0||ec<0)return;var s=DIM.length-1,d=DIM[s],ti=ecTier(s);
+  el('ecT').textContent=ecX(d[0],d[3])+' · '+ecX(d[1],d[4]);el('ecD').textContent=ecX(ti[1],ti[2]);el('ecP').textContent=ecX(d[2],d[5]);el('ecO').textContent=ecX('Ai străbătut toate dimensiunile din Ecoul Stringurilor');ecNav(s);el('bEcGo').textContent='Continuă';setPause(true);openSheet('ecS');},9000);}
+function ecFinEnd(){if(ecFin<0)return;ecFin=-1;clearTimeout(ecFinT);if(ec>=0){ecRestore();camp=-1;lockMenu(false);campShow();}}
 function entWarn(k){if(!ecThreat()||demo)return;var side=k%2?1:-1;try{if(ac&&sound)tone('sawtooth',70,ac.currentTime,.55,.22,.02,320,side*.85);}catch(e){}if(audioMode)toast(side>0?'Făptură pe dreapta':'Făptură pe stânga');}
 function entPass(k){if(!ecThreat()||demo)return;var side=k%2?1:-1,hit=lean*side>.35&&!(glide||jumpH()>.6);logE('făptură',!hit);
   if(hit){chain=[];drawChain();note(90,.3,.4,'sawtooth');el('flash').style.opacity=.5;setTimeout(function(){el('flash').style.opacity=0;},180);setScore(score-100);toast('Te-a atins făptura capitolului: −100');}
   else setScore(score+30);}
 var enArr=new Float32Array(6),etArr=new Float32Array(6);
-function ecUni(U){gl.uniform1f(U.uEc,ec>=0?Math.min(ec,9):-1);gl.uniform1f(U.uEcN,ec>=5?Math.min(ec,60):0);gl.uniform1f(U.uEcS,ec>=5?3+Math.min(7,Math.floor(ec/8)):0);gl.uniform1f(U.uEcW,TAU*Math.min(ec,60)/160);
+function ecUni(U){if(ecFin>=0&&ec>=0){var ft2=(performance.now()-ecFin)/1000;gl.uniform1f(U.uEc,ft2<2?3:(ft2<4?2:(ft2<6?1:0)));gl.uniform1f(U.uEcN,0);gl.uniform1f(U.uEcS,0);gl.uniform1f(U.uEcT,0);gl.uniform4f(U.uEcB,0,0,0,0);return;}
+  gl.uniform1f(U.uEc,ec>=0?Math.min(ec,9):-1);gl.uniform1f(U.uEcN,ec>=5?Math.min(ec,60):0);gl.uniform1f(U.uEcS,ec>=5?3+Math.min(7,Math.floor(ec/8)):0);gl.uniform1f(U.uEcW,TAU*Math.min(ec,60)/160);
   if(ec<1){gl.uniform4f(U.uEcB,0,0,0,0);gl.uniform1f(U.uEcT,0);return;}
   var k=ecKey(ec),e=EKC[ec]||EK[k]||EK.echo,it=(k==='silence'||ec===43)?0:(ec===2?3:(ec===3?2:(ec===4?3:(ec<26?4:5)))),h=e[6]*TAU;
   gl.uniform4f(U.uEcA,e[0]+.07*(ec%7),e[1]+.05*(ec%5),e[2],it);gl.uniform4f(U.uEcB,e[3],e[4],e[5],Math.min(ec,3));
@@ -264,7 +268,10 @@ function ecRoute(s){var r=ecRng(s+7),k=ecKey(s),calmK=k==='silence'||k==='harmon
   else{ecCurve(eX,r,calmK?Math.min(nh,2):(wild?Math.max(nh,4):nh),amp,wild);ecCurve(eY,r,calmK?Math.min(nh,3):(wild?Math.max(nh,5):nh+1),amp,wild);}
   applyTrack(true);
   P=[Math.sin(s*1.7)*.8,Math.cos(s*2.3)*.8,Math.sin(s*.9+1)*.8].map(function(x){return Math.max(-1,Math.min(1,x));});syncP();}
-function ecShow(s){var d=DIM[s],ti=ecTier(s),c=chOf(s);
+/* cel mai înalt stadiu atins: până la el se poate alege orice stadiu din fișă */
+function ecMax(){var m=load('vertij.ecMax');return typeof m==='number'&&m>=0?Math.min(m,DIM.length-1):0;}
+function ecNav(s){var mx=ecMax(),pb=el('bEcPrev'),nb=el('bEcNext'),fin=ecFin>=0;pb.hidden=fin||s<=0;nb.hidden=fin||s>=mx;if(s>0)pb.setAttribute('aria-label','‹ '+DIM[s-1][0]);if(s<mx)nb.setAttribute('aria-label',DIM[s+1][0]+' ›');}
+function ecShow(s){var d=DIM[s],ti=ecTier(s),c=chOf(s);ecNav(s);el('bEcGo').textContent='Pornește nivelul';
   el('ecT').textContent=ecX(d[0],d[3])+' · '+ecX(d[1],d[4])+(c>=0?' · '+ecX(ECD[c][0],ECTE[c]):'');
   el('ecD').textContent=ecX(ti[1],ti[2]);
   el('ecP').textContent=ecX(d[2],d[5])+(c>=0?' — '+ecX(ECD[c][1],ECD[c][2]):'');
@@ -273,10 +280,10 @@ function ecSet(s){var sp=ecSpec(s),k=ecKey(s);if(ecSaved===null)ecSaved={x:Array
   ec=s;campSet(sp.tpl);campN=0;ecRoute(s);lastZone=-1;
   var zk=ZK[k];if(zk===ecZ)zk=(zk+1)%11;if(sp.tpl===8)zk=8;else if(s<4)zk=9;ecZ=zk;var sl=slotOf(z),j=order.indexOf(zk);if(j>=0&&j!==sl){order[j]=order[sl];order[sl]=zk;}
   palAdd=(ecHue(s)-.5)*.3;mult=sp.sp;mi=0;el('bSpeed').textContent='Viteză '+String(mult).replace('.',',')+'×';
-  save('vertij.ec',s);campShow();ecShow(s);}
+  save('vertij.ec',s);if(s>ecMax())save('vertij.ecMax',s);campShow();ecShow(s);}
 function ecRestore(){var sv=ecSaved;ecSaved=null;ec=-1;palAdd=0;lastZone=-1;if(sv){for(var i=0;i<EN;i++){eX[i]=sv.x[i];eY[i]=sv.y[i];}P=sv.P;syncP();order=sv.order;
     if(sv.cus){applyTrack(true);}else{cus=false;trackId=sv.tid||'orig';loadTrackRec();}drawRec();}}
-function ecStop(){campSet(-1);}
+function ecStop(){ecFin=-1;clearTimeout(ecFinT);campSet(-1);}
 function campShow(){var sv2=load('vertij.camp');if(camp>=0)el('sub').style.display='none';el('obj').textContent=camp<0?'':(ec>=0?ecX(DIM[ec][0],DIM[ec][3])+' · '+ecX(DIM[ec][1],DIM[ec][4])+' · '+ecObj(ec)+' · '+Math.min(campN,ecSpec(ec).n)+'/'+ecSpec(ec).n:'Capitolul '+(camp+1)+': '+CH[camp].t+' · '+CH[camp].o+' · '+Math.min(campN,CH[camp].n)+'/'+CH[camp].n);var se=load('vertij.ec');el('bEc').textContent=ec>=0?ecX('Ecoul Stringurilor: nivelul ')+(ec+1)+ecX(' (oprește)'):(typeof se==='number'&&se>0?ecX('Ecoul Stringurilor: continuă nivelul ')+(se+1):ecX('Ecoul Stringurilor: pornește'));
   el('bCamp').textContent=camp<0?(typeof sv2==='number'&&sv2>0?'Campanie: continuă capitolul '+(sv2+1):'Campanie: pornește'):'Campanie: capitolul '+(camp+1)+' (oprește)';}
 function want(id,cur,val){if(cur!==val)el(id).click();}
@@ -299,7 +306,7 @@ function direct(n,ok){
   if(n==='lanț'){dir.ch++;if(dir.ch>=4&&!theo){dir.ch=0;el('bTheo').click();toast('Regizorul: pornesc teoremele');}}}
 function logE(n,ok){var e=LG[n]||(LG[n]={n:0,ok:0,v:0});e.n++;if(ok)e.ok++;e.v+=v*mult;
   if(camp>=0){var c=ec>=0?{n:ecSpec(ec).n,ev:CH[camp].ev}:CH[camp];if(!campDone&&c.ev(n,ok)){campN++;campShow();
-      if(campN>=c.n&&ec>=0){campDone=true;if(ec+1<DIM.length){var ne=ec+1;setTimeout(function(){toast('Nivel trecut');},100);setTimeout(function(){if(ec>=0)ecSet(ne);},2600);}else{ecRestore();camp=-1;lockMenu(false);save('vertij.ec',-1);campShow();setTimeout(function(){toast(ecX('Ai străbătut toate dimensiunile din Ecoul Stringurilor'));},100);}}
+      if(campN>=c.n&&ec>=0){campDone=true;if(ec+1<DIM.length){var ne=ec+1;setTimeout(function(){toast('Nivel trecut');},100);setTimeout(function(){if(ec>=0)ecSet(ne);},2600);}else{save('vertij.ec',-1);save('vertij.ecMax',DIM.length-1);ecFinale();}}
       else if(campN>=c.n){campDone=true;if(camp+1<CH.length){var nx=camp+1;setTimeout(function(){toast('Capitol trecut');},100);setTimeout(function(){if(camp>=0)campSet(nx);},2600);}
         else{camp=-1;lockMenu(false);save('vertij.camp',-1);campShow();setTimeout(function(){toast('Campanie încheiată: de acum e joc liber');},100);}}}}
   else if(director&&!demo)direct(n,ok);}
@@ -824,7 +831,8 @@ el('bNavClose').onclick=function(){el('nav').classList.remove('open');hall=0;el(
 
 window.addEventListener('pointerdown',function(){lastInput=performance.now();},true);window.addEventListener('keydown',function(){lastInput=performance.now();},true);
 el('bEc').onclick=function(){closeSheets();if(ec>=0){ecStop();toast(ecX('Ecoul Stringurilor s-a oprit: joc liber'));}else{var s=load('vertij.ec');ecSet(typeof s==='number'&&s>0&&s<DIM.length?s:0);}};
-el('bEcGo').onclick=function(){closeSheets();setPause(false);};
+el('bEcGo').onclick=function(){closeSheets();ecFinEnd();setPause(false);};
+el('bEcPrev').onclick=function(){if(ec>0&&ecFin<0)ecSet(ec-1);};el('bEcNext').onclick=function(){if(ec>=0&&ec<ecMax()&&ecFin<0)ecSet(ec+1);};
 el('bCamp').onclick=function(){if(camp>=0){campSet(-1);toast('Campania s-a oprit: joc liber');}else{var s=load('vertij.camp');campSet(typeof s==='number'&&s>0&&s<CH.length?s:0);}closeSheets();};
 tog('bDirector',function(){return director;},function(x){director=x;},'Regizorul potrivește cursa după cum joci','Regizorul s-a oprit');
 el('bRew').onclick=function(){var s=hist[0];if(!s||s.z>z){toast('Nu pot derula peste linia de start');return;}
@@ -1140,7 +1148,7 @@ function ecAuto(){if(wantEc&&ecRdy&&ec<0&&!el('intro').classList.contains('open'
 setTimeout(function(){ecRdy=true;ecAuto();},4000);
 if(!load('vertij.intro')&&!/[?&]t=1/.test(location.search))showIntro(0);
 ecAuto();
-window.__t=function(o){if(o.ent!==undefined){lean=o.lean||0;var s0=score;entPass(o.ent);return [s0,score,el('toast').textContent];}if(o.hallGet)return {hall:hall,room:!!room,direct:!!(room&&room.direct&&room.direct()),st:el('hallSt').textContent,tally:tally(),orch:JSON.stringify(orchV),navBr:navBr,wAng:wAng,link:hallLink(2)};if(o.hallSet!==undefined){hall=o.hallSet-1;el('bHall').click();return;}if(o.z!==undefined)jumpTo(o.z);if(o.k!==undefined)ki=o.k;if(o.beads)beads=o.beads;
+window.__t=function(o){if(o.ecFin){ecFinale();return ecFin>=0;}if(o.ent!==undefined){lean=o.lean||0;var s0=score;entPass(o.ent);return [s0,score,el('toast').textContent];}if(o.hallGet)return {hall:hall,room:!!room,direct:!!(room&&room.direct&&room.direct()),st:el('hallSt').textContent,tally:tally(),orch:JSON.stringify(orchV),navBr:navBr,wAng:wAng,link:hallLink(2)};if(o.hallSet!==undefined){hall=o.hallSet-1;el('bHall').click();return;}if(o.z!==undefined)jumpTo(o.z);if(o.k!==undefined)ki=o.k;if(o.beads)beads=o.beads;
   if(o.photo!==undefined){photo=o.photo;paused=o.photo;yaw=o.yaw||0;}
   if(o.zone!==undefined){var s=slotOf(z),i=order.indexOf(o.zone);order[i]=order[s];order[s]=o.zone;}
   if(o.q!==undefined){qi=o.q;resize();}if(o.loop!==undefined){loopTh=o.loop;z=Math.floor(z/ZL)*ZL+1040;paused=true;}

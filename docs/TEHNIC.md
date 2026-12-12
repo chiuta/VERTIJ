@@ -50,6 +50,7 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - În 25 de capitole cu un personaj numit, făptura ia parametrii din `EKC` (pe numărul capitolului) în loc de `EK`. Tot acolo e și o amenințare (`ETH`): un braț, desenat ca o capsulă de la făptură la banda dinspre ea, iar `entPass` judecă la trecere dacă vagonetul era pe banda aceea fără să sară.
 - Făptura capitolului e un IFS pliat (`ent` în shader), cu unghiuri, scară, formă de bază, nuanță și animație luate din tabelul `EK`, după cuvântul-cheie al stadiului. La 1D e o linie întreruptă, la 2D o secțiune plată, de la 3D un corp cu 2–5 iterații. Două făpturi sunt active deodată, la câte 160 m, alternativ pe stânga și pe dreapta; în lumile dense li se sapă o sală alungită de-a lungul șinei, iar făptura luminează suprafețele din jur cu culoarea ei. Nu intră în trecerea de sondare, deci nu ating vagonetul.
 - Obiectivul e unul dintre cele 11 ale campaniei de bază, cu ținta mărită pe treptele de sus; viteza crește de la 0,9× la 1,6×.
+- Stadiul curent se păstrează în `vertij.ec`, iar cel mai înalt atins în `vertij.ecMax`; fișa nivelului lasă alegerea oricărui stadiu până la acesta. La trecerea ultimului stadiu, `ecFinale` coboară `uEc` prin 3, 2, 1, 0 timp de 9 secunde și deschide fișa de încheiere.
 - Stadiul curent se păstrează în `vertij.ec`. Traseul, lumile și reglajele de dinainte se țin deoparte și revin la oprire; traseul campaniei nu îl suprascrie pe cel salvat de utilizator.
 
 ## Sala în fișierul de sine stătător

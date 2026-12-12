@@ -110,7 +110,7 @@ float map(vec3 p){
   float s=uP.x+uBeat*.25;float d;
   if(eLow){d=1e3;trap=vec3(0.);
     if(uEc>2.5){vec3 v=14.-abs(mod(p+14.,28.)-14.);d=sqrt(max(dot(v,v)-pow(max(v.x,max(v.y,v.z)),2.),0.))-.04;dm=9.;}
-    else if(uEc>1.5){d=p.y+1.7;dm=8.;}}
+    else if(uEc>1.5){d=p.y-uCartP.y+1.6;dm=8.;}}
   else{
 #ifdef ZONE
   d=ZMAP(w,s);

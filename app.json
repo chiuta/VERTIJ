@@ -18,10 +18,12 @@
     "WebRTC"
   ],
   "storageKeys": [
-    "vertij.tier0"
+    "vertij.tier0",
+    "vertij.ec",
+    "vertij.ecMax"
   ],
-  "sizeBytes": 537981,
-  "sha256": "3fb9d2771a63d96564345e0298c1fb902bbec7da3b386092ef19c4db0e87e232",
+  "sizeBytes": 539642,
+  "sha256": "d3b68f93e635a002bc3639078d797c524799d59849ce22e3754a8459d9900e52",
   "csp": {
     "present": true,
     "directives": {
