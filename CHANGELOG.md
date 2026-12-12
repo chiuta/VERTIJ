@@ -7,6 +7,8 @@
 - Personajele numite din roman au figura lor: Umbra, Vechii Creatori, Căzutul, Focul regenerării, Tăcerea, Fractura, Paradoxul Final, furtunile, Kael, Entropia Supremă, Ananke, Eon, Discordia, Enigma, Vortexia și celelalte, în 25 de capitole.
 - În aceste capitole făptura e un pericol adevărat: întinde un braț peste banda dinspre ea. Dacă treci pe acolo fără să sari, pierzi 100 de puncte și lanțul; dacă o ocolești, primești 30. În modul relaxat brațul lipsește.
 - Pilotul își trimite starea către navigator doar când se schimbă, cu un semn de viață la 15 secunde, ca să nu consume limita releului public.
+- Fiecare poartă are în mijloc pecetea stadiului: o rozetă cu atâtea petale câte dimensiuni, cu adâncimea petalelor diferită de la un stadiu la altul.
+- La 0D–2D dispar de pe ecran și rândurile despre camera din cub, scara și sfatul de început; rămân numele dimensiunii, obiectivul, viteza și scorul.
 - De la 5D, pe lângă șină vibrează stringuri: între 3 și 10, după dimensiune, cu unda tot mai deasă. Pe treptele ușoare de shader lipsesc.
 - Înaintea unei făpturi amenințătoare se aude un ton din partea ei; în „Cursa pe auz” partea e și rostită.
 - Sala are un câmp opțional „STUN”, pentru legătura directă între rețele diferite. Gol, rămâne ca până acum, fără niciun server în plus.

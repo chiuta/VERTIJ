@@ -1060,7 +1060,7 @@ function frame(now){
   if(hil)fade*=Math.min(sstep(0,12,hil.s),1-sstep(hil.len-20,hil.len,hil.s));
   else if(!loopOn(slot)&&!calm&&lite===0&&!noLoop())fade*=zz<1040?1-sstep(1012,1040,zz):sstep(1040,1068,zz);
   var lastSlot=slot===NZ-1||exiting,fovE=(calm?Math.max(fov,1.5):fov)*(lastSlot?1+2.5*sstep(ZL-70,ZL,zz):1);
-  if(zi!==lastZone&&!hil){lastZone=zi;el('zone').textContent=ec>=0&&ec<4?ecX(DIM[ec][1],DIM[ec][4]):Zc.n;el('wBox').classList.toggle('on',zi===8);}
+  if(zi!==lastZone&&!hil){lastZone=zi;el('zone').textContent=ec>=0&&ec<4?ecX(DIM[ec][1],DIM[ec][4]):Zc.n;document.body.classList.toggle('eclow',ec>=0&&ec<3);el('wBox').classList.toggle('on',zi===8);}
   if(zi===8&&document.activeElement!==el('wSl'))el('wSl').value=wAng;
   var ng=(Math.floor((z-20)/40)+1+NG)%NG,rk=ng+'|'+coords.join()+'|'+mode+'|'+lap;
   rk+='|'+shiftNow()+'|'+hall;

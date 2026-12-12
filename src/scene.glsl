@@ -194,7 +194,8 @@ float map(vec3 p){
     bool sn=false;
 #endif
     if(gn||sn){float a2=roll(p.z),c2=cos(a2),s2=sin(a2);vec2 kk=vec2(c2*q.x+s2*q.y,-s2*q.x+c2*q.y);float ang=atan(kk.y,kk.x),rr=length(kk);
-      if(gn){float sg=6.2831853/uEcN;float aa=mod(ang+1.5708+sg*.5,sg)-sg*.5;float gd=length(vec2(cos(aa)*rr-2.12*cos(sg*.5),gz))-.035;if(gd<r){r=gd;mm=12.;}}
+      if(gn){float sg=6.2831853/uEcN;float aa=mod(ang+1.5708+sg*.5,sg)-sg*.5;float gd=length(vec2(cos(aa)*rr-2.12*cos(sg*.5),gz))-.035;if(gd<r){r=gd;mm=12.;}
+        float pk=uEcN*.5*ang,pin=.3+.5*fract(uEcW*9.7),prs=1.45*(pin+(1.-pin)*abs(cos(pk)));float pg=sqrt(1.+pow(1.45*(1.-pin)*uEcN*.5*sin(pk)/max(rr,.3),2.));float ps=length(vec2((rr-prs)/pg,gz))-.018;if(ps<r){r=ps;mm=12.;}}
       if(sn){float ss=6.2831853/uEcS;float ai=floor((ang+3.14159265)/ss);float al=ang+3.14159265-(ai+.5)*ss;
         float am=.09*sin(p.z*uEcW+ai*2.4)*sin(uTime*3.+ai*1.7);float sd=(length(vec2(rr*cos(al)-(1.98+am),rr*sin(al)))-.012)*.8;if(sd<r){r=sd;mm=13.;}}}
     if(!gn)r=min(r,gb);
