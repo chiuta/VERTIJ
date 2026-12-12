@@ -7,7 +7,7 @@ uniform vec3 uPal,uFog,uSky,uP,uCamP,uCartP,uCR,uCU,uCF,uLC,uLF,uLU,uGhP,uGhR,uG
 uniform float uK,uKRot,uFov,uPhoto,uStereo,uRelax,uBeat,uQ,uCus,uGhost,uBrake;
 uniform float uLZ,uCalm,uIt,uW,uDepth,uTrueW,uBar,uProbe,uDome,uShift,uTrail;
 uniform sampler2D uGT; uniform vec3 uG; uniform vec2 uFeat;
-uniform float uEc,uEcN,uEcT; uniform vec3 uEt[2]; uniform vec4 uEcA,uEcB; uniform vec3 uEcC; uniform vec2 uEcD; uniform vec3 uEn[2];
+uniform float uEc,uEcN,uEcT,uEcS,uEcW; uniform vec3 uEt[2]; uniform vec4 uEcA,uEcB; uniform vec3 uEcC; uniform vec2 uEcD; uniform vec3 uEn[2];
 uniform float uBeads[8]; uniform float uHA[48]; uniform float uHil,uHN;
 #ifndef LITE
 uniform vec3 uHP[64];
@@ -187,10 +187,21 @@ float map(vec3 p){
     if(uGhost>.5){vec3 g2=p-uGhP;if(dot(g2,g2)<4.){vec3 c3=vec3(dot(g2,uGhR),dot(g2,uGhU),dot(g2,uGhF));
       float gd2=length(max(abs(c3-vec3(0.,.1,.2))-vec3(.3,.2,.7),0.))-.07;if(gd2<r){r=gd2;mm=5.;}}}
   }
-  if(uEcN>4.5&&!lp){float gz=mod(p.z+40.,80.)-40.;float gb=max(abs(gz)-.06,l-2.3);
-    if(gb<.35){float a2=roll(p.z),c2=cos(a2),s2=sin(a2);vec2 kk=vec2(c2*q.x+s2*q.y,-s2*q.x+c2*q.y);float sg=6.2831853/uEcN;float aa=mod(atan(kk.y,kk.x)+1.5708+sg*.5,sg)-sg*.5;
-      float gd=length(vec2(cos(aa)*length(kk)-2.12*cos(sg*.5),gz))-.035;if(gd<r){r=gd;mm=12.;}}
-    else r=min(r,gb);}
+  if(uEcN>4.5&&!lp){float gz=mod(p.z+40.,80.)-40.;float gb=max(abs(gz)-.06,l-2.3);bool gn=gb<.35;
+#ifndef LITE
+    bool sn=uEcS>.5&&l>1.6&&l<2.3;
+#else
+    bool sn=false;
+#endif
+    if(gn||sn){float a2=roll(p.z),c2=cos(a2),s2=sin(a2);vec2 kk=vec2(c2*q.x+s2*q.y,-s2*q.x+c2*q.y);float ang=atan(kk.y,kk.x),rr=length(kk);
+      if(gn){float sg=6.2831853/uEcN;float aa=mod(ang+1.5708+sg*.5,sg)-sg*.5;float gd=length(vec2(cos(aa)*rr-2.12*cos(sg*.5),gz))-.035;if(gd<r){r=gd;mm=12.;}}
+      if(sn){float ss=6.2831853/uEcS;float ai=floor((ang+3.14159265)/ss);float al=ang+3.14159265-(ai+.5)*ss;
+        float am=.09*sin(p.z*uEcW+ai*2.4)*sin(uTime*3.+ai*1.7);float sd=(length(vec2(rr*cos(al)-(1.98+am),rr*sin(al)))-.012)*.8;if(sd<r){r=sd;mm=13.;}}}
+    if(!gn)r=min(r,gb);
+#ifndef LITE
+    if(uEcS>.5&&!sn)r=min(r,max(abs(l-1.98)-.12,.02));
+#endif
+  }
   if(r<d){mat=mm;return r;}
   mat=dm;return d;
 }
@@ -229,7 +240,8 @@ vec3 skyc(vec3 rd,bool full){
   return c+add;}
 void surf(float m,vec3 tr,float gcv,vec3 p,vec3 n,vec3 rd,out vec3 alb,out float glo,out float met,out vec3 emi){
   emi=vec3(0.);glo=.5;met=0.;
-  if(m>11.5){alb=vec3(0.);emi=mix(uEcC,vec3(1.),.35)*1.8;glo=0.;}
+  if(m>12.5){alb=vec3(0.);emi=mix(uEcC,vec3(1.),.2)*1.6;glo=0.;}
+  else if(m>11.5){alb=vec3(0.);emi=mix(uEcC,vec3(1.),.35)*1.8;glo=0.;}
   else if(m>10.5){alb=vec3(0.);emi=vec3(.41,.6,.9)*2.4;glo=0.;}
   else if(m>9.5){float rim=pow(1.-abs(dot(n,rd)),2.);alb=mix(uEcC*.55,vec3(.004),uEcD.x);emi=uEcC*uEcD.y*mix(.45+1.2*rim,.22+3.2*rim,uEcD.x);glo=.8;met=.4;}
   else if(m>8.5){alb=vec3(0.);emi=vec3(.3,.75,1.)*1.4/(1.+.0005*dot(p-uCamP,p-uCamP));glo=0.;}
