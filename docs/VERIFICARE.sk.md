@@ -11,6 +11,8 @@ Verzia 1.0.0, 11. decembra 2026.
 | Dialóg „Transparentnosť“ (verzia, sieť, uložené údaje) | otvorený v Chromiume, 360 px | otvorí sa, bez pretečenia |
 | Ponuka v 3 jazykoch (de, yi, hy), stlačené každé tlačidlo | Chromium so softvérovým WebGL | žiadne chyby, nezostal rumunský text |
 | Kampaň Ecoul Stringurilor: spustenie, karta úrovne, zastavenie a pokračovanie | Chromium so softvérovým WebGL (ro, en, de, sr, yi) | žiadne chyby, nezostal rumunský text |
+| Voľná hra a kampaň na viacerých jadrách prehliadačov | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Hlasovanie sály, orchester, pilot a navigátor v samostatnom súbore | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Stránka prezentácie vo všetkých 27 jazykoch pri 360 px | Chromium | bez pretečenia; jidiš sprava doľava |
 | Relatívne odkazy v 27 README a v príručkách | skript | všetky fungujú |
 | Režim offline (PWA) | druhá návšteva, bez siete | funguje |

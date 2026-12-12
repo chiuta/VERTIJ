@@ -55,8 +55,8 @@ Rekordet, gjurmët dhe cilësimet mbeten në pajisje, në ruajtjen e shfletuesit
 
 ## Kufizime
 
-- Versioni 1.0 është provuar vetëm në një shfletues me vizatim softuerik. Telefonat, zëri dhe mënyrat e Sallës nuk janë provuar ende.
-- Mënyrat e Sallës funksionojnë vetëm kur faqja ekzekutohet si artefakt Claude.
+- Verifikuar në Chromium, Firefox dhe WebKit, kudo me paraqitje softuerike. Telefonat e vërtetë, kartat grafike të vërteta dhe zëri nuk janë provuar ende.
+- Votimi i sallës, piloti me navigator dhe orkestra punojnë edhe në skedarin e pavarur: pajisjet lidhen me një kod salle dhe një rele të përputhshme me ntfy (si parazgjedhje ntfy.sh, që pranon më së shumti 250 mesazhe në ditë nga një adresë) dhe, në të njëjtin rrjet, mund të kalojnë në lidhje të drejtpërdrejtë.
 - Varianti më i thjeshtë i figurës nuk ka dhoma Hilbert dhe as gjurma xhirosh.
 - Përkthimet janë bërë me ndihmën e IA-së dhe nuk janë shqyrtuar nga folës amtarë.
 

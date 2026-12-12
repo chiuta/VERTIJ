@@ -81,8 +81,8 @@ E rekordurja, e urme taj e reglaji ačhen pe aparato, ando memoria e browserosko
 
 ## Limite
 
-- Versija 1.0 sas dikhli numa ande jekh browseri e redarea software. Pe telefonura, o glaso taj e modurja andar **Sala** na sas ǧi akana probime.
-- E modurja andar **Sala** kerel buti numa kana e pagina ǧal sar artefakto Claude.
+- Verifikime and-o Chromium, Firefox thaj WebKit, savorre softvèrone renderimaça. E ćaće telefonură, e ćaće grafikane kàrte thaj o sùneto inke na sas zumade.
+- O vòto e salaqo, o pilòto e navigatoreça thaj i orkèstra phiren vi and-o korkorro fajlo: e aparàtură phanden pen jekhe kodoça e salaqe thaj jekhe relèoça kompatibilo ntfy-ça (ntfy.sh sar standàrdo, so lel maj but 250 mesažură p-o dives katar jekh adrèsa), thaj p-i sajekh rècava śaj nakhen p-o direkto phandipen.
 - Pe variant simplo e dikhipnasko naj e kamere Hilbert taj e urme e turengi.
 - E traduceri si kerde e IA-ha taj na sas dikhle e vakerdenge andar e čhib.
 

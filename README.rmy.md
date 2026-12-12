@@ -40,9 +40,9 @@ Tactilo: ating bango ja čačo te paruves e linija, tradin e angušt te dikhes r
 
 ## Limite
 
-- Dikhlo numa ande jekh browseri e redarea software. Pe čačutne telefonura, o glaso taj e modurja e maj but aparatengo na sas ǧi akana probime.
+- Verifikime and-o Chromium, Firefox thaj WebKit, savorre softvèrone renderimaça. E ćaće telefonură, e ćaće grafikane kàrte thaj o sùneto inke na sas zumade.
 - O interfaci, e pagina e sikavipnaski taj o ghidi e xasnaristako si ande 27 čhiba. E traduceri si kerde e IA-ha taj na sas dikhle e vakerdenge andar e čhib; e 19 čhiba pala e pervo oxto si dikhle maj tikno.
-- O vot e salako, o pilot taj o navigator taj e orkestra kerel buti numa kana e pagina ǧal sar artefakto Claude; ando fajlo korkoro si phandle.
+- O vòto e salaqo, o pilòto e navigatoreça thaj i orkèstra phiren vi and-o korkorro fajlo: e aparàtură phanden pen jekhe kodoça e salaqe thaj jekhe relèoça kompatibilo ntfy-ça (ntfy.sh sar standàrdo, so lel maj but 250 mesažură p-o dives katar jekh adrèsa), thaj p-i sajekh rècava śaj nakhen p-o direkto phandipen.
 - O dikhipen phirel lestes taj pulsin. Kon si senzibilo ko luminje so pharuven pes ja ko ameteala e mišcarimasko, te xasnarel o mod „Bi ameteala” ja te na lel e aplikacija.
 
 ## Dokumentacija

@@ -40,9 +40,9 @@ Tactu: tange sinistram vel dextram, ut semitam mutes; trahe, ut circumspicias. T
 
 ## Fines noti
 
-- Tantum in navigatro cum redditione software probatum est. In veris telephonis, sonus et modi cum pluribus instrumentis nondum probati sunt.
+- Probatum in Chromium, Firefox et WebKit, ubique imaginibus per programma redditis. Vera telephona, verae chartae graphicae et sonus nondum temptata sunt.
 - Interfacies, pagina praesentationis et ductus usoris in 27 linguis exstant. Translationes ope intellegentiae artificialis factae sunt et a nativis loquentibus recognitae non sunt; 19 linguae post primas octo minime inspectae sunt.
-- Suffragium auditorii, gubernator et navigator, et orchestra tantum valent cum pagina ut artefactum Claude currit; in fasciculo solitario non agunt.
+- Suffragium aulae, gubernator cum navigatore et orchestra etiam in plica per se stante operantur: instrumenta codice aulae et statione media cum ntfy congruenti coniunguntur (ex praescripto ntfy.sh, quae ab una inscriptione summum 250 nuntios in diem accipit), et in eodem reti ad nexum rectum transire possunt.
 - Imago celeriter movetur et pulsat. Qui lucibus intermittentibus vel nausea motus sensibiles sunt, modo “Sine vertigine” utantur vel applicationem vitent.
 
 ## Documenta

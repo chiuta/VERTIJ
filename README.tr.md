@@ -40,9 +40,9 @@ Dokunmatik: şeridi değiştirmek için sola veya sağa dokun, etrafa bakmak iç
 
 ## Bilinen sınırlar
 
-- Yalnızca yazılımla çizim yapan bir tarayıcıda denendi. Gerçek telefonlarda, seste ve çok cihazlı modlarda henüz denenmedi.
+- Chromium, Firefox ve WebKit’te, hepsinde yazılımsal görüntülemeyle denetlendi. Gerçek telefonlar, gerçek ekran kartları ve ses henüz denenmedi.
 - Arayüz, tanıtım sayfası ve kullanıcı kılavuzu 27 dilde var. Çeviriler yapay zekâ yardımıyla yapıldı ve anadili konuşurlar tarafından gözden geçirilmedi; özgün sekiz dilin ötesindeki 19 dil en az denetlenenlerdir.
-- Salon oylaması, pilot ve navigatör ile orkestra yalnızca sayfa bir Claude artefaktı olarak çalıştığında işler; tek başına dosyada kapalı kalır.
+- Salon oylaması, pilot ile navigatör ve orkestra bağımsız dosyada da çalışır: cihazlar bir salon kodu ve ntfy uyumlu bir röle ile bağlanır (varsayılan ntfy.sh; bir adresten günde en fazla 250 mesaj kabul eder), aynı ağda ise doğrudan bağlantıya geçebilirler.
 - Görüntü hızlı hareket eder ve titreşir. Yanıp sönen ışıklara veya hareket hastalığına duyarlı kişiler “Baş dönmesi yok” modunu kullanmalı ya da uygulamadan uzak durmalı.
 
 ## Belgeler

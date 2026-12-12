@@ -5,7 +5,9 @@
   "version": "1.0.0",
   "updated": "2026-12-11",
   "description": "Montagne-russe 3D prin unsprezece lumi fractale, cu campania Ecoul Stringurilor în 79 de trasee.",
-  "egress": [],
+  "egress": [
+    "ntfy.sh"
+  ],
   "permissions": [
     "speechSynthesis",
     "clipboard",
@@ -16,8 +18,8 @@
   "storageKeys": [
     "vertij.tier0"
   ],
-  "sizeBytes": 512541,
-  "sha256": "e62544905683a3deccc4ad7f17d70c6e77d255f20fc2c1c705edb96688c2c47d",
+  "sizeBytes": 527819,
+  "sha256": "9b228fb0a6d47ecbe5671b374f0a7a8938e1550fc375f4915b11fd315ee93581",
   "csp": {
     "present": true,
     "directives": {
@@ -26,7 +28,7 @@
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "'self' data: blob:",
-      "connect-src": "'self'",
+      "connect-src": "'self' https:",
       "worker-src": "'self' blob:",
       "base-uri": "'none'",
       "form-action": "'none'",
@@ -34,7 +36,7 @@
       "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
-    "connect": "'self'"
+    "connect": "'self' https:"
   },
   "features": {
     "export": true,

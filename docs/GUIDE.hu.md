@@ -55,8 +55,8 @@ A rekordok, a nyomok és a beállítások az eszközön maradnak, a böngésző 
 
 ## Korlátok
 
-- Az 1.0-s verziót csak szoftveres megjelenítésű böngészőben ellenőrizték. A telefonokat, a hangot és a Terem módokat még nem próbálták ki.
-- A Terem módok csak akkor működnek, ha az oldal Claude-artifactként fut.
+- Ellenőrizve Chromiumban, Firefoxban és WebKitben, mindenhol szoftveres megjelenítéssel. Valódi telefonokon, valódi grafikus kártyákon és hanggal még nem volt kipróbálva.
+- A teremszavazás, a pilóta navigátorral és a zenekar az önálló fájlban is működik: az eszközök teremkóddal és egy ntfy-kompatibilis relével kapcsolódnak (alapértelmezés: ntfy.sh, amely egy címről naponta legfeljebb 250 üzenetet fogad), azonos hálózaton pedig közvetlen kapcsolatra válthatnak.
 - A legegyszerűbb képváltozatban nincsenek Hilbert-kamrák és környomok.
 - A fordítások MI-támogatással készültek, anyanyelvi beszélők nem ellenőrizték őket.
 

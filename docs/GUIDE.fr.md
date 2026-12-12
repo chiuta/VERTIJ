@@ -81,8 +81,8 @@ Les records, les traces et les réglages restent sur l’appareil, dans la mémo
 
 ## Limites
 
-- La version 1.0 n’a été vérifiée que dans un navigateur avec rendu logiciel. Sur téléphone, le son et les modes de **Salle** n’ont pas encore été testés.
-- Les modes de **Salle** ne fonctionnent que lorsque la page s’exécute comme artefact Claude.
+- Vérifié dans Chromium, Firefox et WebKit, tous en rendu logiciel. Les vrais téléphones, les vraies cartes graphiques et le son n’ont pas encore été essayés.
+- Le vote de la salle, le pilote avec navigateur et l’orchestre fonctionnent aussi dans le fichier autonome : les appareils se relient par un code de salle et un relais compatible ntfy (ntfy.sh par défaut, qui accepte au plus 250 messages par jour depuis une adresse) et, sur le même réseau, peuvent passer à une liaison directe.
 - La variante d’image la plus simple n’a ni pièces de Hilbert ni traces des tours.
 - Les traductions ont été réalisées avec l’aide de l’IA et n’ont pas été relues par des locuteurs natifs.
 

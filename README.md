@@ -40,9 +40,9 @@ Touch: tap left or right to change lane, drag to look around. Keyboard: ← → 
 
 ## Known limits
 
-- Checked only in a browser with software rendering. Real phones, sound and multi-device modes have not been tried yet.
+- Checked in Chromium, Firefox and WebKit, all with software rendering. Real phones, real graphics cards and sound have not been tried yet.
 - The interface, the presentation page and the user guide exist in 27 languages. The translations are AI-assisted and have not been reviewed by native speakers; the 19 languages beyond the original eight have had the least checking.
-- The hall vote, pilot and navigator, and the orchestra work only when the page runs as a Claude artifact; in the standalone file they stay off.
+- The hall vote, pilot and navigator, and the orchestra also work in the standalone file: devices link through a hall code and an ntfy-compatible relay (ntfy.sh by default, which accepts at most 250 messages a day from one address), and on the same network they can switch to a direct link.
 - The picture moves fast and pulses. People sensitive to flashing lights or motion sickness should use “No dizziness” mode or avoid the app.
 
 ## Documentation

@@ -40,9 +40,9 @@ Dotyk: dotknij lewej lub prawej strony, żeby zmienić pas, przeciągnij, żeby 
 
 ## Znane ograniczenia
 
-- Sprawdzono tylko w przeglądarce z renderowaniem programowym. Prawdziwe telefony, dźwięk i tryby na wielu urządzeniach nie były jeszcze wypróbowane.
+- Sprawdzono w Chromium, Firefoksie i WebKicie, wszędzie z renderowaniem programowym. Prawdziwe telefony, prawdziwe karty graficzne i dźwięk nie zostały jeszcze wypróbowane.
 - Interfejs, strona prezentacji i przewodnik użytkownika istnieją w 27 językach. Tłumaczenia powstały z pomocą SI i nie były sprawdzane przez rodzimych użytkowników języka; 19 języków poza pierwotnymi ośmioma było sprawdzanych najmniej.
-- Głosowanie sali, pilot i nawigator oraz orkiestra działają tylko wtedy, gdy strona działa jako artefakt Claude; w samodzielnym pliku pozostają wyłączone.
+- Głosowanie sali, pilot z nawigatorem i orkiestra działają także w samodzielnym pliku: urządzenia łączą się kodem sali i przekaźnikiem zgodnym z ntfy (domyślnie ntfy.sh, który przyjmuje najwyżej 250 wiadomości dziennie z jednego adresu), a w tej samej sieci mogą przejść na połączenie bezpośrednie.
 - Obraz porusza się szybko i pulsuje. Osoby wrażliwe na migoczące światło lub cierpiące na chorobę lokomocyjną powinny użyć trybu „Bez zawrotów głowy” albo nie korzystać z aplikacji.
 
 ## Dokumentacja

@@ -48,13 +48,24 @@ Construire: `python3 src/build.py`. Nu există dependențe și nici pas de împa
 - Obiectivul e unul dintre cele 11 ale campaniei de bază, cu ținta mărită pe treptele de sus; viteza crește de la 0,9× la 1,6×.
 - Stadiul curent se păstrează în `vertij.ec`. Traseul, lumile și reglajele de dinainte se țin deoparte și revin la oprire; traseul campaniei nu îl suprascrie pe cel salvat de utilizator.
 
+## Sala în fișierul de sine stătător
+
+- În artefactul Claude, sala folosește camera oferită de platformă. În afara lui, `mkRoom` oferă aceeași interfață (`on`, `emit`), deci restul codului nu știe diferența.
+- Dispozitivele se găsesc printr-un releu compatibil ntfy: publică prin `POST <releu>/vertij-<COD>` și ascultă prin `EventSource` pe `.../sse`. Releul implicit e ntfy.sh; câmpul „Releu” primește orice server ntfy propriu, cu https. Mesajele pleacă cu `X-Cache: no`, ca releul să nu le păstreze.
+- ntfy.sh primește cel mult 250 de mesaje pe zi de la o adresă. De aceea mesajele de același fel care încă așteaptă se înlocuiesc între ele, se trimite cel mult unul la 400 ms, iar pilotul își anunță starea la 5 secunde prin releu (la o secundă pe legătura directă). La răspunsul 429 se mai încearcă o dată, apoi apare mesajul despre limită.
+- Legătura directă: spectatorul sau navigatorul trimite prin releu o ofertă WebRTC, gazda sau pilotul răspunde, iar după aceea mesajele merg pe un canal de date. Nu se folosește niciun server STUN, deci legătura directă se face doar între dispozitive care se văd în aceeași rețea; altfel totul rămâne pe releu.
+- Filele aceluiași browser se aud și prin `BroadcastChannel`. Fiecare mesaj are un identificator, ca dublurile să fie ignorate.
+- Legătura de intrare e `vertij.html?sala=COD&rol=2` (spectator) sau `rol=4` (navigator), cu `releu=` dacă nu e cel implicit. Codul QR e generat în pagină (mod octet, nivel L, versiunile 1–5).
+- Oricine știe codul sălii poate intra și poate trimite voturi. Codul nu e o parolă.
+
 ## Sunetul
 
 Web Audio, fără fișiere: pad, bas, arpegiu și tobe în sol minor la 85 BPM, pe progresia Gm–Eb–Bb–F. Un fișier audio al utilizatorului poate înlocui muzica; un analizor îi extrage pulsul. Vocea folosește `speechSynthesis`.
 
 ## Date și confidențialitate
 
-- Nicio cerere către vreun server, nici măcar pentru fonturi: politica de securitate a paginii (CSP) permite doar fișierele din același loc. Pachetele de limbă se încarcă din `lang/`.
+- Jocul nu face nicio cerere către vreun server, nici măcar pentru fonturi. Pachetele de limbă se încarcă din `lang/`.
+- Singura legătură spre exterior e modul **Sală**, și numai după ce îl pornești: politica de securitate (CSP) are de aceea `connect-src 'self' https:`. Scripturile rămân blocate pe hash.
 - Recordurile, urmele, fantomele și reglajele stau în `localStorage`, pe aparat.
 - Codurile de lume și de salvare sunt JSON în base64, pe care utilizatorul le copiază singur.
 - Fotografia și fișierul audio alese de utilizator sunt citite local și nu pleacă nicăieri.

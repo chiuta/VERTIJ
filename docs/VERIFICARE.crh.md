@@ -11,6 +11,8 @@ Sürüm 1.0.0, 2026 senesi decabr 11.
 | "Şeffaflıq" diyalog penceresi (sürüm, ağ, saqlanğan malümat) | Chromium'da açıldı, 360 px | açıla, taşma yoq |
 | 3 tilde menü (de, yi, hy), er bir tüymege basıldı | yazılım WebGL ile Chromium | hata yoq, romen metini qalmadı |
 | Ecoul Stringurilor kampaniyası: başlatuv, seviye kartı, toqtatuv ve devam ettirüv | yazılım WebGL ile Chromium (ro, en, de, sr, yi) | hata yoq, romen metini qalmadı |
+| Bir qaç brauzer motorında serbest oyun ve kampaniya | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Mustaqil faylda salon rey berüvi, orkestr, pilot ve navigator | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | 27 tilniñ episinde taqdimat sayfası, 360 px | Chromium | taşma yoq; yidiş sağdan solğa |
 | 27 README'deki ve rehberlerdeki nisbiy bağlantılar | skript | episi açıla |
 | Oflayn rejim (PWA) | ekinci ziyaret, ağ yoq | çalışa |

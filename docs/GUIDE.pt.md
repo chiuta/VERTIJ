@@ -81,8 +81,8 @@ Os recordes, os rastos e os ajustes ficam no dispositivo, na memória do navegad
 
 ## Limites
 
-- A versão 1.0 só foi verificada num navegador com renderização por software. Em telemóveis, o som e os modos da **Sala** ainda não foram testados.
-- Os modos da **Sala** só funcionam quando a página corre como artefacto do Claude.
+- Verificado em Chromium, Firefox e WebKit, todos com renderização por software. Telemóveis reais, placas gráficas reais e som ainda não foram experimentados.
+- O voto da sala, o piloto com navegador e a orquestra funcionam também no ficheiro autónomo: os dispositivos ligam-se por um código de sala e um relé compatível com ntfy (ntfy.sh por predefinição, que aceita no máximo 250 mensagens por dia de um endereço) e, na mesma rede, podem passar para uma ligação direta.
 - A variante de imagem mais simples não tem salas Hilbert nem rastos das voltas.
 - As traduções foram feitas com ajuda de IA e não foram revistas por falantes nativos.
 

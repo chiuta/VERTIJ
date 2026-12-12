@@ -55,8 +55,8 @@ Rekordy, stopy a nastavenia zostávajú v zariadení, v úložisku prehliadača.
 
 ## Obmedzenia
 
-- Verzia 1.0 bola overená len v prehliadači so softvérovým vykresľovaním. Telefóny, zvuk a režimy Sály zatiaľ vyskúšané neboli.
-- Režimy Sály fungujú len vtedy, keď stránka beží ako artefakt Claude.
+- Overené v prehliadačoch Chromium, Firefox a WebKit, všade so softvérovým vykresľovaním. Skutočné telefóny, skutočné grafické karty a zvuk ešte neboli vyskúšané.
+- Hlasovanie sály, pilot s navigátorom a orchester fungujú aj v samostatnom súbore: zariadenia sa spájajú kódom sály a relé kompatibilným s ntfy (predvolene ntfy.sh, ktoré prijme najviac 250 správ denne z jednej adresy) a v tej istej sieti môžu prejsť na priame spojenie.
 - Najjednoduchší variant obrazu nemá Hilbertove miestnosti ani stopy kôl.
 - Preklady vznikli s pomocou umelej inteligencie a neskontrolovali ich rodení hovoriaci.
 

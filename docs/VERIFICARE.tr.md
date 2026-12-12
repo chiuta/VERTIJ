@@ -11,6 +11,8 @@ Sürüm 1.0.0, 11 Aralık 2026.
 | "Şeffaflık" iletişim kutusu (sürüm, ağ, saklanan veriler) | Chromium'da açıldı, 360 px | açılıyor, taşma yok |
 | 3 dilde menü (de, yi, hy), her düğmeye basıldı | yazılım WebGL'li Chromium | hata yok, Romence metin kalmadı |
 | Ecoul Stringurilor kampanyası: başlatma, seviye kartı, durdurma ve sürdürme | yazılım WebGL'li Chromium (ro, en, de, sr, yi) | hata yok, Romence metin kalmadı |
+| Birkaç tarayıcı motorunda serbest oyun ve kampanya | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Bağımsız dosyada salon oylaması, orkestra, pilot ve navigatör | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | 27 dilin hepsinde sunum sayfası, 360 px | Chromium | taşma yok; Yidişçe sağdan sola |
 | 27 README'deki ve kılavuzlardaki göreli bağlantılar | betik | hepsi çözümleniyor |
 | Çevrimdışı mod (PWA) | ikinci ziyaret, ağ yok | çalışıyor |

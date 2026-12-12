@@ -55,8 +55,8 @@ Rekordlar, izler ve ayarlar cihazda, brauzer saqlavında qala. Programma er yerg
 
 ## Çeklemeler
 
-- 1.0 versiyası yalñız yazılım ile çizgen brauzerde sınaldı. Telefonlarda, sesde ve Zal rejimlerinde aman sınalmadı.
-- Zal rejimleri yalñız sahife Claude artefakt olaraq çalışqanda işley.
+- Chromium, Firefox ve WebKit-te, episinde programma renderinginen teşkerildi. Kerçek telefonlar, kerçek grafik kartaları ve ses daa sınalmadı.
+- Salon rey berüvi, pilot ile navigator ve orkestr mustaqil faylda da çalışa: cihazlar salon kodu ve ntfy ile uyğun rele vastasınen bağlana (ögden belgilengen ntfy.sh; bir adresten künde eñ çoq 250 mesaj qabul ete), bir ağda ise doğrudan bağlantığa keçe bileler.
 - Eñ oñay resim şeklinde Hilbert odaları ve tur izleri yoq.
 - Tercimeler yapay zeka yardımı ile yapılğan ve ana tilinde sözleşkenler tarafından tekşerilmegen.
 

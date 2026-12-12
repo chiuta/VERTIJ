@@ -40,9 +40,9 @@ Tuŝekrano: tuŝu maldekstre aŭ dekstre por ŝanĝi strion, tiru por rigardi ĉ
 
 ## Konataj limoj
 
-- Kontrolita nur en retumilo kun programara bildigo. Veraj telefonoj, la sono kaj la reĝimoj kun pluraj aparatoj ankoraŭ ne estis provitaj.
+- Kontrolita en Chromium, Firefox kaj WebKit, ĉie kun programara bildigo. Veraj telefonoj, veraj grafikaj kartoj kaj sono ankoraŭ ne estis provitaj.
 - La interfaco, la prezenta paĝo kaj la gvidilo ekzistas en 27 lingvoj. La tradukoj estas faritaj helpe de AI kaj ne estis reviziitaj de denaskaj parolantoj; la 19 lingvoj preter la originalaj ok estis plej malmulte kontrolitaj.
-- La voĉdono de la salono, piloto kaj navigisto, kaj la orkestro funkcias nur kiam la paĝo rulas kiel Claude-artefakto; en la memstara dosiero ili restas malŝaltitaj.
+- La salona voĉdono, la piloto kun navigisto kaj la orkestro funkcias ankaŭ en la memstara dosiero: la aparatoj ligiĝas per salonkodo kaj relajso kongrua kun ntfy (defaŭlte ntfy.sh, kiu akceptas maksimume 250 mesaĝojn tage de unu adreso), kaj en la sama reto ili povas ŝanĝi al rekta ligo.
 - La bildo moviĝas rapide kaj pulsas. Homoj sentemaj pri palpebrumantaj lumoj aŭ movmalsano uzu la reĝimon „Sen kapturno” aŭ evitu la aplikaĵon.
 
 ## Dokumentaro

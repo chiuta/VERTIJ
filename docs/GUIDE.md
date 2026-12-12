@@ -55,8 +55,8 @@ Records, trails and settings stay on the device, in browser storage. The app sen
 
 ## Limits
 
-- Version 1.0 has only been checked in a browser with software rendering. Phones, sound and the Hall modes have not been tried yet.
-- The Hall modes only work when the page runs as a Claude artifact.
+- Checked in Chromium, Firefox and WebKit, all with software rendering. Real phones, real graphics cards and sound have not been tried yet.
+- The hall vote, pilot and navigator, and the orchestra also work in the standalone file: devices link through a hall code and an ntfy-compatible relay (ntfy.sh by default, which accepts at most 250 messages a day from one address), and on the same network they can switch to a direct link.
 - The simplest picture variant has no Hilbert chambers and no lap trails.
 - The translations are AI-assisted and have not been reviewed by native speakers.
 

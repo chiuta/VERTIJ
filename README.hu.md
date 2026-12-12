@@ -40,9 +40,9 @@ A VERTIJ egy böngészőben futó 3D-s menet sugárléptetéssel rajzolt fraktá
 
 ## Ismert korlátok
 
-- Csak szoftveres megjelenítésű böngészőben ellenőriztük. Valódi telefonon, hanggal és a több eszközös módokban még nem próbáltuk ki.
+- Ellenőrizve Chromiumban, Firefoxban és WebKitben, mindenhol szoftveres megjelenítéssel. Valódi telefonokon, valódi grafikus kártyákon és hanggal még nem volt kipróbálva.
 - A felület románul és angolul érhető el (8-ból 2). A hosszú súgószövegek csak románul.
-- A termi szavazás, a pilóta és navigátor, valamint a zenekar csak akkor működik, ha az oldal Claude-artefaktumként fut; az önálló fájlban kikapcsolva maradnak.
+- A teremszavazás, a pilóta navigátorral és a zenekar az önálló fájlban is működik: az eszközök teremkóddal és egy ntfy-kompatibilis relével kapcsolódnak (alapértelmezés: ntfy.sh, amely egy címről naponta legfeljebb 250 üzenetet fogad), azonos hálózaton pedig közvetlen kapcsolatra válthatnak.
 - A kép gyorsan mozog és lüktet. Aki érzékeny a villogó fényre vagy a mozgásbetegségre, használja a „Szédülés nélkül” módot, vagy kerülje az alkalmazást.
 
 ## Dokumentáció

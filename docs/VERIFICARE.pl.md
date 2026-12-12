@@ -11,6 +11,8 @@ Wersja 1.0.0, 11 grudnia 2026.
 | Okno „Przejrzystość" (wersja, sieć, zapisane dane) | otwarte w Chromium, 360 px | otwiera się, bez przepełnienia |
 | Menu w 3 językach (de, yi, hy), naciśnięto każdy przycisk | Chromium z programowym WebGL | bez błędów, nie został żaden rumuński tekst |
 | Kampania Ecoul Stringurilor: start, karta poziomu, zatrzymanie i wznowienie | Chromium z programowym WebGL (ro, en, de, sr, yi) | bez błędów, nie został żaden rumuński tekst |
+| Gra swobodna i kampania na kilku silnikach przeglądarek | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Głosowanie sali, orkiestra, pilot i nawigator w samodzielnym pliku | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Strona prezentacji we wszystkich 27 językach przy 360 px | Chromium | bez przepełnienia; jidysz od prawej do lewej |
 | Linki względne w 27 plikach README i w przewodnikach | skrypt | wszystkie się rozwiązują |
 | Tryb offline (PWA) | druga wizyta, bez sieci | działa |

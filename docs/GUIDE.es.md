@@ -81,8 +81,8 @@ Los récords, las huellas y los ajustes se quedan en tu dispositivo, en la memor
 
 ## Límites
 
-- La versión 1.0 solo se ha comprobado en un navegador con renderizado por software. En teléfonos, el sonido y los modos de la **Sala** todavía no se han probado.
-- Los modos de la **Sala** solo funcionan cuando la página se ejecuta como artefacto de Claude.
+- Comprobado en Chromium, Firefox y WebKit, todos con renderizado por software. Los teléfonos reales, las tarjetas gráficas reales y el sonido aún no se han probado.
+- El voto de la sala, el piloto con navegante y la orquesta funcionan también en el archivo independiente: los dispositivos se enlazan con un código de sala y un relé compatible con ntfy (ntfy.sh por defecto, que acepta como máximo 250 mensajes al día desde una dirección) y, en la misma red, pueden pasar a un enlace directo.
 - La variante de imagen más simple no tiene habitaciones Hilbert ni huellas de las vueltas.
 - Las traducciones se hicieron con ayuda de IA y no las han revisado hablantes nativos.
 

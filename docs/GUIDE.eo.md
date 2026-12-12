@@ -55,8 +55,8 @@ Rekordoj, spuroj kaj agordoj restas sur la aparato, en la konservejo de la retum
 
 ## Limoj
 
-- La versio 1.0 estis kontrolita nur en retumilo kun programara bildigo. Telefonoj, la sono kaj la reĝimoj de la salono ankoraŭ ne estis provitaj.
-- La reĝimoj de la salono funkcias nur kiam la paĝo rulas kiel Claude-artefakto.
+- Kontrolita en Chromium, Firefox kaj WebKit, ĉie kun programara bildigo. Veraj telefonoj, veraj grafikaj kartoj kaj sono ankoraŭ ne estis provitaj.
+- La salona voĉdono, la piloto kun navigisto kaj la orkestro funkcias ankaŭ en la memstara dosiero: la aparatoj ligiĝas per salonkodo kaj relajso kongrua kun ntfy (defaŭlte ntfy.sh, kiu akceptas maksimume 250 mesaĝojn tage de unu adreso), kaj en la sama reto ili povas ŝanĝi al rekta ligo.
 - La plej simpla bildvarianto ne havas ĉambrojn de Hilbert nek spurojn de rondoj.
 - La tradukoj estas faritaj helpe de AI kaj ne estis reviziitaj de denaskaj parolantoj.
 

@@ -11,6 +11,8 @@ Verzija 1.0.0, 11. prosinca 2026.
 | Dijalog „Transparentnost“ (verzija, mreža, pohranjeni podaci) | otvoren u Chromiumu, 360 px | otvara se, bez preljevanja |
 | Izbornik na 3 jezika (de, yi, hy), pritisnut svaki gumb | Chromium sa softverskim WebGL-om | bez pogrešaka, nije ostao rumunjski tekst |
 | Kampanja Ecoul Stringurilor: pokretanje, kartica razine, zaustavljanje i nastavak | Chromium sa softverskim WebGL-om (ro, en, de, sr, yi) | bez pogrešaka, nije ostao rumunjski tekst |
+| Slobodna igra i kampanja na više preglednikovih pogona | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Glasanje dvorane, orkestar, pilot i navigator u samostalnoj datoteci | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Stranica prezentacije na svih 27 jezika pri 360 px | Chromium | bez preljevanja; jidiš zdesna nalijevo |
 | Relativne veze u 27 README datoteka i u vodičima | skripta | sve rade |
 | Rad izvan mreže (PWA) | drugi posjet, bez mreže | radi |

@@ -40,9 +40,9 @@ Táctil: toca a la izquierda o a la derecha para cambiar de carril, arrastra par
 
 ## Límites conocidos
 
-- Comprobado solo en un navegador con renderizado por software. Los teléfonos reales, el sonido y los modos con varios dispositivos aún no se han probado.
+- Comprobado en Chromium, Firefox y WebKit, todos con renderizado por software. Los teléfonos reales, las tarjetas gráficas reales y el sonido aún no se han probado.
 - La interfaz está en rumano e inglés (2 de 8). Los textos largos de ayuda están solo en rumano.
-- La votación de la sala, el piloto con navegante y la orquesta solo funcionan cuando la página se ejecuta como artefacto de Claude; en el archivo independiente permanecen apagados.
+- El voto de la sala, el piloto con navegante y la orquesta funcionan también en el archivo independiente: los dispositivos se enlazan con un código de sala y un relé compatible con ntfy (ntfy.sh por defecto, que acepta como máximo 250 mensajes al día desde una dirección) y, en la misma red, pueden pasar a un enlace directo.
 - La imagen se mueve deprisa y palpita. Quien sea sensible a las luces intermitentes o al mareo por movimiento debería usar el modo «Sin mareo» o evitar la aplicación.
 
 ## Documentación

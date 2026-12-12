@@ -40,9 +40,9 @@ Tactil: atingi stânga sau dreapta ca să schimbi banda, tragi ca să privești 
 
 ## Limite cunoscute
 
-- Verificat doar într-un browser cu redare software. Telefoanele reale, sunetul și modurile cu mai multe dispozitive n-au fost încă probate.
+- Verificat în Chromium, Firefox și WebKit, toate cu redare software. Telefoanele reale, plăcile grafice reale și sunetul n-au fost încă probate.
 - Interfața, pagina de prezentare și ghidul utilizatorului există în 27 de limbi. Traducerile sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi; cele 19 limbi de după primele opt au fost verificate cel mai puțin.
-- Votul sălii, pilotul cu navigator și orchestra merg numai când pagina rulează ca artefact Claude; în fișierul de sine stătător rămân oprite.
+- Votul sălii, pilotul cu navigator și orchestra merg și în fișierul de sine stătător: dispozitivele se leagă printr-un cod de sală și un releu compatibil ntfy (implicit ntfy.sh, care primește cel mult 250 de mesaje pe zi de la o adresă), iar pe aceeași rețea pot trece pe o legătură directă.
 - Imaginea se mișcă repede și pulsează. Cine e sensibil la lumini intermitente sau la rău de mișcare să folosească modul „Fără amețeală” sau să evite aplicația.
 
 ## Documentație

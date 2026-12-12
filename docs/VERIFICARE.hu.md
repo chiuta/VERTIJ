@@ -11,6 +11,8 @@
 | „Átláthatóság” párbeszédablak (verzió, hálózat, tárolt adatok) | megnyitva Chromiumban, 360 px | megnyílik, nincs túlcsordulás |
 | Menü 3 nyelven (de, yi, hy), minden gomb megnyomva | Chromium szoftveres WebGL-lel | nincs hiba, nem maradt román szöveg |
 | Az Ecoul Stringurilor kampány: indítás, szintlap, leállítás és folytatás | Chromium szoftveres WebGL-lel (ro, en, de, sr, yi) | nincs hiba, nem maradt román szöveg |
+| Szabad játék és kampány több böngészőmotoron | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Teremszavazás, zenekar, pilóta és navigátor az önálló fájlban | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Bemutatóoldal mind a 27 nyelven, 360 px-en | Chromium | nincs túlcsordulás; a jiddis jobbról balra |
 | Relatív hivatkozások a 27 README-ben és az útmutatókban | szkript | mind működik |
 | Offline mód (PWA) | második látogatás, hálózat nélkül | működik |

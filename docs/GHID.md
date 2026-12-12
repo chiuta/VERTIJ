@@ -56,7 +56,7 @@ Fiecare cameră are trei numere. Suma cifrelor fiecăruia e o coordonată între
 - **Cubul zilei**: aceeași provocare pentru toată lumea, o dată pe zi.
 - **Cursa pe auz**: joci numai după sunet.
 - **Tur de prezentare**: cursa merge singură.
-- **Sală**: vot, pilot cu navigator și orchestră, pentru mai multe dispozitive (vezi Limite).
+- **Sală**: vot, pilot cu navigator și orchestră, pentru mai multe dispozitive. Pe ecranul mare apeși „Sală” până la „gazdă” (sau „pilot”), apoi „Arată codul QR”; celelalte telefoane scanează codul sau deschid legătura și intră direct ca spectator sau navigator. Poți și să scrii de mână același cod de sală pe fiecare dispozitiv. „Releu” schimbă serverul prin care se găsesc dispozitivele.
 
 ### Fila Creație
 
@@ -81,8 +81,8 @@ Recordurile, urmele și reglajele rămân pe aparat, în memoria browserului. Ap
 
 ## Limite
 
-- Versiunea 1.0 a fost verificată doar într-un browser cu redare software. Pe telefoane, sunetul și modurile din **Sală** n-au fost încă probate.
-- Modurile din **Sală** merg numai când pagina rulează ca artefact Claude.
+- Verificat în Chromium, Firefox și WebKit, toate cu redare software. Telefoanele reale, plăcile grafice reale și sunetul n-au fost încă probate.
+- Votul sălii, pilotul cu navigator și orchestra merg și în fișierul de sine stătător: dispozitivele se leagă printr-un cod de sală și un releu compatibil ntfy (implicit ntfy.sh, care primește cel mult 250 de mesaje pe zi de la o adresă), iar pe aceeași rețea pot trece pe o legătură directă.
 - Pe varianta simplă de imagine lipsesc camerele Hilbert și urmele turelor.
 - Traducerile sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi.
 

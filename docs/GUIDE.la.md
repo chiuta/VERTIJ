@@ -81,8 +81,8 @@ Optima, vestigia et optiones in instrumento manent, in memoria navigatri. Applic
 
 ## Fines
 
-- Versio 1.0 tantum in navigatro cum redditione software probata est. In telephonis, sonus et modi ex **Auditorio** nondum probati sunt.
-- Modi ex **Auditorio** tantum valent cum pagina ut artefactum Claude currit.
+- Probatum in Chromium, Firefox et WebKit, ubique imaginibus per programma redditis. Vera telephona, verae chartae graphicae et sonus nondum temptata sunt.
+- Suffragium aulae, gubernator cum navigatore et orchestra etiam in plica per se stante operantur: instrumenta codice aulae et statione media cum ntfy congruenti coniunguntur (ex praescripto ntfy.sh, quae ab una inscriptione summum 250 nuntios in diem accipit), et in eodem reti ad nexum rectum transire possunt.
 - In forma imaginis simplicissima cellae Hilbert et vestigia ambituum desunt.
 - Translationes ope intellegentiae artificialis factae sunt et a nativis loquentibus recognitae non sunt.
 

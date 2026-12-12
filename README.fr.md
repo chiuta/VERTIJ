@@ -40,9 +40,9 @@ Tactile : touchez à gauche ou à droite pour changer de voie, faites glisser po
 
 ## Limites connues
 
-- Vérifié uniquement dans un navigateur à rendu logiciel. Les vrais téléphones, le son et les modes à plusieurs appareils n’ont pas encore été essayés.
+- Vérifié dans Chromium, Firefox et WebKit, tous en rendu logiciel. Les vrais téléphones, les vraies cartes graphiques et le son n’ont pas encore été essayés.
 - L’interface est en roumain et en anglais (2 sur 8). Les longs textes d’aide sont en roumain seulement.
-- Le vote de la salle, le pilote avec navigateur et l’orchestre ne fonctionnent que lorsque la page tourne comme artefact Claude ; dans le fichier autonome, ils restent désactivés.
+- Le vote de la salle, le pilote avec navigateur et l’orchestre fonctionnent aussi dans le fichier autonome : les appareils se relient par un code de salle et un relais compatible ntfy (ntfy.sh par défaut, qui accepte au plus 250 messages par jour depuis une adresse) et, sur le même réseau, peuvent passer à une liaison directe.
 - L’image bouge vite et pulse. Les personnes sensibles aux lumières clignotantes ou au mal des transports devraient utiliser le mode « Sans vertige » ou éviter l’application.
 
 ## Documentation

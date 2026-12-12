@@ -40,9 +40,9 @@ Dotyk: klepnutím vľavo alebo vpravo zmeníš pruh, ťahaním sa poobzeráš. K
 
 ## Známe obmedzenia
 
-- Overené len v prehliadači so softvérovým vykresľovaním. Skutočné telefóny, zvuk a režimy s viacerými zariadeniami zatiaľ vyskúšané neboli.
+- Overené v prehliadačoch Chromium, Firefox a WebKit, všade so softvérovým vykresľovaním. Skutočné telefóny, skutočné grafické karty a zvuk ešte neboli vyskúšané.
 - Rozhranie, prezentačná stránka a používateľská príručka existujú v 27 jazykoch. Preklady vznikli s pomocou umelej inteligencie a neskontrolovali ich rodení hovoriaci; 19 jazykov nad pôvodných osem bolo kontrolovaných najmenej.
-- Hlasovanie sály, pilot a navigátor a orchester fungujú len vtedy, keď stránka beží ako artefakt Claude; v samostatnom súbore zostávajú vypnuté.
+- Hlasovanie sály, pilot s navigátorom a orchester fungujú aj v samostatnom súbore: zariadenia sa spájajú kódom sály a relé kompatibilným s ntfy (predvolene ntfy.sh, ktoré prijme najviac 250 správ denne z jednej adresy) a v tej istej sieti môžu prejsť na priame spojenie.
 - Obraz sa rýchlo pohybuje a pulzuje. Ľudia citliví na blikajúce svetlá alebo na nevoľnosť z pohybu by mali použiť režim „Bez závratov“ alebo aplikáciu nepoužívať.
 
 ## Dokumentácia

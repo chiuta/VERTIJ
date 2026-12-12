@@ -40,9 +40,9 @@ Sensor: şeritni deñiştirmek içün sol yaki sağ tarafqa tiy, etrafıña baqm
 
 ## Belli çeklemeler
 
-- Yalñız yazılım ile çizgen brauzerde sınaldı. Aqiqiy telefonlarda, sesde ve çoq cihazlı rejimlerde aman sınalmadı.
+- Chromium, Firefox ve WebKit-te, episinde programma renderinginen teşkerildi. Kerçek telefonlar, kerçek grafik kartaları ve ses daa sınalmadı.
 - Interfeys, tanıtuv sahifesi ve qullanıcı qılavuzı 27 tilde bar. Tercimeler yapay zeka yardımı ile yapılğan ve ana tilinde sözleşkenler tarafından tekşerilmegen; ilk sekiz tilden başqa 19 til eñ az tekşerilgen.
-- Zal saylavı, pilot ve navigator ile orkestra yalñız sahife Claude artefakt olaraq çalışqanda işley; ayrı faylda öçik qala.
+- Salon rey berüvi, pilot ile navigator ve orkestr mustaqil faylda da çalışa: cihazlar salon kodu ve ntfy ile uyğun rele vastasınen bağlana (ögden belgilengen ntfy.sh; bir adresten künde eñ çoq 250 mesaj qabul ete), bir ağda ise doğrudan bağlantığa keçe bileler.
 - Resim tez yürey ve urğa. Yanıp-sönüvçi yaruqlarğa yaki aylanuv hastalığına duyğun adamlar “Baş aylanmasız” rejimini qullansın yaki programmadan uzaq tursın.
 
 ## Vesiqalar

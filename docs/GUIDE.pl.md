@@ -55,8 +55,8 @@ Rekordy, ślady i ustawienia zostają na urządzeniu, w pamięci przeglądarki. 
 
 ## Ograniczenia
 
-- Wersję 1.0 sprawdzono tylko w przeglądarce z renderowaniem programowym. Telefony, dźwięk i tryby Sali nie były jeszcze wypróbowane.
-- Tryby Sali działają tylko wtedy, gdy strona działa jako artefakt Claude.
+- Sprawdzono w Chromium, Firefoksie i WebKicie, wszędzie z renderowaniem programowym. Prawdziwe telefony, prawdziwe karty graficzne i dźwięk nie zostały jeszcze wypróbowane.
+- Głosowanie sali, pilot z nawigatorem i orkiestra działają także w samodzielnym pliku: urządzenia łączą się kodem sali i przekaźnikiem zgodnym z ntfy (domyślnie ntfy.sh, który przyjmuje najwyżej 250 wiadomości dziennie z jednego adresu), a w tej samej sieci mogą przejść na połączenie bezpośrednie.
 - Najprostszy wariant obrazu nie ma komnat Hilberta ani śladów okrążeń.
 - Tłumaczenia powstały z pomocą SI i nie były sprawdzane przez rodzimych użytkowników języka.
 

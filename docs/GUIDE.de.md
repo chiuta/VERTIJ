@@ -55,8 +55,8 @@ Rekorde, Spuren und Einstellungen bleiben auf dem Gerät, im Speicher des Browse
 
 ## Grenzen
 
-- Version 1.0 wurde nur in einem Browser mit Software-Rendering geprüft. Handys, Ton und die Saal-Modi sind noch nicht ausprobiert.
-- Die Saal-Modi funktionieren nur, wenn die Seite als Claude-Artefakt läuft.
+- Geprüft in Chromium, Firefox und WebKit, jeweils mit Software-Rendering. Echte Handys, echte Grafikkarten und der Ton wurden noch nicht ausprobiert.
+- Saalabstimmung, Pilot mit Navigator und Orchester funktionieren auch in der eigenständigen Datei: Die Geräte verbinden sich über einen Saalcode und ein ntfy-kompatibles Relais (standardmäßig ntfy.sh, das höchstens 250 Nachrichten pro Tag von einer Adresse annimmt) und können im selben Netz auf eine direkte Verbindung wechseln.
 - Die einfachste Bildvariante hat keine Hilbert-Kammern und keine Rundenspuren.
 - Die Übersetzungen sind KI-gestützt und wurden nicht von Muttersprachlern geprüft.
 

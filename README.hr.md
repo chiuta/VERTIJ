@@ -40,9 +40,9 @@ Dodir: dodirni lijevo ili desno da promijeniš traku, povuci da se obazreš. Tip
 
 ## Poznata ograničenja
 
-- Provjereno samo u pregledniku sa softverskim iscrtavanjem. Pravi telefoni, zvuk i načini s više uređaja još nisu isprobani.
+- Provjereno u Chromiumu, Firefoxu i WebKitu, svugdje sa softverskim iscrtavanjem. Pravi telefoni, prave grafičke kartice i zvuk još nisu isprobani.
 - Sučelje, stranica za predstavljanje i vodič za korisnike postoje na 27 jezika. Prijevodi su nastali uz pomoć umjetne inteligencije i nisu ih pregledali izvorni govornici; 19 jezika izvan izvornih osam najmanje je provjeravano.
-- Glasanje dvorane, pilot i navigator te orkestar rade samo kad stranica radi kao Claude artefakt; u samostalnoj datoteci ostaju isključeni.
+- Glasanje dvorane, pilot s navigatorom i orkestar rade i u samostalnoj datoteci: uređaji se povezuju kodom dvorane i relejem kompatibilnim s ntfy (zadano ntfy.sh, koji prima najviše 250 poruka dnevno s jedne adrese), a na istoj mreži mogu prijeći na izravnu vezu.
 - Slika se brzo kreće i pulsira. Osobe osjetljive na treptava svjetla ili na mučninu od kretanja trebale bi koristiti način „Bez vrtoglavice“ ili izbjegavati aplikaciju.
 
 ## Dokumentacija

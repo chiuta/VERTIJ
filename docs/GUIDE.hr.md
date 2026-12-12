@@ -81,8 +81,8 @@ Rekordi, tragovi i podešavanja ostaju na uređaju, u memoriji preglednika. Apli
 
 ## Ograničenja
 
-- Verzija 1.0 provjerena je samo u pregledniku sa softverskim iscrtavanjem. Na telefonima, zvuk i načini iz **Dvorane** još nisu isprobani.
-- Načini iz **Dvorane** rade samo kad stranica radi kao Claude artefakt.
+- Provjereno u Chromiumu, Firefoxu i WebKitu, svugdje sa softverskim iscrtavanjem. Pravi telefoni, prave grafičke kartice i zvuk još nisu isprobani.
+- Glasanje dvorane, pilot s navigatorom i orkestar rade i u samostalnoj datoteci: uređaji se povezuju kodom dvorane i relejem kompatibilnim s ntfy (zadano ntfy.sh, koji prima najviše 250 poruka dnevno s jedne adrese), a na istoj mreži mogu prijeći na izravnu vezu.
 - Na najjednostavnijoj inačici slike nema Hilbertovih soba ni tragova krugova.
 - Prijevodi su nastali uz pomoć umjetne inteligencije i nisu ih pregledali izvorni govornici.
 

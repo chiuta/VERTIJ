@@ -40,9 +40,9 @@ Touch: links oder rechts tippen wechselt die Spur, Ziehen dreht den Blick. Tasta
 
 ## Bekannte Grenzen
 
-- Nur in einem Browser mit Software-Rendering geprüft. Echte Telefone, Ton und die Modi mit mehreren Geräten sind noch nicht erprobt.
+- Geprüft in Chromium, Firefox und WebKit, jeweils mit Software-Rendering. Echte Handys, echte Grafikkarten und der Ton wurden noch nicht ausprobiert.
 - Die Oberfläche gibt es auf Rumänisch und Englisch (2 von 8). Lange Hilfetexte nur auf Rumänisch.
-- Saalabstimmung, Pilot mit Navigator und Orchester funktionieren nur, wenn die Seite als Claude-Artefakt läuft; in der eigenständigen Datei bleiben sie aus.
+- Saalabstimmung, Pilot mit Navigator und Orchester funktionieren auch in der eigenständigen Datei: Die Geräte verbinden sich über einen Saalcode und ein ntfy-kompatibles Relais (standardmäßig ntfy.sh, das höchstens 250 Nachrichten pro Tag von einer Adresse annimmt) und können im selben Netz auf eine direkte Verbindung wechseln.
 - Das Bild bewegt sich schnell und pulsiert. Wer empfindlich auf Flackerlicht oder Bewegungsübelkeit reagiert, sollte den Modus „Ohne Schwindel“ nutzen oder die App meiden.
 
 ## Dokumentation

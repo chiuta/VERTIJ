@@ -11,6 +11,8 @@ Version 1.0.0, 11 décembre 2026.
 | Boîte de dialogue « Transparence » (version, réseau, données stockées) | ouverte dans Chromium, 360 px | s'ouvre, sans débordement |
 | Menu en 3 langues (de, yi, hy), chaque bouton actionné | Chromium avec WebGL logiciel | aucune erreur, plus aucun texte roumain |
 | La campagne Ecoul Stringurilor : démarrage, fiche du niveau, arrêt et reprise | Chromium avec WebGL logiciel (ro, en, de, sr, yi) | aucune erreur, plus aucun texte roumain |
+| Jeu libre et campagne sur plusieurs moteurs de navigateur | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Vote de la salle, orchestre, pilote et navigateur dans le fichier autonome | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Page de présentation dans les 27 langues à 360 px | Chromium | sans débordement ; yiddish de droite à gauche |
 | Liens relatifs dans les 27 README et les guides | script | tous fonctionnent |
 | Mode hors ligne (PWA) | seconde visite, sans réseau | fonctionne |

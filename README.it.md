@@ -40,9 +40,9 @@ Touch: tocca a sinistra o a destra per cambiare corsia, trascina per guardarti i
 
 ## Limiti noti
 
-- Verificato soltanto in un browser con rendering software. Telefoni reali, suono e modalità con più dispositivi non sono ancora stati provati.
+- Verificato in Chromium, Firefox e WebKit, tutti con rendering software. Telefoni reali, schede grafiche reali e audio non sono ancora stati provati.
 - L’interfaccia è in romeno e in inglese (2 su 8). I testi di aiuto lunghi sono solo in romeno.
-- Il voto della sala, il pilota con navigatore e l’orchestra funzionano solo quando la pagina gira come artefatto Claude; nel file autonomo restano spenti.
+- Il voto della sala, il pilota con navigatore e l’orchestra funzionano anche nel file autonomo: i dispositivi si collegano con un codice sala e un relè compatibile con ntfy (ntfy.sh per impostazione predefinita, che accetta al massimo 250 messaggi al giorno da un indirizzo) e, sulla stessa rete, possono passare a un collegamento diretto.
 - L’immagine si muove in fretta e pulsa. Chi è sensibile alle luci intermittenti o alla chinetosi dovrebbe usare la modalità «Senza vertigini» o evitare l’applicazione.
 
 ## Documentazione

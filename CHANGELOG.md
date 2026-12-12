@@ -20,6 +20,16 @@ Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același
 - Buget de pixeli, încălzire la rezoluție mică, refacere după pierderea contextului WebGL, erori de shader afișate pe ecran. Aceste schimbări repară blocarea de pe calculatoarele de birou.
 - Citirea sondei de contact nu mai ține procesorul în loc un cadru întreg.
 
+### Sala, și în afara lui Claude
+
+- Votul sălii, pilotul cu navigator și orchestra merg acum și în fișierul de sine stătător. Alegi un cod de sală; celelalte telefoane intră prin legătură sau prin codul QR de pe ecranul mare.
+- Dispozitivele se găsesc printr-un releu compatibil ntfy (implicit ntfy.sh, schimbabil din meniu) și, pe aceeași rețea, trec pe o legătură directă WebRTC. Releul public primește cel mult 250 de mesaje pe zi de la o adresă.
+- Politica de securitate permite de acum legături https în afară, folosite doar de modul Sală; dialogul „Transparență” arată ntfy.sh.
+
+### Verificare pe mai multe browsere
+
+- Jocul liber și campania au fost pornite în Chromium 158, 110 și 102, Firefox 155 și 108, WebKit 26.6 și în emulări de iPhone 14 și Pixel 7, toate cu redare software; shaderele au trecut și printr-un compilator GLSL strict. Nu a ieșit nimic de reparat în desen.
+
 ### Joc
 
 - Zborul liber peste goluri rămâne în lățimea șinelor.

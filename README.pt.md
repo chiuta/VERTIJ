@@ -40,9 +40,9 @@ Tátil: toca à esquerda ou à direita para mudar de faixa, arrasta para olhar e
 
 ## Limites conhecidos
 
-- Verificado apenas num navegador com renderização por software. Telemóveis reais, som e modos com vários dispositivos ainda não foram experimentados.
+- Verificado em Chromium, Firefox e WebKit, todos com renderização por software. Telemóveis reais, placas gráficas reais e som ainda não foram experimentados.
 - A interface está em romeno e inglês (2 de 8). Os textos longos de ajuda estão só em romeno.
-- A votação da sala, o piloto com navegador e a orquestra só funcionam quando a página corre como artefacto Claude; no ficheiro autónomo ficam desligados.
+- O voto da sala, o piloto com navegador e a orquestra funcionam também no ficheiro autónomo: os dispositivos ligam-se por um código de sala e um relé compatível com ntfy (ntfy.sh por predefinição, que aceita no máximo 250 mensagens por dia de um endereço) e, na mesma rede, podem passar para uma ligação direta.
 - A imagem move-se depressa e pulsa. Quem for sensível a luzes intermitentes ou a enjoo de movimento deve usar o modo «Sem tonturas» ou evitar a aplicação.
 
 ## Documentação

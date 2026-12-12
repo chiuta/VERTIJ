@@ -11,6 +11,8 @@ Versioni 1.0.0, 11 dhjetor 2026.
 | Dritarja "Transparenca" (versioni, rrjeti, të dhënat e ruajtura) | hapur në Chromium, 360 px | hapet, pa tejkalim |
 | Menyja në 3 gjuhë (de, yi, hy), çdo buton i shtypur | Chromium me WebGL softuerik | pa gabime, pa tekst rumanisht të mbetur |
 | Fushata Ecoul Stringurilor: nisja, fleta e nivelit, ndalimi dhe vazhdimi | Chromium me WebGL softuerik (ro, en, de, sr, yi) | pa gabime, pa tekst rumanisht të mbetur |
+| Lojë e lirë dhe fushatë në disa motorë shfletuesish | Chromium 158 · 110 · 102, Firefox 155 · 108, WebKit 26.6 (+ iPhone 14, Pixel 7) | ✓ |
+| Votimi i sallës, orkestra, piloti dhe navigatori në skedarin e pavarur | Chromium ↔ Firefox ↔ WebKit, ntfy.sh | ✓ |
 | Faqja e prezantimit në të 27 gjuhët në 360 px | Chromium | pa tejkalim; jidishja nga e djathta në të majtë |
 | Lidhjet relative në 27 README-t dhe në udhëzuesit | skript | të gjitha zgjidhen |
 | Mënyra pa internet (PWA) | vizita e dytë, pa rrjet | funksionon |

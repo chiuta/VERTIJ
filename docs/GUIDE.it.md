@@ -81,8 +81,8 @@ Record, tracce e impostazioni restano sul dispositivo, nella memoria del browser
 
 ## Limiti
 
-- La versione 1.0 è stata verificata solo in un browser con rendering software. Su telefono, il suono e le modalità di **Sala** non sono ancora stati provati.
-- Le modalità di **Sala** funzionano solo quando la pagina gira come artefatto Claude.
+- Verificato in Chromium, Firefox e WebKit, tutti con rendering software. Telefoni reali, schede grafiche reali e audio non sono ancora stati provati.
+- Il voto della sala, il pilota con navigatore e l’orchestra funzionano anche nel file autonomo: i dispositivi si collegano con un codice sala e un relè compatibile con ntfy (ntfy.sh per impostazione predefinita, che accetta al massimo 250 messaggi al giorno da un indirizzo) e, sulla stessa rete, possono passare a un collegamento diretto.
 - La variante d’immagine più semplice non ha le stanze di Hilbert né le tracce dei giri.
 - Le traduzioni sono state fatte con l’aiuto dell’IA e non sono state riviste da madrelingua.
 

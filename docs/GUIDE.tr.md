@@ -55,8 +55,8 @@ Rekorlar, izler ve ayarlar cihazda, tarayıcı depolamasında kalır. Uygulama h
 
 ## Sınırlar
 
-- 1.0 sürümü yalnızca yazılımla çizim yapan bir tarayıcıda denendi. Telefonlarda, seste ve Salon modlarında henüz denenmedi.
-- Salon modları yalnızca sayfa bir Claude artefaktı olarak çalıştığında işler.
+- Chromium, Firefox ve WebKit’te, hepsinde yazılımsal görüntülemeyle denetlendi. Gerçek telefonlar, gerçek ekran kartları ve ses henüz denenmedi.
+- Salon oylaması, pilot ile navigatör ve orkestra bağımsız dosyada da çalışır: cihazlar bir salon kodu ve ntfy uyumlu bir röle ile bağlanır (varsayılan ntfy.sh; bir adresten günde en fazla 250 mesaj kabul eder), aynı ağda ise doğrudan bağlantıya geçebilirler.
 - En basit görüntü biçiminde Hilbert odaları ve tur izleri yoktur.
 - Çeviriler yapay zekâ yardımıyla yapıldı ve anadili konuşurlar tarafından gözden geçirilmedi.
 
