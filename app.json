@@ -13,13 +13,15 @@
     "clipboard",
     "serviceWorker",
     "localStorage",
-    "WebGL"
+    "WebGL",
+    "wakeLock",
+    "WebRTC"
   ],
   "storageKeys": [
     "vertij.tier0"
   ],
-  "sizeBytes": 527819,
-  "sha256": "9b228fb0a6d47ecbe5671b374f0a7a8938e1550fc375f4915b11fd315ee93581",
+  "sizeBytes": 529547,
+  "sha256": "feb301764c363b078cc5f87cc1003c49dfaa96a7f2b8c18dd935fff2e8291cf4",
   "csp": {
     "present": true,
     "directives": {
@@ -32,8 +34,7 @@
       "worker-src": "'self' blob:",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "manifest-src": "'self'",
-      "upgrade-insecure-requests": "''"
+      "manifest-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'self' https:"

@@ -43,7 +43,9 @@ Každá místnost má tři čísla. Ciferný součet každého z nich je souřad
 
 **Hra**: Kampaň (11 kapitol; zbytek menu je při běžící kapitole zamčený), Režisér, Režim (normální, relaxace, výzva, expert), Rychlost, Další zóna, Ovládání, Bez závratí, Úvod, Kaleidoskop a Bonusová symetrie, Jízdní řád krychle (pasti se přesouvají každých 8 sekund), Věty na kolejích, Všechno na doby, Duet s duchem, Krychle dne, Jízda poslechem, Ukázková jízda, Sál.
 
-**Ecoul Stringurilor**: druhá kampaň se 79 trasami: jedna pro každou dimenzi, od 0D po Konečnou singularitu. Stupně 1D–52D nesou také po jedné kapitole románu „Ecoul Stringurilor“. Tlačítko na kartě Hra ji spustí, obnoví nebo zastaví. Před každou úrovní vidíš dimenzi, shrnutí kapitoly a cíl. Postup zůstává v zařízení, a když kampaň zastavíš, vrátí se tvoje předchozí trať. Svět se staví stupeň po stupni: v 0D vidíš jen krystaly, v 1D se objeví kolej jako klikatá čára, ve 2D mřížka, ve 3D mříž krychlí a od 4D fraktálové světy. Od 1D stojí u koleje bytost kapitoly: čára, potom plochá postava, potom fraktál, který roste s dimenzí.
+**Ecoul Stringurilor**: druhá kampaň se 79 trasami: jedna pro každou dimenzi, od 0D po Konečnou singularitu. Stupně 1D–52D nesou také po jedné kapitole románu „Ecoul Stringurilor“. Tlačítko na kartě Hra ji spustí, obnoví nebo zastaví. Před každou úrovní vidíš dimenzi, shrnutí kapitoly a cíl. Postup zůstává v zařízení, a když kampaň zastavíš, vrátí se tvoje předchozí trať. Svět se staví stupeň po stupni: v 0D vidíš jen krystaly, v 1D se objeví kolej jako klikatá čára, ve 2D mřížka, ve 3D mříž krychlí a od 4D fraktálové světy. Od 1D stojí u koleje bytost kapitoly: čára, potom plochá postava, potom fraktál, který roste s dimenzí. Od 5D se na koleji objevují brány s tolika stranami, kolik má stupeň dimenzí.
+
+Na telefonu zůstává obrazovka zapnutá, dokud jízda běží; při pauze se může znovu vypnout.
 
 **Tvorba**: Editor trati, Světy a kódy (sdílení světa, vytvoření ze slova nebo fotografie, zkřížení dvou světů, přenos uložení), Lekce zóny, Foto režim, Atlas jízdy, Příběh cesty, Mapa krychle, Partitura ech, Kniha na kolejích.
 

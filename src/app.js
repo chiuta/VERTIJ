@@ -11,7 +11,7 @@ function prog(id,names,pre){var pr=gl.createProgram();gl.attachShader(pr,VS);gl.
   gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);
   if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){var lg=gl.getProgramInfoLog(pr)||'';console.error(id,lg);var E=el('err');if(!lastPS){E.style.display='grid';E.textContent='Shader '+id+': '+lg.slice(0,300);}return null;}
   var U={};names.forEach(function(n){U[n]=gl.getUniformLocation(pr,n);});return {p:pr,U:U};}
-var SN=['uRes','uJit','uTime','uFade','uYaw','uPitch','uZone','uPal','uFog','uSky','uP','uCamP','uCartP','uCR','uCU','uCF','uLC','uLF','uLU','uGhP','uGhR','uGhU','uGhF','uK','uKRot','uFov','uPhoto','uStereo','uRelax','uBeat','uQ','uCus','uGhost','uBrake','uBeads','uHA','uLZ','uCalm','uIt','uW','uDepth','uTrueW','uBar','uProbe','uHP','uHil','uHN','uDome','uShift','uTrail','uGT','uG','uFeat','uEc','uEcA','uEcB','uEcC','uEcD','uEn'],DEFS=['','#define LITE\n','#define LITE\n#define STEPS 56\n'],lite=0,PS=null;
+var SN=['uRes','uJit','uTime','uFade','uYaw','uPitch','uZone','uPal','uFog','uSky','uP','uCamP','uCartP','uCR','uCU','uCF','uLC','uLF','uLU','uGhP','uGhR','uGhU','uGhF','uK','uKRot','uFov','uPhoto','uStereo','uRelax','uBeat','uQ','uCus','uGhost','uBrake','uBeads','uHA','uLZ','uCalm','uIt','uW','uDepth','uTrueW','uBar','uProbe','uHP','uHil','uHN','uDome','uShift','uTrail','uGT','uG','uFeat','uEc','uEcN','uEcA','uEcB','uEcC','uEcD','uEn'],DEFS=['','#define LITE\n','#define LITE\n#define STEPS 56\n'],lite=0,PS=null;
 var ZN=['apo','menger','mbox','sier','coral','cubes','bulb','julia','tess','horizon','garden'],PSZ={},zCur=9,lastPS=null,PE=gl.getExtension('KHR_parallel_shader_compile'),noUp=false,upW=0;
 function progA(pre){var pr=gl.createProgram(),f=gl.createShader(gl.FRAGMENT_SHADER);gl.shaderSource(f,pre+el('fs').textContent);gl.compileShader(f);gl.attachShader(pr,VS);gl.attachShader(pr,f);gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);return {p:pr,U:null,ok:null};}
 function pready(o){if(o.ok!==null)return o.ok;if(PE&&!gl.getProgramParameter(o.p,PE.COMPLETION_STATUS_KHR))return false;
@@ -218,7 +218,7 @@ var ZK={time:9,space:7,multiverse:8,genesis:10,fracture:3,fire:4,silence:2,parad
 var KW53=['echo','harmony','silence','unity','knot','fire','storm','origin','echo','fire','genesis','paradox','space','silence','shadow','echo','origin','multiverse','paradox','transcendence','transcendence','silence','silence','multiverse','knot','origin'];
 var ECO={4:8,9:3,10:7,15:1,16:9,20:6,12:2,17:4,25:5};
 var ECTE=["Time Unraveled","Swirling Space","Shadows of the Multiverse","Imagined Multiverses","The New Foundation","Generations in Resonance","Fracture of Eternity","Shadows of the Boundless","Vortex of the Infinite","The Knot of Gods","Rise of the Old Creators","Fall of the Knot","Fire of Regeneration","Apex of Silence","The Age of Fracture","Knot of Paradoxes","Journeys into Fractured Reality","Shadows of the Fractured Future","Chronicles of Inverted Resonance","The Hidden Fragmentation","Knot of Infinite Freedom","Peaks of Collective Consciousness","Pulse of Eternity","Harmony of the Cosmic Storm","Song of Singularities","Guardians of Dynamic Creation","Shadow of the Eternal Flux","Fire of the Immortals","Shadow of the Rekindled Spark","Born of Paradox","Fracture of Shared Reality","Confluence of Manifold Destinies","Storm of Synchronous Destinies","Shadow of Fractal Truth","Dawn of the Manifold Infinite","Essence of Fleeting Unity","The Reborn Dimension","Fire of Collective Ascension","Echo of Primordial Reality","The Expanded Eternal","Veil of Boundless Time","Tremor of Cosmic Essence","Absolute Synergy","Resonance of the Hidden Infinite","Path to the Nexus of Existence","Apotheosis of Universal Consciousness","Uncreated Origins","Symphony of Eternity","Mosaic of Multidimensional Existence","Circle of the Renewed Infinite","Infinite Rediscovery","Eternal Transcendence"];
-var ec=-1,ecZ=-1,ecSaved=null;
+var ec=-1,ecZ=-1,ecSaved=null,adT=0;
 /* Ce se vede pe trepte: 0D doar cristalele; 1D șina ca linie; 2D grila; 3D rețeaua de cuburi; de la 4D lumile fractale.
    De la 1D, fiecare stadiu are și făptura lui: un fractal pliat ales după cuvântul-cheie al capitolului, desenat ca linie (1D), secțiune plată (2D) sau corp (3D+).
    EK: unghi 1, unghi 2, scară, formă (0 sferă, 1 octaedru, 2 cub, 3 tor), mărime, animație, nuanță, întunecat, strălucire */
@@ -227,7 +227,7 @@ var EK={time:[.6,.3,2,3,.75,1,.12,0,1],space:[.4,.9,2.2,2,.8,.4,.6,0,.9],multive
   harmony:[0,.785,2,3,.7,.3,.5,0,1],storm:[.7,.35,2.1,2,.8,3,.58,1,1.2],unity:[0,0,1.6,0,.9,.2,.15,0,1.6],origin:[.785,.785,2,1,1,.3,.1,0,1.1],
   transcendence:[.3,1,1.7,1,1,.4,.13,0,1.6],shadow:[.6,.6,2.3,2,.8,.6,.78,1,1],knot:[.9,.4,2.2,3,.7,.8,.45,0,1],echo:[.3,.3,2,0,.85,.5,.55,0,1]};
 var enArr=new Float32Array(6);
-function ecUni(U){gl.uniform1f(U.uEc,ec>=0?Math.min(ec,9):-1);
+function ecUni(U){gl.uniform1f(U.uEc,ec>=0?Math.min(ec,9):-1);gl.uniform1f(U.uEcN,ec>=5?Math.min(ec,60):0);
   if(ec<1){gl.uniform4f(U.uEcB,0,0,0,0);return;}
   var k=ecKey(ec),e=EK[k]||EK.echo,it=k==='silence'?0:(ec===2?3:(ec===3?2:(ec===4?3:(ec<26?4:5)))),h=e[6]*TAU;
   gl.uniform4f(U.uEcA,e[0]+.07*(ec%7),e[1]+.05*(ec%5),e[2],it);gl.uniform4f(U.uEcB,e[3],e[4],e[5],Math.min(ec,3));
@@ -274,7 +274,7 @@ function campSet(i){lockMenu(false);camp=i;campN=0;campDone=false;if(i<0){if(ecS
   while(mode!==(c.m||0)&&g++<5)el('bMode').click();
   want('bSched',sched,!!c.sched);want('bTheo',theo,!!c.theo);
   if(c.sym){g=0;while(symN!==c.sym&&g++<5)el('bSym').click();}
-  if(c.setup)c.setup();save('vertij.camp',i);campShow();lockMenu(true);toast('Capitolul '+(i+1)+': '+c.t);}
+  if(c.setup)c.setup();if(ec<0)save('vertij.camp',i);campShow();lockMenu(true);if(ec<0)toast('Capitolul '+(i+1)+': '+c.t);}
 var win=[],paceMul=1,paceT=1;
 function direct(n,ok){
   if(n==='cristal'||isTr(n)||n==='salt'||n==='aterizare'||n==='poartă4D'){win.push(ok?1:0);if(win.length>20)win.shift();
@@ -393,7 +393,14 @@ function hold(id,val){var b=el(id);var on=function(e){e.preventDefault();thr=val
   b.addEventListener('pointerdown',on);['pointerup','pointerleave','pointercancel'].forEach(function(n){b.addEventListener(n,off);});}
 hold('bBrake',.45);hold('bTurbo',1.7);
 el('bJump').onclick=jump;
-function setPause(p){paused=p;el('bPause').setAttribute('aria-pressed',p);el('bPause').textContent=p?'Continuă':'Pauză';if(!p){photo=false;document.body.classList.remove('photo');}}
+/* ecranul rămâne aprins cât timp cursa merge (Screen Wake Lock); la pauză sau când pagina e ascunsă îl lăsăm să se stingă */
+var wl=null;
+function wake(){try{if(wl||paused||document.hidden||!navigator.wakeLock)return;navigator.wakeLock.request('screen').then(function(l){wl=l;l.addEventListener('release',function(){if(wl===l)wl=null;});if(paused)unwake();},function(){});}catch(e){}}
+function unwake(){try{if(wl){var l=wl;wl=null;l.release();}}catch(e){}}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)wake();});
+['pointerdown','keydown','touchstart'].forEach(function(n){window.addEventListener(n,wake,{passive:true});});
+setTimeout(wake,1500);
+function setPause(p){paused=p;if(p)unwake();else wake();el('bPause').setAttribute('aria-pressed',p);el('bPause').textContent=p?'Continuă':'Pauză';if(!p){photo=false;document.body.classList.remove('photo');}}
 el('bPause').onclick=function(){setPause(!paused);};
 el('bMenu').onclick=function(){var was=el('menu').classList.contains('open');closeSheets();if(!was){el('menu').classList.add('open');this.setAttribute('aria-expanded',true);}};
 var mults=[1,1.5,2.5,.5],mi=0;
@@ -680,7 +687,7 @@ function hallJoin(){if(!alone)return false;
   if(room&&room.std&&room.code===c&&room.relay===rl){room.role();return true;}
   if(room&&room.std)room.close();
   hallSt('Sală: se conectează…');room=mkRoom(c,rl);roomBind(room);room.role();return true;}
-function hallLink(rol){var u=location.href.split(/[?#]/)[0]+'?sala='+hallCodeV()+'&rol='+rol,rl=hallRelayV();if(rl!=='https://ntfy.sh')u+='&releu='+encodeURIComponent(rl);if(lang!=='ro')u+='&l='+lang;return u;}
+function hallLink(rol){var u=(location.protocol==='file:'?'https://vertij.chiuta.ro/vertij.html':location.href.split(/[?#]/)[0])+'?sala='+hallCodeV()+'&rol='+rol,rl=hallRelayV();if(rl!=='https://ntfy.sh')u+='&releu='+encodeURIComponent(rl);if(lang!=='ro')u+='&l='+lang;return u;}
 /* cod QR: mod octet, nivel L, versiunile 1–5 (un singur bloc), masca 0 */
 function qrMake(text){var bytes=[],i,j,u=unescape(encodeURIComponent(text));for(i=0;i<u.length;i++)bytes.push(u.charCodeAt(i));
   var CAP=[0,17,32,53,78,106],DC=[0,19,34,55,80,108],EC=[0,7,10,15,20,26],v=0;for(i=1;i<=5;i++)if(bytes.length<=CAP[i]){v=i;break;}if(!v)return null;
@@ -933,7 +940,8 @@ function frame(now){
   if(upW){if(ft>48){lite++;noUp=true;upW=0;lastPS=null;try{localStorage.removeItem('vertij.tier0');}catch(e){}}else if(fcount>upW){upW=0;if(lite===0)try{localStorage.setItem('vertij.tier0','1');}catch(e){}}}
   var dt=Math.min(.05,(now-last)/1000);ft=ft*.95+(now-last)*.05;last=now;
   if(warm>0){warm--;if(!warm){scale=Math.min(scale,.35);resize();}}
-  if(qi===0&&!paused&&!warm){if(ft>90&&scale>.2){scale*=.8;ft=40;resize();}else if(ft>34&&scale>.2){scale*=.95;resize();}else if(ft<19&&scale<Math.min(window.devicePixelRatio||1,1.25)){scale*=1.01;resize();}}
+  /* rezoluția automată: se judecă o dată la 24 de cadre, coboară doar sub ~28 de cadre pe secundă și urcă la loc peste ~42; nu mai coboară sub 0,3 */
+  if(qi===0&&!paused&&!warm){var sCap=Math.min(window.devicePixelRatio||1,1.25);if(ft>90&&scale>.3){scale=Math.max(.3,scale*.8);ft=45;adT=0;resize();}else if(++adT>=24){adT=0;if(ft>36&&scale>.3){scale=Math.max(.3,scale*.92);resize();}else if(ft<24&&scale<sCap){scale=Math.min(sCap,scale*(ft<18?1.12:1.06));resize();}}}
   var zzN=z%ZL,slot=slotOf(z),z0=slot*ZL+1040;
   if(!paused){
     time+=dt;lapT+=dt;

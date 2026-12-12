@@ -20,11 +20,24 @@ Prima versiune publică. Tot ce urmează a apărut în aceeași zi, sub același
 - Buget de pixeli, încălzire la rezoluție mică, refacere după pierderea contextului WebGL, erori de shader afișate pe ecran. Aceste schimbări repară blocarea de pe calculatoarele de birou.
 - Citirea sondei de contact nu mai ține procesorul în loc un cadru întreg.
 
+### Pe telefon
+
+- Ecranul nu se mai stinge și nu se mai întunecă în timpul cursei: pagina cere sistemului să-l țină aprins (Screen Wake Lock) și îi dă drumul la pauză sau când pleci din pagină.
+- Imaginea nu se mai estompează cu timpul. Rezoluția automată cobora cu 5 % la fiecare cadru lent și urca la loc doar peste 52 de cadre pe secundă, deci pe un telefon cald ajungea la o cincime și rămânea acolo. Acum se judecă o dată la 24 de cadre, coboară doar sub circa 28 de cadre pe secundă, urcă la loc peste 42 și nu mai coboară sub 0,3.
+
+### Ecoul Stringurilor, mai departe
+
+- De la 5D, pe șină apar porți cu atâtea laturi câte dimensiuni are stadiul (pentagon la 5D, hexagon la 6D și tot așa, până la 60).
+- Făptura capitolului stă acum într-o sală lungă săpată lângă șină și luminează pereții cu culoarea ei, așa că se vede și în lumile dense; făpturile întunecate au contur luminos.
+- Reparat: pornirea unui stadiu afișa titlul unui capitol din campania de bază și îi suprascria acesteia progresul salvat.
+
 ### Sala, și în afara lui Claude
 
 - Votul sălii, pilotul cu navigator și orchestra merg acum și în fișierul de sine stătător. Alegi un cod de sală; celelalte telefoane intră prin legătură sau prin codul QR de pe ecranul mare.
 - Dispozitivele se găsesc printr-un releu compatibil ntfy (implicit ntfy.sh, schimbabil din meniu) și, pe aceeași rețea, trec pe o legătură directă WebRTC. Releul public primește cel mult 250 de mesaje pe zi de la o adresă.
 - Politica de securitate permite de acum legături https în afară, folosite doar de modul Sală; dialogul „Transparență” arată ntfy.sh.
+- Am scos `upgrade-insecure-requests` din politica de securitate: pe un server local prin http, Firefox și WebKit nu mai puteau încărca pachetele de limbă.
+- Dacă deschizi fișierul direct de pe disc, legătura și codul QR ale sălii duc la copia publică, ca telefoanele să poată intra.
 
 ### Verificare pe mai multe browsere
 

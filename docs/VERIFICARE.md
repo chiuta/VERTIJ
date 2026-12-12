@@ -20,9 +20,12 @@ Versiunea 1.0.0, 11 decembrie 2026.
 | Pagina de prezentare în toate cele 27 de limbi, la 360 px | Chromium | fără depășiri; idiș de la dreapta la stânga |
 | Legăturile relative din cele 27 de README-uri și din ghiduri | script | toate duc undeva |
 | Modul fără conexiune (PWA) | a doua vizită, fără rețea | merge |
+| Ecranul ținut aprins | Chromium, cu `navigator.wakeLock` înlocuit de un martor | cerut la pornire, eliberat la pauză, cerut din nou la reluare |
+| Texte rămase netraduse, în 26 de limbi | parcurgere automată a introducerii, meniului și a tuturor foilor | doar cuvinte identice în limba respectivă și eticheta kitului |
 
 ## Ce nu a fost verificat
 
+- Noua regulă de rezoluție și ținerea ecranului aprins nu au fost văzute pe un telefon real: aici imaginea a stat tot timpul la rezoluția minimă, pentru că redarea software e lentă.
 - Nimic pe un telefon real, cu GPU real și cu sunet ascultat. Toate motoarele de mai sus au rulat pe Linux, cu redare software; Safari pe iOS și macOS nu e același lucru cu WebKit pe Linux.
 - Firefox 99 și WebKit 16.4 au pornit pagina fără erori de script, dar în mediul de test nu au avut WebGL, deci acolo desenul nu a fost văzut.
 - Sala între dispozitive aflate cu adevărat în rețele diferite, o sală cu multe telefoane și un releu propriu.

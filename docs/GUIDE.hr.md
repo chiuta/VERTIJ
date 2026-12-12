@@ -44,7 +44,8 @@ Svaka soba ima tri broja. Zbroj znamenki svakoga je koordinata između 10 i 18. 
 ### Kartica Igra
 
 - **Kampanja**: 11 poglavlja koja redom otvaraju mehanike. Dok traje poglavlje, ostatak izbornika je zaključan.
-- **Ecoul Stringurilor**: druga kampanja sa 79 trasa: po jedna za svaku dimenziju, od 0D do Konačne singularnosti. Stadiji 1D–52D nose i po jedno poglavlje romana „Ecoul Stringurilor“. Gumb na kartici Igra pokreće je, nastavlja ili zaustavlja. Prije svake razine vidiš dimenziju, sažetak poglavlja i cilj. Napredak ostaje na uređaju, a kada zaustaviš kampanju, vraća se tvoja prijašnja trasa. Svijet se gradi stupanj po stupanj: na 0D vidiš samo kristale, na 1D pojavljuje se tračnica kao vijugava linija, na 2D mreža, na 3D rešetka kocaka, a od 4D fraktalni svjetovi. Od 1D uz tračnicu stoji biće poglavlja: linija, zatim plosnat lik, zatim fraktal koji raste s dimenzijom.
+- **Ecoul Stringurilor**: druga kampanja sa 79 trasa: po jedna za svaku dimenziju, od 0D do Konačne singularnosti. Stadiji 1D–52D nose i po jedno poglavlje romana „Ecoul Stringurilor“. Gumb na kartici Igra pokreće je, nastavlja ili zaustavlja. Prije svake razine vidiš dimenziju, sažetak poglavlja i cilj. Napredak ostaje na uređaju, a kada zaustaviš kampanju, vraća se tvoja prijašnja trasa. Svijet se gradi stupanj po stupanj: na 0D vidiš samo kristale, na 1D pojavljuje se tračnica kao vijugava linija, na 2D mreža, na 3D rešetka kocaka, a od 4D fraktalni svjetovi. Od 1D uz tračnicu stoji biće poglavlja: linija, zatim plosnat lik, zatim fraktal koji raste s dimenzijom. Od 5D na tračnici se pojavljuju vrata s onoliko stranica koliko stadij ima dimenzija.
+- Na telefonu zaslon ostaje upaljen dok vožnja traje; na pauzi se može ponovno ugasiti.
 - **Redatelj**: prilagođava ritam vožnje tvojoj igri.
 - **Način**: normalan, opuštanje, izazov, stručnjak.
 - **Brzina**, **Sljedeća zona**, **Upravljanje** (dodiri, volan, nagib), **Bez vrtoglavice**, **Uvod**.
