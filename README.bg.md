@@ -32,7 +32,7 @@ VERTIJ е 3D спускане през фрактали, изчертавани 
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/bg/joc.jpg) |
 
 ## Управление
 

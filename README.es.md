@@ -32,7 +32,7 @@ VERTIJ es un viaje 3D por fractales dibujados con trazado de rayos que funciona 
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/es/joc.jpg) |
 
 ## Controles
 

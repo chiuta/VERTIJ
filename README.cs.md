@@ -32,7 +32,7 @@ VERTIJ je 3D jízda raymarchovanými fraktály, která běží v prohlížeči: 
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/cs/joc.jpg) |
 
 ## Ovládání
 

@@ -32,7 +32,7 @@ VERTIJ-ը 3D ճանապարհորդություն է ճառագայթային մ
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/hy/joc.jpg) |
 
 ## Կառավարում
 

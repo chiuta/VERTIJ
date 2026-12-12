@@ -32,7 +32,7 @@ VERTIJ este o cursă 3D prin fractali desenați cu raza, care merge în browser:
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/ro/joc.jpg) |
 
 ## Comenzi
 

@@ -2,6 +2,10 @@
 
 ## 1.1.0 · 12.12.2026
 
+### Capturi de ecran în 27 de limbi
+
+- Capturile cu interfața (joc liber, treptele 0D–3D) sunt făcute separat pentru fiecare limbă, în `assets/shots/<limbă>/`; prezentarea le schimbă odată cu limba, iar fiecare README arată captura limbii lui.
+
 ### Personaje și pericole
 
 - Personajele numite din roman au figura lor: Umbra, Vechii Creatori, Căzutul, Focul regenerării, Tăcerea, Fractura, Paradoxul Final, furtunile, Kael, Entropia Supremă, Ananke, Eon, Discordia, Enigma, Vortexia și celelalte, în 25 de capitole.

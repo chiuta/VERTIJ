@@ -32,7 +32,7 @@ VERTIJ est iter 3D per fractalia raymarched, quod in navigatro currit: 13,2 km p
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/la/joc.jpg) |
 
 ## Imperia
 

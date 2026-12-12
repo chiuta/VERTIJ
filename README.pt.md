@@ -32,7 +32,7 @@ VERTIJ é uma corrida 3D por fractais desenhados com ray marching que funciona n
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/pt/joc.jpg) |
 
 ## Comandos
 

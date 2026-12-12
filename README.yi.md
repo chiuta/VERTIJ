@@ -32,7 +32,7 @@ VERTIJ איז אַ 3D-פֿאָרט דורך פֿראַקטאַלן וואָס ו
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/yi/joc.jpg) |
 
 ## קאָנטראָלן
 

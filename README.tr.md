@@ -32,7 +32,7 @@ VERTIJ, tarayıcıda çalışan, ışın yürütmeli fraktallar arasında 3D bir
 | | | |
 |---|---|---|
 | ![](assets/orizont.jpg) | ![](assets/menger.jpg) | ![](assets/camere.jpg) |
-| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/joc.jpg) |
+| ![](assets/mandelbulb.jpg) | ![](assets/hipercub.jpg) | ![](assets/shots/tr/joc.jpg) |
 
 ## Kontroller
 
