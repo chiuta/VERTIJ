@@ -15,6 +15,8 @@ VERTIJ është një udhëtim 3D nëpër fraktale të vizatuara me raymarching, q
 ## Provoje
 
 - Online: hap faqen e prezantimit dhe shtyp **Nis udhëtimin**. → <https://vertij.chiuta.ro/>
+- Drejtpërdrejt në lojë: <https://vertij.chiuta.ro/vertij.html>
+- Fushata *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: shkarko `vertij.html` dhe hape në një shfletues të ri. Gjithçka është në atë skedar të vetëm.
 
 ## Çfarë ka brenda

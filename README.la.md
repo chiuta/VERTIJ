@@ -15,6 +15,8 @@ VERTIJ est iter 3D per fractalia raymarched, quod in navigatro currit: 13,2 km p
 ## Tenta
 
 - In rete: paginam praesentationis aperi et **Cursum incipe** preme. → <https://vertij.chiuta.ro/>
+- Statim in ludum: <https://vertij.chiuta.ro/vertij.html>
+- Expeditio *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Sine rete: `vertij.html` transfer in instrumentum tuum et in navigatro recenti aperi. Omnia in illo uno fasciculo sunt.
 
 ## Quid intus sit

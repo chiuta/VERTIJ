@@ -15,6 +15,8 @@ VERTIJ je 3D vožnja kroz fraktale iscrtane praćenjem zraka (raymarching), koja
 ## Isprobaj
 
 - Na mreži: otvori stranicu za predstavljanje i pritisni **Pokreni vožnju**. → <https://vertij.chiuta.ro/>
+- Izravno u igru: <https://vertij.chiuta.ro/vertij.html>
+- Kampanja *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Izvan mreže: preuzmi `vertij.html` i otvori je u novijem pregledniku. Sve je u toj jednoj datoteci.
 
 ## Što je unutra

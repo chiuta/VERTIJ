@@ -15,6 +15,8 @@ VERTIJ е 3D спускане през фрактали, изчертавани 
 ## Опитай
 
 - Онлайн: отвори страницата за представяне и натисни **Започни спускането**. → <https://vertij.chiuta.ro/>
+- Директно в играта: <https://vertij.chiuta.ro/vertij.html>
+- Кампания *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Офлайн: свали `vertij.html` и го отвори в скорошен браузър. Всичко е в този един файл.
 
 ## Какво има вътре

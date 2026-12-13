@@ -15,6 +15,8 @@ VERTIJ to trójwymiarowy przejazd przez fraktale rysowane metodą raymarchingu, 
 ## Wypróbuj
 
 - Online: otwórz stronę prezentacji i naciśnij **Zacznij przejazd**. → <https://vertij.chiuta.ro/>
+- Prosto do gry: <https://vertij.chiuta.ro/vertij.html>
+- Kampania *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: pobierz `vertij.html` i otwórz go w aktualnej przeglądarce. Wszystko jest w tym jednym pliku.
 
 ## Co jest w środku

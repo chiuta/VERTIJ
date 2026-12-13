@@ -15,6 +15,8 @@ VERTIJ-ը 3D ճանապարհորդություն է ճառագայթային մ
 ## Փորձիր
 
 - Առցանց. բացիր ներկայացման էջը և սեղմիր **Սկսել մրցավազքը**։ → <https://vertij.chiuta.ro/>
+- Ուղիղ խաղի մեջ: <https://vertij.chiuta.ro/vertij.html>
+- Արշավ *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Անցանց. ներբեռնիր `vertij.html` և բացիր նոր դիտարկիչով։ Ամեն ինչ այդ մեկ ֆայլում է։
 
 ## Ինչ կա ներսում

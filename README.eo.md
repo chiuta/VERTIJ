@@ -15,6 +15,8 @@ VERTIJ estas 3D-veturo tra fraktaloj de radiomarŝado, kiu funkcias en la retumi
 ## Provu ĝin
 
 - Rete: malfermu la prezentan paĝon kaj premu **Komenci la veturon**. → <https://vertij.chiuta.ro/>
+- Rekte en la ludon: <https://vertij.chiuta.ro/vertij.html>
+- Kampanjo *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Senrete: elŝutu `vertij.html` kaj malfermu ĝin en ĝisdata retumilo. Ĉio estas en tiu sola dosiero.
 
 ## Kio estas interne

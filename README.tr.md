@@ -15,6 +15,8 @@ VERTIJ, tarayıcıda çalışan, ışın yürütmeli fraktallar arasında 3D bir
 ## Dene
 
 - Çevrimiçi: tanıtım sayfasını aç ve **Yarışı başlat**'a bas. → <https://vertij.chiuta.ro/>
+- Doğrudan oyuna: <https://vertij.chiuta.ro/vertij.html>
+- Kampanya *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Çevrimdışı: `vertij.html` dosyasını indir ve güncel bir tarayıcıda aç. Her şey bu tek dosyanın içinde.
 
 ## İçinde neler var

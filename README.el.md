@@ -15,6 +15,8 @@
 ## Δοκίμασέ το
 
 - Online: άνοιξε τη σελίδα παρουσίασης και πάτα **Ξεκίνα την κούρσα**. → <https://vertij.chiuta.ro/>
+- Απευθείας στο παιχνίδι: <https://vertij.chiuta.ro/vertij.html>
+- Εκστρατεία *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: κατέβασε το `vertij.html` και άνοιξέ το σε ένα πρόσφατο πρόγραμμα περιήγησης. Όλα βρίσκονται σε αυτό το ένα αρχείο.
 
 ## Τι περιέχει

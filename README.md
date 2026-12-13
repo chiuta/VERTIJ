@@ -15,6 +15,8 @@ VERTIJ is a 3D ride through raymarched fractals that runs in the browser: 13.2 k
 ## Try it
 
 - Online: open the presentation page and press **Start the ride**. → <https://vertij.chiuta.ro/>
+- Straight into the game: <https://vertij.chiuta.ro/vertij.html>
+- Campaign *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: download `vertij.html` and open it in a recent browser. Everything is in that one file.
 
 ## What is inside

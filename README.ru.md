@@ -15,6 +15,8 @@ VERTIJ — это 3D-заезд сквозь фракталы, построен�
 ## Попробуй
 
 - Онлайн: открой страницу презентации и нажми **Начать заезд**. → <https://vertij.chiuta.ro/>
+- Сразу в игру: <https://vertij.chiuta.ro/vertij.html>
+- Кампания *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Офлайн: скачай `vertij.html` и открой в современном браузере. Всё находится в этом одном файле.
 
 ## Что внутри

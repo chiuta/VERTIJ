@@ -15,6 +15,8 @@ VERTIJ es un viaje 3D por fractales dibujados con trazado de rayos que funciona 
 ## Pruébalo
 
 - En línea: abre la página de presentación y pulsa **Empezar el viaje**. → <https://chiuta.github.io/VERTIJ/>
+- Directo al juego: <https://vertij.chiuta.ro/vertij.html>
+- Campaña *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Sin conexión: descarga `vertij.html` y ábrelo en un navegador reciente. Todo está en ese archivo.
 
 ## Qué contiene

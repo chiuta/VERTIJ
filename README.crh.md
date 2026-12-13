@@ -15,6 +15,8 @@ VERTIJ — brauzerde çalışqan, şua yürgetüvli fraktallar arasında 3D yolc
 ## Sına
 
 - Onlayn: tanıtuv sahifesini aç ve **Yarışnı başla** tüymesine bas. → <https://vertij.chiuta.ro/>
+- Oyunğa kerek: <https://vertij.chiuta.ro/vertij.html>
+- Kampaniya *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Oflayn: `vertij.html` faylını yükle ve yañı brauzerde aç. Er şey bu bir faylda.
 
 ## İçinde ne bar

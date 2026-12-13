@@ -15,6 +15,8 @@ VERTIJ je 3D jízda raymarchovanými fraktály, která běží v prohlížeči: 
 ## Vyzkoušej
 
 - Online: otevři prezentační stránku a stiskni **Spustit jízdu**. → <https://vertij.chiuta.ro/>
+- Přímo do hry: <https://vertij.chiuta.ro/vertij.html>
+- Kampaň *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: stáhni `vertij.html` a otevři ho v aktuálním prohlížeči. Všechno je v tomto jediném souboru.
 
 ## Co je uvnitř

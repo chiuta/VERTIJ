@@ -15,6 +15,8 @@ VERTIJ si jekh phirdipen 3D prin fraktalja raymarched so ǧal ando browseri: 13,
 ## Probin le
 
 - Online: putar e pagina e sikavipnaski taj ating **Starta e cursa**. → <https://vertij.chiuta.ro/>
+- Direkt ando khelibe: <https://vertij.chiuta.ro/vertij.html>
+- Kampanja *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Offline: ladin `vertij.html` taj putar les ande jekh browseri nevo. Sa si ande kava jekh fajlo.
 
 ## So si andre

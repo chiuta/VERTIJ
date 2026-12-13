@@ -15,6 +15,8 @@ VERTIJ est une course 3D à travers des fractales tracées par lancer de rayons,
 ## Essayer
 
 - En ligne : ouvrez la page de présentation et appuyez sur **Lancer la course**. → <https://chiuta.github.io/VERTIJ/>
+- Directement dans le jeu: <https://vertij.chiuta.ro/vertij.html>
+- Campagne *Ecoul Stringurilor*: <https://vertij.chiuta.ro/vertij.html?ec=1>
 - Hors ligne : téléchargez `vertij.html` et ouvrez-le dans un navigateur récent. Tout est dans ce fichier.
 
 ## Ce qu’il contient
