@@ -137,7 +137,7 @@ float map(vec3 p){
   if(dot(fk,fk)>.0001){vec2 qa=q-fk,qb=q+fk;q=dot(qa,qa)<dot(qb,qb)?qa:qb;}
   float l=length(q);
   vec3 lc=p-uLC;float lx=dot(lc,LS),ly=dot(lc,uLU),lz=dot(lc,uLF);float rho=length(vec2(ly,lz));float lth=0.;
-  if(abs(LR-rho)<3.&&abs(lx)<4.){lth=mod(atan(lz,-ly),6.2831853);lx-=1.5*(lth/6.2831853-.5);}
+  if(abs(LR-rho)<3.&&abs(lx)<4.){lth=mod(atan(lz,-ly+1e-6),6.2831853);lx-=1.5*(lth/6.2831853-.5);}
   vec2 kl=vec2(lx,LR-rho);float ll=length(kl);bool lp=ll<l;if(lp)l=ll;
   if(!(eLow&&uEc<2.5))d=max(d,2.2-l);
   if(uProbe>.5){mat=0.;return d;}

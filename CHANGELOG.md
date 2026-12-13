@@ -10,6 +10,11 @@
 - Tastatură: Escape închide fișele; cu o fișă deschisă, Enter și Spațiu merg la butonul focalizat, nu la joc.
 - Ecran: marginile de siguranță pentru telefoanele cu decupaj, ținte de atingere de 44 px pe ecrane tactile, fișe utilizabile pe orizontală, contrast maxim la „contrast mai mare", mesajele de pe ecran sunt anunțate cititoarelor de ecran, iar fulgerul roșu e mult mai slab când ai cerut mișcare redusă.
 - Sală: mesajele de la ceilalți participanți nu mai pot alege chei speciale de obiect, identificatorii au lungime limitată, voturile și orchestra au un plafon de 64 de participanți, iar starea primită de navigator e verificată.
+- Salvările și codurile lipite sunt validate strict: recorduri doar numere finite, nume de traseu limitate, fantome doar șiruri de numere finite și crescătoare, lungime maximă pentru codul lipit.
+- Uniformele neschimbate nu se mai retrimit la fiecare cadru; texturile mici se actualizează pe loc; la glisare, sonda de relief se citește la fiecare al doilea cadru; sunetul se ajustează de zece ori pe secundă, nu la fiecare cadru.
+- GPU-urile fără compilare paralelă și cu nume cunoscut ca slab (Mali vechi, Adreno vechi, PowerVR, Intel HD vechi, redare software) pornesc direct pe treapta ușoară; după o urcare de treaptă, scalarea așteaptă ca poticnirea redimensionării să treacă.
+- Reparat: pe un calculator foarte lent aplicația putea coborî de două ori de treaptă și cădea sub cea mai ușoară, ceea ce oprea desenul.
+- Mod foto: nu mai ține ecranul aprins; citirea cu voce a cărții nu mai poate rămâne blocată; contextul grafic pierdut de mai multe ori nu mai reîncarcă pagina la nesfârșit.
 - Închiderea timpurie a campaniei nu mai lasă un cronometru care sare la alt nivel; cererea dublă de ținere a ecranului aprins e evitată; alegerea rapidă a două limbi nu le mai amestecă.
 
 ### Capturi de ecran în 27 de limbi
