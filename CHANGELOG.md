@@ -1,5 +1,9 @@
 # Istoric versiuni · Changelog
 
+## Nereleasat
+
+- Teste: `tests/lang-coverage.test.mjs` verifică formatul fișierelor `lang/*.js`, codul de limbă și acoperirea traducerilor (≥ 90% din cheile uniunii)
+
 ## 1.1.0 · 12.12.2026
 
 ### Capturi de ecran în 27 de limbi
