@@ -2,6 +2,16 @@
 
 ## 1.1.0 · 12.12.2026
 
+### Îmbunătățiri după audit (portabilitate, accesibilitate, robustețe)
+
+- Pe pauză, când imaginea s-a netezit, nu se mai desenează nimic până se schimbă ceva: mai puțină căldură și baterie consumată.
+- Măsurarea cadrelor nu mai e păcălită de o filă ținută în fundal sau de o poticnire; la revenirea în filă scalarea pornește curat.
+- Shaderul cere precizie medie pe GPU-urile fără precizie mare; ridicarea la pătrat nu mai folosește `pow` cu bază negativă; dacă o treaptă nu se leagă, aplicația trece singură pe una mai ușoară; contextul WebGL se cere și sub numele vechi.
+- Tastatură: Escape închide fișele; cu o fișă deschisă, Enter și Spațiu merg la butonul focalizat, nu la joc.
+- Ecran: marginile de siguranță pentru telefoanele cu decupaj, ținte de atingere de 44 px pe ecrane tactile, fișe utilizabile pe orizontală, contrast maxim la „contrast mai mare", mesajele de pe ecran sunt anunțate cititoarelor de ecran, iar fulgerul roșu e mult mai slab când ai cerut mișcare redusă.
+- Sală: mesajele de la ceilalți participanți nu mai pot alege chei speciale de obiect, identificatorii au lungime limitată, voturile și orchestra au un plafon de 64 de participanți, iar starea primită de navigator e verificată.
+- Închiderea timpurie a campaniei nu mai lasă un cronometru care sare la alt nivel; cererea dublă de ținere a ecranului aprins e evitată; alegerea rapidă a două limbi nu le mai amestecă.
+
 ### Capturi de ecran în 27 de limbi
 
 - Capturile cu interfața (joc liber, treptele 0D–3D) sunt făcute separat pentru fiecare limbă, în `assets/shots/<limbă>/`; prezentarea le schimbă odată cu limba, iar fiecare README arată captura limbii lui.

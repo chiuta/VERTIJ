@@ -3701,7 +3701,7 @@ html.fff-no-flexgap .fff-a11y-rw{margin:8px -8px 0 0}</style>
 <script type="application/json" id="fff-info">{"schema":1,"slug":"vertij","name":"VERTIJ montagne-russe fractal","version":"1.1.0","updated":"2026-12-12","description":"Montagne-russe 3D prin unsprezece lumi fractale, cu campania Ecoul Stringurilor în 79 de trasee.","egress":["ntfy.sh"],"permissions":["speechSynthesis","clipboard","serviceWorker","localStorage","WebGL","wakeLock","WebRTC"],"storageKeys":["vertij.tier0","vertij.ec","vertij.ecMax"],"sizeBytes":507725,"sha256":"eb8f86d25bbe15046c6180f96f471f1140b725aa2acb580a702914769652ca64","csp":{"present":true,"directives":{"default-src":"'none'","script-src":"'self' sha256×4","style-src":"'unsafe-inline'","img-src":"'self' data: blob:","media-src":"'self' data: blob:","connect-src":"'self' https:","worker-src":"'self' blob:","base-uri":"'none'","form-action":"'none'","manifest-src":"'self'"},"scriptInline":"hash","connect":"'self' https:"},"features":{"export":true,"import":true,"i18n":[],"pwa":{"manifest":true,"serviceWorker":true},"modules":["core","store","dialog","view","a11y","label","bundle"]},"kit":{"version":"1.8.2","modules":["core","store","dialog","view","a11y","label","bundle"]},"selfSerializing":false}</script>
 <!--fff:info:end-->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-4Qg4h1W6fRfyUkGps9RdmcnrU/OqAmjD9KFrIGB5khw=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-JM2wvv7prm0CFVDdYF4XgxgHrUfagaOoDHxu7inj8ek=' 'sha256-KlQdwq9JUdCmJ/dW1ZBnjtyFTjEP2MGT2pQhPMA6QGw='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; manifest-src 'self'">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VERTIJ montagne-russe fractal</title>
 <meta name="application-version" content="1.1.0">
 <meta name="last-updated" content="2026-12-12">
@@ -3715,7 +3715,7 @@ html.fff-no-flexgap .fff-a11y-rw{margin:8px -8px 0 0}</style>
 html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block}
-.top{position:fixed;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none;text-shadow:0 1px 6px #000}
+.top{position:fixed;left:max(16px,env(safe-area-inset-left));right:max(16px,env(safe-area-inset-right));top:max(14px,env(safe-area-inset-top));display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none;text-shadow:0 1px 6px #000}
 .zone{font-family:var(--display);font-weight:700;font-size:clamp(14px,4vw,24px);text-wrap:balance}
 #room,.score{font-family:var(--display);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
 .sub{font-size:12px;color:var(--dim);margin-top:4px;max-width:34ch}
@@ -3726,8 +3726,8 @@ html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family
 #lives{color:var(--bad);font-size:14px;margin-top:6px;letter-spacing:3px}
 #rec,#gh{font:11px var(--body);color:var(--dim);margin-top:6px;font-variant-numeric:tabular-nums}
 #flash{position:fixed;inset:0;background:#e00;opacity:0;transition:opacity .5s;pointer-events:none}
-#toast{position:fixed;left:16px;right:16px;top:36%;text-align:center;font-family:var(--display);font-weight:700;font-size:clamp(18px,5.5vw,38px);text-shadow:0 2px 12px #000;opacity:0;transition:opacity .4s;pointer-events:none;text-wrap:balance}
-.bar{position:fixed;left:16px;right:16px;bottom:14px;display:flex;flex-direction:column;gap:10px}
+#toast{position:fixed;left:max(16px,env(safe-area-inset-left));right:max(16px,env(safe-area-inset-right));top:36%;text-align:center;font-family:var(--display);font-weight:700;font-size:clamp(18px,5.5vw,38px);text-shadow:0 2px 12px #000;opacity:0;transition:opacity .4s;pointer-events:none;text-wrap:balance}
+.bar{position:fixed;left:max(16px,env(safe-area-inset-left));right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px}
 .prog{height:4px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
 .prog i{display:block;height:100%;width:0;background:var(--hot)}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
@@ -3736,6 +3736,9 @@ select{font:600 13px var(--body);color:var(--ink);background:var(--glass);border
 select option{background:#14101f;color:#f3efe6}
 button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 button:disabled{opacity:.35;cursor:default}
+@media(pointer:coarse){button,select{min-height:44px}}
+@media(max-height:480px){.sheet{bottom:64px;max-height:78%}}
+@media(prefers-contrast:more){:root{--dim:#fff;--glass:#000;--edge:#fff}}
 button[aria-pressed="true"],button.on{border-color:var(--hot);color:var(--hot)}
 .big{flex:1 1 0;padding:14px 6px;font-size:14px}
 .sheet{position:fixed;left:16px;right:16px;bottom:118px;max-height:62%;overflow:auto;background:var(--glass);border:1px solid var(--edge);border-radius:16px;padding:14px;display:none;flex-direction:column;gap:12px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);touch-action:pan-y}
@@ -3798,9 +3801,9 @@ body.eclow #room,body.eclow #scale,body.eclow #sched,body.eclow #mis,body.eclow 
 </div>
 <div id="black"></div>
 <div id="flash"></div>
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <div id="menu" class="sheet">
-  <div class="btns" role="tablist"><button class="tab on" data-t="joc">Joc</button><button class="tab" data-t="creatie">Creație</button><button class="tab" data-t="reglaje">Reglaje</button></div>
+  <div class="btns"><button class="tab on" data-t="joc">Joc</button><button class="tab" data-t="creatie">Creație</button><button class="tab" data-t="reglaje">Reglaje</button></div>
   <div class="pg on" data-p="joc">
     <div class="btns">
       <button id="bCamp">Campanie: pornește</button>

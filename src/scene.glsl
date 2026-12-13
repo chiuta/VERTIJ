@@ -1,4 +1,8 @@
+#ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
+#else
+precision mediump float;
+#endif
 #ifndef STEPS
 #define STEPS 96
 #endif
@@ -15,6 +19,7 @@ uniform vec3 uHP[64];
 const float W=0.00047599889; const float W1=0.0052359878; const float LR=7.;
 const vec3 SUN=vec3(.4472,.7454,.4948); const vec3 SUN2=vec3(-.6,.3,-.742); const vec3 BH=vec3(-.4767,.3337,.8131);
 vec3 trap; float mat; float gcol; float gDecoy;
+float sq(float x){return x*x;}
 mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
 vec2 path(float z){
   if(uCus>.5){float th=z*W1;float c=cos(th),s=sin(th);float s0=0.,c0=1.,s1=s,c1=c;vec2 r=vec2(0.);
@@ -195,7 +200,7 @@ float map(vec3 p){
 #endif
     if(gn||sn){float a2=roll(p.z),c2=cos(a2),s2=sin(a2);vec2 kk=vec2(c2*q.x+s2*q.y,-s2*q.x+c2*q.y);float ang=atan(kk.y,kk.x),rr=length(kk);
       if(gn){float sg=6.2831853/uEcN;float aa=mod(ang+1.5708+sg*.5,sg)-sg*.5;float gd=length(vec2(cos(aa)*rr-2.12*cos(sg*.5),gz))-.035;if(gd<r){r=gd;mm=12.;}
-        float pk=uEcN*.5*ang,pin=.3+.5*fract(uEcW*9.7),prs=1.45*(pin+(1.-pin)*abs(cos(pk)));float pg=sqrt(1.+pow(1.45*(1.-pin)*uEcN*.5*sin(pk)/max(rr,.3),2.));float ps=length(vec2((rr-prs)/pg,gz))-.018;if(ps<r){r=ps;mm=12.;}}
+        float pk=uEcN*.5*ang,pin=.3+.5*fract(uEcW*9.7),prs=1.45*(pin+(1.-pin)*abs(cos(pk)));float pg=sqrt(1.+sq(1.45*(1.-pin)*uEcN*.5*sin(pk)/max(rr,.3)));float ps=length(vec2((rr-prs)/pg,gz))-.018;if(ps<r){r=ps;mm=12.;}}
       if(sn){float ss=6.2831853/uEcS;float ai=floor((ang+3.14159265)/ss);float al=ang+3.14159265-(ai+.5)*ss;
         float am=.09*sin(p.z*uEcW+ai*2.4)*sin(uTime*3.+ai*1.7);float sd=(length(vec2(rr*cos(al)-(1.98+am),rr*sin(al)))-.012)*.8;if(sd<r){r=sd;mm=13.;}}}
     if(!gn)r=min(r,gb);
@@ -218,8 +223,8 @@ vec3 skyc(vec3 rd,bool full){
   if(full&&uZone!=9){float ca=clamp(dot(rd,BH),-1.,1.);float a=acos(ca);float rs=.075;
     if(a<rs)return vec3(0.);
     vec3 perp=normalize(rd-BH*ca+1e-5);
-    add=exp(-pow((a-rs*1.45)/(rs*.22),2.))*(1.+.7*perp.x)*vec3(1.,.55,.2)*2.2;
-    add+=exp(-pow((a-rs*1.05)/(rs*.05),2.))*vec3(1.,.9,.7);
+    add=exp(-sq((a-rs*1.45)/(rs*.22)))*(1.+.7*perp.x)*vec3(1.,.55,.2)*2.2;
+    add+=exp(-sq((a-rs*1.05)/(rs*.05)))*vec3(1.,.9,.7);
     float a2=a-rs*rs*2.2/a;rd=normalize(BH*cos(a2)+perp*sin(a2));}
   vec3 c=mix(uFog,uSky,clamp(rd.y*.6+.5,0.,1.));
   if(uQ>.5){float nb=n3(rd*2.3+3.)*.55+n3(rd*4.9)*.3+(full?n3(rd*11.)*.15:.07);

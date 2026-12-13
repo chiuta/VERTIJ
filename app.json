@@ -22,8 +22,8 @@
     "vertij.ec",
     "vertij.ecMax"
   ],
-  "sizeBytes": 539820,
-  "sha256": "f3d307a5bec80d37cade3b3c86cc52355579ecbcefe6bb1e5a9758f10d246c28",
+  "sizeBytes": 541559,
+  "sha256": "7a0c2cdf0e53d89c9eecbbf26bb54336979546c741bff0294910872db780892b",
   "csp": {
     "present": true,
     "directives": {
