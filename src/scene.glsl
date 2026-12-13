@@ -172,7 +172,7 @@ float map(vec3 p){
       if(gd<r){r=gd;mm=2.;gcol=tp?3.:mod(gi+floor(gi/4.),3.);}
 #ifndef LITE
       for(int ti=0;ti<3;ti++){if(float(ti)>=uTrail||(eLow&&uEc<2.5))break;vec4 tv=texture2D(uGT,vec2(p.z/13200.,(float(ti)+1.5)/4.));
-        if(tv.a>.6){float td=length(vec2(k.x-(tv.r*2.-1.)*1.6,k.y-.15-(tv.g*2.-1.)*1.6))-.02;if(td<r){r=td;mm=7.;gcol=float(ti);}}}
+        if(tv.a>.6){float td=length(vec2(k.x-(tv.r*2.-1.)*1.6,k.y-.15-(tv.g*2.-1.)*1.6))-.008;if(td<r){r=td;mm=7.;gcol=float(ti);}}}
 #endif
       if(uBar>.5){float zb=mod(p.z+60.,120.)-60.;float bi=floor((p.z+60.)/120.);
         if(cos(uW-bi*1.5707963)<.85){float bd=max(max(abs(zb)-.03,min(abs(mod(k.x,.5)-.25),abs(mod(k.y,.5)-.25))-.035),l-2.);if(bd<r){r=bd;mm=6.;}}}}
@@ -252,7 +252,7 @@ void surf(float m,vec3 tr,float gcv,vec3 p,vec3 n,vec3 rd,out vec3 alb,out float
   else if(m>9.5){float rim=pow(1.-abs(dot(n,rd)),2.);alb=mix(uEcC*.55,vec3(.004),uEcD.x);emi=uEcC*uEcD.y*mix(.45+1.2*rim,.22+3.2*rim,uEcD.x);glo=.8;met=.4;}
   else if(m>8.5){alb=vec3(0.);emi=vec3(.3,.75,1.)*1.4/(1.+.0005*dot(p-uCamP,p-uCamP));glo=0.;}
   else if(m>7.5){alb=vec3(0.);glo=0.;float gw=.03+.004*distance(p,uCamP);vec2 gg=abs(fract(p.xz*.5)-.5)*2.;emi=vec3(.41,.6,.9)*smoothstep(gw,0.,min(gg.x,gg.y))*1.5/(1.+.0004*dot(p-uCamP,p-uCamP));}
-  else if(m>6.5){alb=vec3(0.);emi=(gcv<.5?vec3(1.,.8,.3):gcv<1.5?vec3(.3,1.,.9):vec3(1.,.4,.9))*1.5;}
+  else if(m>6.5){alb=vec3(0.);emi=(gcv<.5?vec3(1.,.8,.3):gcv<1.5?vec3(.3,1.,.9):vec3(1.,.4,.9))*.5;}
   else if(m>5.5){alb=vec3(.02);emi=vec3(1.,.15,.9)*1.6;}
   else if(m>4.5){alb=vec3(0.);emi=vec3(.15,.85,1.)*(.5+.9*pow(1.-abs(dot(n,rd)),2.));}
   else if(m>3.5){alb=vec3(1.);emi=vec3(1.,.95,.8)*3.;}
