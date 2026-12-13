@@ -14,6 +14,7 @@
 - Uniformele neschimbate nu se mai retrimit la fiecare cadru; texturile mici se actualizează pe loc; la glisare, sonda de relief se citește la fiecare al doilea cadru; sunetul se ajustează de zece ori pe secundă, nu la fiecare cadru.
 - GPU-urile fără compilare paralelă și cu nume cunoscut ca slab (Mali vechi, Adreno vechi, PowerVR, Intel HD vechi, redare software) pornesc direct pe treapta ușoară; după o urcare de treaptă, scalarea așteaptă ca poticnirea redimensionării să treacă.
 - Reparat: pe un calculator foarte lent aplicația putea coborî de două ori de treaptă și cădea sub cea mai ușoară, ceea ce oprea desenul.
+- Pe GPU-urile fără compilare paralelă și cu puține uniforme disponibile (sub 180) aplicația pornește direct pe treapta ușoară.
 - Mod foto: nu mai ține ecranul aprins; citirea cu voce a cărții nu mai poate rămâne blocată; contextul grafic pierdut de mai multe ori nu mai reîncarcă pagina la nesfârșit.
 - Închiderea timpurie a campaniei nu mai lasă un cronometru care sare la alt nivel; cererea dublă de ținere a ecranului aprins e evitată; alegerea rapidă a două limbi nu le mai amestecă.
 

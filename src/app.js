@@ -24,7 +24,7 @@ function pready(o){if(o.ok!==null)return o.ok;if(PE&&!gl.getProgramParameter(o.p
   o.U={};SN.forEach(function(n){o.U[n]=gl.getUniformLocation(o.p,n);});return true;}
 function psFor(zi,L){if(L===undefined)L=lite;if(L>2)L=lite=2;var k=L*16+zi,o=PSZ[k];if(o===undefined)o=PSZ[k]=progA('#define ZONE '+zi+'\n#define ZMAP '+ZN[zi]+'\n'+DEFS[L]);o.L=L;return pready(o)?o:null;}
 try{if(PE&&!localStorage.getItem('vertij.tier0'))lite=2;}catch(e){}
-try{if(!PE){var di=gl.getExtension('WEBGL_debug_renderer_info'),rn=di?String(gl.getParameter(di.UNMASKED_RENDERER_WEBGL)):'';if(/SwiftShader|llvmpipe|softpipe|Mali-4|Mali-T[0-7]|Adreno \(TM\) [1-4]\d\d|PowerVR|VideoCore|Vivante|GMA|HD Graphics [2-4]\d{3}\b/i.test(rn))lite=2;}}catch(e){}
+try{if(!PE){var di=gl.getExtension('WEBGL_debug_renderer_info'),rn=di?String(gl.getParameter(di.UNMASKED_RENDERER_WEBGL)):'';if(gl.getParameter(gl.MAX_FRAGMENT_UNIFORM_VECTORS)<180||/SwiftShader|llvmpipe|softpipe|Mali-4|Mali-T[0-7]|Adreno \(TM\) [1-4]\d\d|PowerVR|VideoCore|Vivante|GMA|HD Graphics [2-4]\d{3}\b/i.test(rn))lite=2;}}catch(e){}
 var zWarm=-1;
 var PA=prog('fsAcc',['uA','uB','uRes','uMix']),PB=prog('fsBlur',['uT','uRes','uDir','uThr']),PC=prog('fsComp',['uS','uB','uRes','uBloom','uMB','uCA','uDof','uStereo','uAA']);
 if(!PA||!PB||!PC){el('err').style.display='grid';return;}
