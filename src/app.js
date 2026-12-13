@@ -973,7 +973,7 @@ function finishLap(full){
   newCube();buildGems();prevZZ=null;lastC=null;lastB=null;glide=null;
   toast((full?'Turul '+(lap+1):'Cub nou')+': ai coborât la scara '+el('scale').textContent.split(' ')[1]);}
 var HAL=[.5,.25,.75,.125,.625,.375,.875,.0625],HAL3=[.333,.667,.111,.444,.778,.222,.556,.889];
-var lastSlotS=-1,trailT=0,stT=0,rnReal='',navBr=0,domeOn=false,trailOn=true,fcount=0,last=performance.now(),lastZone=-1,hudT=0,slideT=0,beadArr=new Float32Array(8);
+var lastSlotS=-1,trailT=0,stT=0,rnReal='',navBr=0,domeOn=false,trailOn=false,fcount=0,last=performance.now(),lastZone=-1,hudT=0,slideT=0,beadArr=new Float32Array(8);
 function frame(now){
   if(!lastPS&&!psFor(order[slotOf(z)])){last=now;if(!el('toast').textContent||toastT<=0)toast('Se pregătește imaginea…');requestAnimationFrame(frame);return;}
   if(lite>0&&!noUp&&ft<21&&scale>.4&&(fcount&31)===0){var nx=psFor(zCur,lite-1);if(nx){lite--;lastPS=nx;upW=fcount+120;}}

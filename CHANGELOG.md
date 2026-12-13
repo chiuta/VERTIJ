@@ -15,6 +15,7 @@
 - GPU-urile fără compilare paralelă și cu nume cunoscut ca slab (Mali vechi, Adreno vechi, PowerVR, Intel HD vechi, redare software) pornesc direct pe treapta ușoară; după o urcare de treaptă, scalarea așteaptă ca poticnirea redimensionării să treacă.
 - Reparat: pe un calculator foarte lent aplicația putea coborî de două ori de treaptă și cădea sub cea mai ușoară, ceea ce oprea desenul.
 - Pe GPU-urile fără compilare paralelă și cu puține uniforme disponibile (sub 180) aplicația pornește direct pe treapta ușoară.
+- Dâra luminoasă a turelor anterioare (galbenă, turcoaz, magenta) e ascunsă implicit în toate lumile; se poate porni din Meniu, la „Urma turelor”.
 - Mod foto: nu mai ține ecranul aprins; citirea cu voce a cărții nu mai poate rămâne blocată; contextul grafic pierdut de mai multe ori nu mai reîncarcă pagina la nesfârșit.
 - Închiderea timpurie a campaniei nu mai lasă un cronometru care sare la alt nivel; cererea dublă de ținere a ecranului aprins e evitată; alegerea rapidă a două limbi nu le mai amestecă.
 
