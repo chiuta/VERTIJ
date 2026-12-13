@@ -541,7 +541,7 @@ function songTrack(){var d=songBuf.getChannelData(0),seg=Math.floor(d.length/EN)
   var ry=nrm(r),rx=nrm(zc);for(i=0;i<EN;i++){eY[i]=-ry[i]*.9;eX[i]=rx[i]*.8;}
   mooreOn=false;eRedraw();applyTrack(true);toast('Traseul urmează piesa: pasajele tari sunt văile rapide');}
 el('bSong').onclick=function(){if(songBuf)songTrack();else{wantSong=true;el('file').click();}};
-var tk=load('vertij.track');if(tk&&tk.x&&tk.x.length===EN){for(var ti=0;ti<EN;ti++){eX[ti]=tk.x[ti];eY[ti]=tk.y[ti];}applyTrack(true);}
+var tk=load('vertij.track');if(tk&&tk.x&&tk.x.length===EN){for(var ti=0;ti<EN;ti++){eX[ti]=Math.max(-1,Math.min(1,+tk.x[ti]||0));eY[ti]=Math.max(-1,Math.min(1,+(tk.y&&tk.y[ti])||0));}applyTrack(true);}
 
 /* lumi și coduri */
 function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
@@ -594,7 +594,7 @@ el('bSaveApply').onclick=function(){var o;try{o=JSON.parse(atob(el('code').value
   if(!o||o.v!==2||!o.best||typeof o.best.score!=='number'){toast('Codul nu e o salvare validă');return;}
   best.score=Math.max(best.score,o.best.score);var lp=o.best.laps||{};for(var k in lp){if(typeof lp[k]==='number'&&(!best.laps[k]||lp[k]<best.laps[k]))best.laps[k]=lp[k];}
   save('vertij.best',best);if(o.gh)for(var g in o.gh){if(Array.isArray(o.gh[g]))save('vertij.ghost.'+g,o.gh[g]);}
-  if(o.track&&o.track.x&&o.track.x.length===EN){save('vertij.track',o.track);for(var i=0;i<EN;i++){eX[i]=+o.track.x[i]||0;eY[i]=+o.track.y[i]||0;}applyTrack(true);}
+  if(o.track&&o.track.x&&o.track.x.length===EN&&o.track.y&&o.track.y.length===EN){for(var i=0;i<EN;i++){eX[i]=Math.max(-1,Math.min(1,+o.track.x[i]||0));eY[i]=Math.max(-1,Math.min(1,+o.track.y[i]||0));}save('vertij.track',{x:Array.from(eX),y:Array.from(eY)});applyTrack(true);}
   loadTrackRec();drawRec();closeSheets();toast('Salvarea a fost adusă');};
 
 /* limbă: traducere în engleză a comenzilor și mesajelor */
