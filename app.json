@@ -1,29 +1,21 @@
 {
   "schema": 1,
-  "slug": "vertij",
-  "name": "VERTIJ montagne-russe fractal",
+  "slug": "vertij-prezentare",
+  "name": "VERTIJ · montagne-russe prin unsprezece lumi fractale",
   "version": "1.1.0",
   "updated": "2026-12-12",
-  "description": "Montagne-russe 3D prin unsprezece lumi fractale, cu campania Ecoul Stringurilor în 79 de trasee.",
-  "egress": [
-    "ntfy.sh"
-  ],
+  "description": "VERTIJ: o cursă de montagne-russe prin unsprezece lumi fractale, direct în browser, cu campania Ecoul Stringurilor în 79 de trasee. Un singur fișier, fără instalare, fără conturi, fără reclame.",
+  "egress": [],
   "permissions": [
-    "speechSynthesis",
+    "navigator.share",
     "clipboard",
     "serviceWorker",
     "localStorage",
-    "WebGL",
-    "wakeLock",
-    "WebRTC"
+    "WebGL"
   ],
-  "storageKeys": [
-    "vertij.tier0",
-    "vertij.ec",
-    "vertij.ecMax"
-  ],
-  "sizeBytes": 543743,
-  "sha256": "1a8473fa3584e074ad87bc1598ca63b6be4edccb93ba01fa0c72088e2251ca12",
+  "storageKeys": [],
+  "sizeBytes": 368593,
+  "sha256": "cb5e6a0ac71d842942ea8ef0e5ef5318d8d3cf883c3510e447e60dfd73ae4918",
   "csp": {
     "present": true,
     "directives": {
@@ -32,19 +24,28 @@
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "'self' data: blob:",
-      "connect-src": "'self' https:",
+      "connect-src": "'self'",
       "worker-src": "'self' blob:",
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'"
     },
     "scriptInline": "hash",
-    "connect": "'self' https:"
+    "connect": "'self'"
   },
   "features": {
     "export": true,
     "import": true,
-    "i18n": [],
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
     "pwa": {
       "manifest": true,
       "serviceWorker": true
@@ -56,11 +57,12 @@
       "view",
       "a11y",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -68,8 +70,20 @@
       "view",
       "a11y",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 53,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
