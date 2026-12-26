@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "vertij-prezentare",
   "name": "VERTIJ · montagne-russe prin unsprezece lumi fractale",
-  "version": "1.1.0",
-  "updated": "2026-12-12",
+  "version": "1.2.0",
+  "updated": "2026-12-26",
   "description": "VERTIJ: o cursă de montagne-russe prin unsprezece lumi fractale, direct în browser, cu campania Ecoul Stringurilor în 79 de trasee. Un singur fișier, fără instalare, fără conturi, fără reclame.",
   "egress": [],
   "permissions": [
@@ -14,8 +14,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 372639,
-  "sha256": "1dd6b7cc10cfc4aa47b3b777d358576122a7196d644c44ee0219adab119f89f7",
+  "sizeBytes": 376526,
+  "sha256": "09abe46d00881ba2e304e61e9891cb9bebf2df94a74741ab9e49b50dc706d50e",
   "csp": {
     "present": true,
     "directives": {
