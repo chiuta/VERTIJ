@@ -198,7 +198,8 @@ function setScore(n){score=Math.max(0,n);el('score').textContent=score;if(score>
 function kMul(){return time<kUntil?symN/3:1;}
 function penalty(msg){
   rewT=4;var m=kMul();chain=[];kUntil=-1;drawChain();note(110,.25,.4,'sawtooth');
-  if(!demo){el('flash').style.opacity=rmo?.15:.55;setTimeout(function(){el('flash').style.opacity=0;},180);}
+  if(!demo&&!calm){el('flash').style.opacity=rmo?.15:.55;setTimeout(function(){el('flash').style.opacity=0;},180);}
+  if(calm&&!demo&&mode!==2)toast(msg);
   if(mode===2){lives--;if(lives<=0){toast('Joc terminat: '+score+' p');score=0;el('score').textContent=0;lives=3;beads=[];}else toast(msg);drawLives();}
   else{setScore(score-Math.round(300*m));toast(msg);}
 }
@@ -250,7 +251,7 @@ function ecFinale(){if(ecFin>=0)return;ecFin=performance.now();note(523,.6,.25,'
 function ecFinEnd(){if(ecFin<0)return;ecFin=-1;clearTimeout(ecFinT);if(ec>=0){ecRestore();camp=-1;lockMenu(false);campShow();}}
 function entWarn(k){if(!ecThreat()||demo)return;var side=k%2?1:-1;try{if(ac&&sound)tone('sawtooth',70,ac.currentTime,.55,.22,.02,320,side*.85);}catch(e){}if(audioMode)toast(side>0?'Făptură pe dreapta':'Făptură pe stânga');}
 function entPass(k){if(!ecThreat()||demo)return;var side=k%2?1:-1,hit=lean*side>.35&&!(glide||jumpH()>.6);logE('făptură',!hit);
-  if(hit){chain=[];drawChain();note(90,.3,.4,'sawtooth');el('flash').style.opacity=rmo?.15:.5;setTimeout(function(){el('flash').style.opacity=0;},180);setScore(score-100);toast('Te-a atins făptura capitolului: −100');}
+  if(hit){chain=[];drawChain();note(90,.3,.4,'sawtooth');if(!calm){el('flash').style.opacity=rmo?.15:.5;setTimeout(function(){el('flash').style.opacity=0;},180);}setScore(score-100);toast('Te-a atins făptura capitolului: −100');}
   else setScore(score+30);}
 var enArr=new Float32Array(6),etArr=new Float32Array(6);
 function ecUni(U){if(ecFin>=0&&ec>=0){var ft2=(performance.now()-ecFin)/1000;gl.uniform1f(U.uEc,ft2<2?3:(ft2<4?2:(ft2<6?1:0)));gl.uniform1f(U.uEcN,0);gl.uniform1f(U.uEcS,0);gl.uniform1f(U.uEcT,0);gl.uniform4f(U.uEcB,0,0,0,0);return;}
@@ -665,7 +666,7 @@ function rid(n){var a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',o='',u=new Uint8Array(n
 function hallSt(t){el('hallSt').textContent=t;}
 function roomBind(r){
     r.on('nav',function(m){var d=m&&m.data;if(hall!==3||!d)return;if(typeof d.w==='number'&&d.w>=0&&d.w<=6.3)wAng=d.w;if(d.br===1||d.br===-1)navBr=d.br;
-      if(d.warn===1){el('flash').style.opacity=rmo?.15:.4;setTimeout(function(){el('flash').style.opacity=0;},200);toast('Navigatorul: capcană!');}},function(){});
+      if(d.warn===1){if(!calm){el('flash').style.opacity=rmo?.15:.4;setTimeout(function(){el('flash').style.opacity=0;},200);}toast('Navigatorul: capcană!');}},function(){});
     r.on('st',function(m){var d=m&&m.data;if(hall!==4||!d||d.n==null||d.z==null||d.ax==null)return;el('navN').textContent=String(d.n).slice(0,20);el('navZ').textContent=String(d.z).slice(0,40)+' · următorul macaz: axa '+String(d.ax).slice(0,1);},function(){});
     r.on('orch',function(m){var d=m&&m.data;if(hall===1&&d&&Array.isArray(d.l)&&d.l.length===4&&typeof m.peer==='string'&&(orchV[m.peer]!==undefined||Object.keys(orchV).length<64))orchV[m.peer]=d.l.map(function(x){return x?1:0;});},function(){});
     r.on('vote',function(m){var vv=m&&m.data&&m.data.v;if(hall===1&&(vv===1||vv===-1)&&typeof m.peer==='string'&&(votes[m.peer]!==undefined||Object.keys(votes).length<64)){votes[m.peer]=vv;}},function(){});}
@@ -1059,7 +1060,7 @@ function frame(now){
   brakeV+=(((thr<1||(glide&&glide.touch))&&!paused?1:0)-brakeV)*Math.min(1,dt*10);caV+=((thr>1&&!paused&&!calm?1:0)-caV)*Math.min(1,dt*5);
   var b=0;if(analyser&&audioEl&&!audioEl.paused){analyser.getByteFrequencyData(fbuf);for(var q=0;q<8;q++)b+=fbuf[q];b=Math.max(0,b/8/255-.45)*1.8;}
   genBeat*=Math.max(0,1-dt*5);b=Math.max(b,genBeat);
-  if(mus===0&&ac&&sound&&!paused){var kp=ac.currentTime-lastKick;if(kp>=0&&kp<1)b=Math.max(b,.55*Math.exp(-kp*7));}beat+=(b-beat)*Math.min(1,dt*(b>beat?30:6));
+  if(mus===0&&ac&&sound&&!paused){var kp=ac.currentTime-lastKick;if(kp>=0&&kp<1)b=Math.max(b,.55*Math.exp(-kp*7));}beat+=(b-beat)*Math.min(1,dt*(b>beat?30:6));if(calm)beat=0;
 
   /* cameră */
   slot=slotOf(z);z0=slot*ZL+1040;
