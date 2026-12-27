@@ -4,6 +4,8 @@
 
 - Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
 - fff-kit 1.8.3 (sursa din hub, reinjectată): modulul quality — dialogul „Calitate și securitate” se deschide și la #/calitate, fără să încurce routerul aplicației; modulul bundle — copiile de siguranță salvate sub un slug cu majuscule (18–23 decembrie 2026) sunt recunoscute și aduse la slugul curent, fără suprascriere.
+- Jocul (`vertij.html`) rămăsese la 1.1.0, cu bara veche: are acum versiunea 1.2.0, data 26.12.2026 și bara v2; cheia de cache din `sw.js` acoperă `index.html` și `vertij.html`; `src/build.py` ia versiunea și data din `index.html`, pune bara, scrie cheia și nu mai suprascrie `app.json`.
+
 
 ## 1.1.0 · 12.12.2026
 
